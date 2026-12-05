@@ -5,7 +5,7 @@ import urllib.parse
 import requests
 
 BASE_URL = "http://amwaj.local"
-OUT_DIR = os.path.expandvars(r"%USERPROFILE%\Local Sites\amwaj\github-deploy")
+OUT_DIR = os.path.dirname(os.path.abspath(__file__))
 
 PAGES = [
     ("/", "index.html"),
@@ -18,7 +18,7 @@ PAGES = [
 
 if os.path.exists(OUT_DIR):
     for item in os.listdir(OUT_DIR):
-        if item in (".git", "CNAME", "publish.bat", "export_static.py"):
+        if item in (".git", ".gitattributes", ".gitignore", "README.md", "CNAME", "publish.bat", "export_static.py"):
             continue
         p = os.path.join(OUT_DIR, item)
         if os.path.isdir(p):
