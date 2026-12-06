@@ -1,0 +1,151 @@
+{
+  "slug": "advanced-cleanser",
+  "handle": "advanced-cleanser",
+  "requested_name": "ADVANCED CLEANSER — All-in-one cleansing foam",
+  "group": "purify",
+  "group_label": "PURIFY",
+  "name": "ADVANCED CLEANSER",
+  "type": "Face Wash & Facial Cleanser",
+  "tagline": "ALL-IN-ONE CLEANSING FOAM",
+  "size": "150 ml",
+  "requested_size": "150 ml",
+  "price_eur": 25.9,
+  "price_display": "€25.90",
+  "sku": "ADVCLE150",
+  "variants": [
+    {
+      "title": "Default Title",
+      "price": "25.90",
+      "sku": "ADVCLE150"
+    }
+  ],
+  "url": "https://www.dermaceutic.com/en/products/advanced-cleanser",
+  "collections": [
+    "Anti-dull complexion & anti-pollution routine"
+  ],
+  "description": "Advanced Cleanser effectively removes make-up and excess sebum. Skin is clean, purified and feels hydrated.\n\nOur cleansing foam gently cleanses the skin, removing make-up while eliminating impurities and excess sebum.\n\nIts light texture adapts to all skin types for maximum comfort and a feeling of purified skin.",
+  "benefits": [],
+  "key_actives": [
+    "XYLITOL",
+    "ZINC PCA",
+    "UREA",
+    "GLYCERIN"
+  ],
+  "inci": "Water (Aqua), Cocamidopropyl Betaine, Glycerin, Sodium Cocoyl Glutamate, Xylitylglucoside, Pentylene Glycol, Xylitol, Anhydroxylitol, Urea, Zinc PCA, Tocopherol, Coco-Glucoside, Glyceryl Oleate, Capryloyl Glycine, Fragrance (Parfum), Tetrasodium Glutamate Diacetate, Propylene Glycol, Hydrogenated Palm Glycerides Citrate, Ethylhexylglycerin, Citric Acid, O-Cymen-5-Ol, Sodium Benzoate.",
+  "suitable_for": "Suitable for all skin types",
+  "formulation": "Its advanced formula contains a combination of ingredients designed to cleanse the skin, remove make-up and excess sebum.",
+  "clinical": "**42%** immediate decrease in sebum after 30 minutes of application. *\n\n**100%** of patients agree that Advanced Cleanser effectively cleanses the skin.*\n\n**90%** of patients agree that Advanced Cleanser effectively removes make-up.*\n\n_*In vivo study of Advanced Cleanser on 21 volunteers for 21 days. European independent contract research organization._",
+  "benefit_details": "• Effective make-up removal  \n • Skin appears clean & purified  \n • Maintains the skin barrier",
+  "protocol": "Cleansing the skin is probably the most important step in a skin care routine. Cleansing your face morning and night with the right solution paves the way for maintaining a healthy skin balance.\n\n**STEP 1**: Apply two pea-sized amounts\n\n**STEP 2**: Massage gently on wet face and neck\n\n**STEP 3**: Rinse off with water.",
+  "how_to_use": "Advanced Cleanser can be easily integrated in your daily skincare protocol.   \n Using Advanced Cleanser will leave the skin clean, purified and hydrated.\n\n**STEP 01**\n\nSimply apply two pea-sized amounts to wet skin.\n\n**STEP 02**\n\nMassage into the skin.\n\n**STEP 03**\n\nRinse with water.",
+  "faq": [
+    {
+      "q": "Advanced Cleanser is suitable for all skin types?",
+      "a": "Yes! Advanced Cleanser is a very soft cleanser that can be used morning & evening everyday. Suitable for all skin types."
+    },
+    {
+      "q": "Is it vegan?",
+      "a": "Yes! Advanced Cleanser is vegan and cruelty free."
+    },
+    {
+      "q": "Can I use it with pregnancy?",
+      "a": "Yes! You can use Advanced Cleanser during pregnancy."
+    },
+    {
+      "q": "Is Advanced Cleanser is suitable for patients with nut allergies?",
+      "a": "Advanced Cleanser is not suitable for patients with nut allergies because it contains Cocamidopropyl betaine, which is derived from coconut oil, a nut-derived ingredient. People with nut allergies should avoid products containing such ingredients to prevent potential allergic reactions."
+    }
+  ],
+  "reviews": {
+    "count": 4,
+    "testimonials": [],
+    "entries": [
+      {
+        "title": "Très doux et",
+        "text": "Très doux et efficace"
+      },
+      {
+        "title": "Excellent",
+        "text": "Excellent"
+      },
+      {
+        "title": "Ravie",
+        "text": "Très agréable nettoyant doux visage je recommande"
+      }
+    ],
+    "raw": "Based on 4 reviews\n\n[Write a review](https://www.dermaceutic.com/en/products/advanced-cleanser#)\n\n100%\n\n(4)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n A\n\nAnonyme\n\n**Très doux et**\n\nTrès doux et efficace\n\n H\n\nHelmi Guidara\n\n**Excellent**\n\nExcellent\n\n A\n\nAnonyme\n\n**Ravie**\n\nTrès agréable nettoyant doux visage je recommande\n\n A\n\nAnonyme\n\n**👍**\n\n👍"
+  },
+  "claims": [
+    "Skintelligent science",
+    "Clinically tested",
+    "Expert in aesthetic dermatology",
+    "Made in France",
+    "Unique formulas",
+    "30,000 skin professionals"
+  ],
+  "images": [
+    {
+      "file": "01-packshot.jpg",
+      "thumb": "thumbs/01-packshot.jpg",
+      "alt": "ADVANCED CLEANSER",
+      "kind": "packshot",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Best_seller_-__Advanced_Cleanser.jpg?v=1770215031"
+    },
+    {
+      "file": "02-visual.jpg",
+      "thumb": "thumbs/02-visual.jpg",
+      "alt": "ADVANCED CLEANSER",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Advanced_Cleanser-03.jpg?v=1770214804"
+    },
+    {
+      "file": "03-visual.jpg",
+      "thumb": "thumbs/03-visual.jpg",
+      "alt": "ADVANCED CLEANSER",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Advanced_Cleanser-02.jpg?v=1770214804"
+    },
+    {
+      "file": "04-visual.jpg",
+      "thumb": "thumbs/04-visual.jpg",
+      "alt": "ADVANCED CLEANSER",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Advanced_Cleanser-01.jpg?v=1770214804"
+    },
+    {
+      "file": "05-visual.jpg",
+      "thumb": "thumbs/05-visual.jpg",
+      "alt": "ADVANCED CLEANSER",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FICHEP_4.jpg?v=1783087219"
+    },
+    {
+      "file": "06-visual.jpg",
+      "thumb": "thumbs/06-visual.jpg",
+      "alt": "ADVANCED CLEANSER",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Advanced_Cleanser-05.jpg?v=1772703936"
+    },
+    {
+      "file": "07-visual.jpg",
+      "thumb": "thumbs/07-visual.jpg",
+      "alt": "ADVANCED CLEANSER",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FI7F19_1.jpg?v=1783087220"
+    },
+    {
+      "file": "08-visual.jpg",
+      "thumb": "thumbs/08-visual.jpg",
+      "alt": "ADVANCED CLEANSER",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Advanced_Cleanser-07_a81b95e8-8944-410c-b3e9-00331c67ce44.jpg?v=1772703927"
+    }
+  ],
+  "video_urls": [
+    "https://www.dermaceutic.com/cdn/shop/videos/c/vp/5da5361c64ef43cb99b452999d624d6f/5da5361c64ef43cb99b452999d624d6f.HD-1080p-7.2Mbps-61524045.mp4?v=0"
+  ],
+  "warnings": [],
+  "match_notes": [],
+  "source": "https://www.dermaceutic.com/en/products/advanced-cleanser",
+  "fetched_at": "2026-12-06"
+}

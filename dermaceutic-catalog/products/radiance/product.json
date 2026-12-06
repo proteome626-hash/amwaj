@@ -1,0 +1,147 @@
+{
+  "slug": "radiance",
+  "handle": "radiance",
+  "requested_name": "RADIANCE — Brightening cream",
+  "group": "target",
+  "group_label": "TARGET",
+  "name": "RADIANCE",
+  "type": "Brightening Cream",
+  "tagline": "NEW IMPROVED FORMULA - BRIGHTENING CREAM",
+  "size": "30 ml",
+  "requested_size": "30 ml",
+  "price_eur": 54.9,
+  "price_display": "€54.90",
+  "sku": "RADIAN030",
+  "variants": [
+    {
+      "title": "Default Title",
+      "price": "54.90",
+      "sku": "RADIAN030"
+    }
+  ],
+  "url": "https://www.dermaceutic.com/en/products/radiance",
+  "collections": [
+    "Cosmeceuticals"
+  ],
+  "description": "Radiance gently exfoliates the skin and restores its luminosity thanks to the synergy of high-performance acids and lightening agents in optimal concentrations.\n\nPerfect for dull complexions and uneven skin texture.",
+  "benefits": [
+    "Gently exfoliates and renews skin",
+    "Restores radiance and luminosity"
+  ],
+  "key_actives": [
+    "KOJIC ACID",
+    "ARBUTIN",
+    "NIACINAMIDE",
+    "SALICYLIC & MANDELIC ACIDS",
+    "PROPIONIC ACID"
+  ],
+  "inci": "Water (Aqua), Coco-Caprylate/Caprate, Behenyl Alcohol, Arbutin, Niacinamide, Hydroxyphenoxy Propionic Acid, Mandelic Acid, Salicylic Acid, Cetearyl Alcohol, Sodium Hydroxide, Arachidyl Alcohol, Kojic Acid, Glycyrrhetinic Acid, Hydroxyacetophenone, Cetearyl Glucoside, Arachidyl Glucoside, Xanthan Gum, 1,2-Hexanediol, Caprylyl Glycol, Sodium Gluconate, Tocopherol, Citric Acid",
+  "suitable_for": "Suitable for all skin types",
+  "formulation": "",
+  "clinical": "100% of patients agree that their complexion is more even, more luminous and visibly brighter.*\n\n95% of patients agree that Radiance limits the reappearance of existing pigment spots while also limiting the formation of new ones.*\n\n91% of patients agree that Radiance visibly reduces pigment spots.*\n\n*In vivo study of Radiance on 22 volunteers for 28 days. European independent contract research organization.",
+  "benefit_details": "- Complexion is homogenized\n- Pigment spots are visibly reduced\n- Skin luminosity is restored",
+  "protocol": "Brighten and even out skin tone with the powerful combination of Foamer 15, Sun Ceutic 50+, and Radiance.\n\nThis expert trio works together to exfoliate, protect from UVA / UVB / HEV rays, and target pigmentation for a more radiant, uniform complexion.\n\n- Exfoliates the skin and removes dead cells\n- Provides high sun protection against UVA, UVB, and HEV (blue light)\n- Visibly reduces pigment spots and restores skin luminosity\n\nAll skin types.\n\nRoutine\n\nFoamer 15: Once a day on clean, dry skin.\n\nMorning: Apply your daily moisturizer, then Sun Ceutic 50+ for complete anti-aging protection. Reapply during the day if needed.\n\nEvening: Apply Radiance, a brightening treatment. For sensitive skin, space out applications to allow the skin to adjust.",
+  "how_to_use": "Apply in the evening, a single layer over the entire face, targeting pigmented areas.\n\n_*Start with 2 applications per week, then gradually increase the frequency._\n\n_*Recommended treatment duration: 3 months._",
+  "faq": [
+    {
+      "q": "Radiance is suitable for all skin types?",
+      "a": "Radiance can be used for all skin types but for phototypes V & VI, sensitive to exfoliation, be more attentive to skin reaction."
+    },
+    {
+      "q": "Can I combine Radiance with AHA and retinol-based products?",
+      "a": "Do not combine with other AHA and retinol-based products."
+    },
+    {
+      "q": "Does Radiance suitable during pregnancy or breasfeeding?",
+      "a": "It is not recommended to use Radiance during pregnancy or breastfeeding."
+    }
+  ],
+  "reviews": {
+    "count": 2,
+    "testimonials": [],
+    "entries": [
+      {
+        "title": "Agréable à appliquer",
+        "text": "Agréable à appliquer, mais peut être un peu tôt pour savoir si elle va bien jouer son rôle, je ne l’ai utilisée que 3 fois pour le moment."
+      },
+      {
+        "title": "Promesses tenues",
+        "text": "Crème éclaircissante peau lumineuse et teint homogène."
+      }
+    ],
+    "raw": "Based on 2 reviews\n\n[Write a review](https://www.dermaceutic.com/en/products/radiance#)\n\n100%\n\n(2)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n M\n\nMartine S\n\n**Agréable à appliquer**\n\nAgréable à appliquer, mais peut être un peu tôt pour savoir si elle va bien jouer son rôle, je ne l’ai utilisée que 3 fois pour le moment.\nBonne tolérance pour ma part.\n\n S\n\nSali\n\n**Promesses tenues**\n\nCrème éclaircissante peau lumineuse et teint homogène."
+  },
+  "claims": [
+    "Skintelligent science",
+    "Clinically tested",
+    "Expert in aesthetic dermatology",
+    "Made in France",
+    "Unique formulas",
+    "30,000 skin professionals"
+  ],
+  "images": [
+    {
+      "file": "01-packshot.jpg",
+      "thumb": "thumbs/01-packshot.jpg",
+      "alt": "RADIANCE",
+      "kind": "packshot",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Radiance.jpg?v=1761213916"
+    },
+    {
+      "file": "02-visual.jpg",
+      "thumb": "thumbs/02-visual.jpg",
+      "alt": "RADIANCE",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Radiance-03.jpg?v=1768988818"
+    },
+    {
+      "file": "03-visual.jpg",
+      "thumb": "thumbs/03-visual.jpg",
+      "alt": "RADIANCE",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Radiance-02.jpg?v=1768988818"
+    },
+    {
+      "file": "04-visual.jpg",
+      "thumb": "thumbs/04-visual.jpg",
+      "alt": "RADIANCE",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Radiance-01.jpg?v=1768988818"
+    },
+    {
+      "file": "05-visual.jpg",
+      "thumb": "thumbs/05-visual.jpg",
+      "alt": "RADIANCE",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Radiance-05.jpg?v=1768988818"
+    },
+    {
+      "file": "06-visual.jpg",
+      "thumb": "thumbs/06-visual.jpg",
+      "alt": "RADIANCE",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Radiance-06.jpg?v=1768988818"
+    },
+    {
+      "file": "07-visual.jpg",
+      "thumb": "thumbs/07-visual.jpg",
+      "alt": "RADIANCE",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Radiance-07.jpg?v=1768988818"
+    },
+    {
+      "file": "08-visual.jpg",
+      "thumb": "thumbs/08-visual.jpg",
+      "alt": "RADIANCE",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Radiance-04.jpg?v=1768988793"
+    }
+  ],
+  "video_urls": [
+    "https://www.dermaceutic.com/cdn/shop/videos/c/vp/42c3cbf613414eaf9869568e5b2aaf5b/42c3cbf613414eaf9869568e5b2aaf5b.HD-1080p-7.2Mbps-35758874.mp4?v=0"
+  ],
+  "warnings": [],
+  "match_notes": [],
+  "source": "https://www.dermaceutic.com/en/products/radiance",
+  "fetched_at": "2026-12-06"
+}

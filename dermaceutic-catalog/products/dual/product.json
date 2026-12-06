@@ -1,0 +1,95 @@
+{
+  "slug": "dual",
+  "handle": "dual",
+  "requested_name": "DUAL+ — Anti-blemish serum",
+  "group": "target",
+  "group_label": "TARGET",
+  "name": "DUAL +",
+  "type": "Anti-Blemish Serum",
+  "tagline": "Exclusively available through skincare professionals*",
+  "size": "",
+  "requested_size": "30 ml",
+  "price_eur": null,
+  "price_display": "",
+  "sku": null,
+  "variants": [
+    {
+      "title": "Default Title",
+      "price": null,
+      "sku": null
+    }
+  ],
+  "url": "https://www.dermaceutic.com/en/products/dual",
+  "collections": [],
+  "description": "Dual+ combines two forms of azelaic acid with advanced brightening ingredients in a targeted combination designed to address the appearance of pigmentation spots and blemishes. Specifically formulated to help reduce the appearance of dark spots and imperfections in acne-prone skin.\n\n- **Visibly reduces pigment spots and blemishes**\n\n- **Evens and brightens overall complexion**\n\n- **Smooths and refines skin texture**\n\nVersatile active recognized for helping to reduce ,melanin production, decrease bacteria growth in the follicle and normalize skin keratinization. Effective on acne-prone skin and pigment spots.\n\nInnovative skin lightening agent that reduces melanin synthesis by acting at different levels in the melanogenesis pathway. Increases the penetration of other active ingredients, which may help trigger a synergistic action.\n\nAzelaic acid derivative that helps to inhibit melanin synthesis, reduce sebum secretion and provide skin hydration.\n\nOne of the most potent actives that reduces tyrosinase activity and therefore the production of melanin.",
+  "benefits": [],
+  "key_actives": [
+    "AZELAIC ACID",
+    "HEXYLRESORCINOL",
+    "POTASSIUM AZELOYL DIGLYCINATE",
+    "ALPHA-ARBUTIN"
+  ],
+  "inci": "Water (Aqua), Azelaic Acid, Propylene Glycol, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Alpha Arbutin, Hexylresorcinol, Potassium Azeloyl Diglycinate, Polysorbate 20, Sodium Benzoate, Xanthan Gum, Citric Acid, Tetrasodium EDTA,\nPolysorbate 60, Sorbitan Isostearate.",
+  "suitable_for": "",
+  "formulation": "",
+  "clinical": "",
+  "benefit_details": "",
+  "protocol": "",
+  "how_to_use": "",
+  "faq": [
+    {
+      "q": "Is Dual+ suitable for teenage skin?",
+      "a": "Can Dual+ be layered with Activabiome or Activ Retinols?"
+    },
+    {
+      "q": "Is Dual + suitable during pregnancy or breastfeeding?",
+      "a": "Can we use Dual+ in summer as maintenance post-acne treatment or post-pigmentation treatment?"
+    }
+  ],
+  "reviews": {
+    "count": 0,
+    "testimonials": [],
+    "entries": [],
+    "raw": ""
+  },
+  "claims": [
+    "Skintelligent science",
+    "Clinically tested",
+    "Expert in aesthetic dermatology",
+    "Made in France",
+    "Unique formulas",
+    "30,000 skin professionals"
+  ],
+  "images": [
+    {
+      "file": "01-packshot.jpg",
+      "thumb": "thumbs/01-packshot.jpg",
+      "alt": "DUAL +",
+      "kind": "packshot",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitDual_FR-01.jpg?v=1762768333"
+    },
+    {
+      "file": "02-visual.jpg",
+      "thumb": "thumbs/02-visual.jpg",
+      "alt": "DUAL +",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitDual_FR-02.jpg?v=1762768686"
+    },
+    {
+      "file": "03-visual.jpg",
+      "thumb": "thumbs/03-visual.jpg",
+      "alt": "DUAL +",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/DUAL.gif?v=1764762686"
+    }
+  ],
+  "video_urls": [],
+  "warnings": [],
+  "match_notes": [
+    "Official name: DUAL + (client list says DUAL+).",
+    "The official page does not state a size; the client list specifies 30 ml.",
+    "No public price on the official page (sold through skincare professionals or out of stock)."
+  ],
+  "source": "https://www.dermaceutic.com/en/products/dual",
+  "fetched_at": "2026-12-06"
+}

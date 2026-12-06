@@ -1,0 +1,104 @@
+{
+  "slug": "mela-cream",
+  "handle": "mela-cream",
+  "requested_name": "MELA CREAM — Pigmentation cream",
+  "group": "target",
+  "group_label": "TARGET",
+  "name": "MELA CREAM",
+  "type": "Pigmentation Cream",
+  "tagline": "Kojic Acid",
+  "size": "",
+  "requested_size": "30 ml",
+  "price_eur": null,
+  "price_display": "",
+  "sku": null,
+  "variants": [
+    {
+      "title": "Default Title",
+      "price": null,
+      "sku": ""
+    }
+  ],
+  "url": "https://www.dermaceutic.com/en/products/mela-cream",
+  "collections": [
+    "Cliniceuticals"
+  ],
+  "description": "Mela Cream is a powerful depigmenting cream that targets melasma, dark spots, and post-inflammatory hyperpigmentation, helping to restore a uniform, radiant, and even skin tone.\n\nFormulated with a cocktail of 9 expert-grade actives, Mela Cream acts on multiple levels of the pigmentation process to inhibit melanin transfer, regulate pigment production, and enhance skin renewal. It is an essential part of the Mela Peel Treatment protocol\n\n_*Exclusively available through skincare professionals_\n\nKojic acid is known for its brightening properties, inhibiting melanin production and reducing the appearance of pigmentation spots for a more even complexion.\n\nArbutin, a natural derivative of hydroquinone, effectively fades dark spots and pigmentation irregularities, leaving the skin brighter and more even-toned.\n\nNiacinamide (Vitamin B3) reduces the appearance of enlarged pores, improves skin texture, and provides a natural glow while also addressing inflammation and redness.\n\nRetinol boosts cell turnover, reducing the appearance of wrinkles and fine lines, while improving skin texture and addressing visible signs of aging.\n\nSalicylic acid penetrates deeply to exfoliate dead skin cells, unclog pores, and prevent blackheads and blemishes, leaving the skin smoother and clearer.\n\nPhytic acid is a powerful antioxidant that helps even out skin tone while protecting the skin from free radical damage and reducing the appearance of dark spots.\n\nLicorice extract is known for its brightening and soothing properties. It helps lighten dark spots, reduce redness, and calm irritated skin.\n\nMandelic acid, a gentler AHA, exfoliates the skin delicately while improving texture, reducing imperfections, and brightening the complexion.",
+  "benefits": [
+    "Reduces visible pigment spots and melasma",
+    "Harmonizes complexion and improves skin radiance",
+    "Regulates melanin production and skin tone irregularities",
+    "Enhances and prolongs professional in-clinic results"
+  ],
+  "key_actives": [
+    "Arbutin",
+    "Niacinamide",
+    "Retinol",
+    "Salicylic Acid",
+    "Phytic Acid",
+    "Licorice Extract",
+    "Mandelic Acid"
+  ],
+  "inci": "Water (Aqua), Para\u001dnum Liquidum, Cetearyl Alcohol, Niacinamide, Arbutin, Mandelic Acid, Salicylic Acid, Kojic Acid, Glycyrrhetinic Acid, Retinol, Phytic Acid, Glycyrrhiza Glabra (Licorice) Root Extract, Tocopherol, Undecylenoyl Phenylalanine, Polysorbate 20, Ceteareth-12, Glycerin, Lecithin, Phenoxyethanol, Benzyl Alcohol, Ethylhexylglycerin, Potassium Sorbate, Sodium Lauryl Sulfate, Sodium Cetearyl Sulfate, Disodium Phosphate, BHA, Dipotassium Phosphate, BHT, Sodium hydroxide, Sodium Benzoate.",
+  "suitable_for": "",
+  "formulation": "Mela Cream is formulated with a blend of exfoliating acids and lightening agents that work in synergy to target pigment spots and uneven skin tone.",
+  "clinical": "- 100% agree that their complexion is more luminous.*\n- 92% agree that Mela Cream reduces the appearance of pigment imperfections.*\n- 92% agree that their complexion is more unified.*\n\n*In vivo study conducted on 12 women from 39 to 67 years old for 21 days. European independent contract research organization.",
+  "benefit_details": "- Reduces the appearance of pigment spots\n- Harmonizes complexion and evens skin tone\n- Regulates pigment production\n- Boosts depigmenting action of Mela Peel Treatment",
+  "protocol": "You may experience a tingling sensation, redness and slight desquamation.\n\n- Reduce the frequency of use if you feel discomfort.\n- Avoid contact with eyes and mucous membranes.\n- Do not use on children.\n-  Avoid direct exposure to sunlight.\n- May cause allergic reaction on sensitive skin.\n-  Do not use if pregnant or breastfeeding.\n-  Do not apply on sensitive and very dry skin.\n- Contains Vitamin A. Consider your daily intake before use.",
+  "how_to_use": "",
+  "faq": [
+    {
+      "q": "Is using Mela Cream day and night too much?",
+      "a": "The high concentration of acids in Mela Cream makes the skin more sensitive to UV rays and their harmful effects, this is why it is recommended to use it only in the evening."
+    },
+    {
+      "q": "Is Mela Cream suitable during pregnancy or breastfeeding?",
+      "a": "Mela Cream is not recomended for pregnant women or breastfeeding."
+    }
+  ],
+  "reviews": {
+    "count": 0,
+    "testimonials": [],
+    "entries": [],
+    "raw": ""
+  },
+  "claims": [
+    "Skintelligent science",
+    "Clinically tested",
+    "Expert in aesthetic dermatology",
+    "Made in France",
+    "Unique formulas",
+    "30,000 skin professionals"
+  ],
+  "images": [
+    {
+      "file": "01-packshot.jpg",
+      "thumb": "thumbs/01-packshot.jpg",
+      "alt": "MELA CREAM",
+      "kind": "packshot",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitMelaCreamFR-01.jpg?v=1762768564"
+    },
+    {
+      "file": "02-visual.jpg",
+      "thumb": "thumbs/02-visual.jpg",
+      "alt": "MELA CREAM",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitMelaCreamFR-02.jpg?v=1762768698"
+    },
+    {
+      "file": "03-visual.jpg",
+      "thumb": "thumbs/03-visual.jpg",
+      "alt": "MELA CREAM",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Mela.gif?v=1764782248"
+    }
+  ],
+  "video_urls": [],
+  "warnings": [],
+  "match_notes": [
+    "The official page does not state a size; the client list specifies 30 ml.",
+    "No public price on the official page (sold through skincare professionals or out of stock)."
+  ],
+  "source": "https://www.dermaceutic.com/en/products/mela-cream",
+  "fetched_at": "2026-12-06"
+}

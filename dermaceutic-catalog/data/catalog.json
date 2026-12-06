@@ -1,0 +1,3400 @@
+{
+  "brand": "Dermaceutic",
+  "source": "https://www.dermaceutic.com/en",
+  "generated": "2026-12-06",
+  "groups": [
+    {
+      "key": "prevent-stimulate",
+      "label": "PREVENT & STIMULATE"
+    },
+    {
+      "key": "restore-protect",
+      "label": "RESTORE & PROTECT"
+    },
+    {
+      "key": "target",
+      "label": "TARGET"
+    },
+    {
+      "key": "purify",
+      "label": "PURIFY"
+    }
+  ],
+  "stats": {
+    "products": 24,
+    "groups": 4,
+    "images": 166,
+    "with_price": 20,
+    "with_inci": 24
+  },
+  "products": [
+    {
+      "slug": "c25-cream",
+      "handle": "c25-cream",
+      "requested_name": "C25 CREAM — Antioxidant concentrate",
+      "group": "prevent-stimulate",
+      "group_label": "PREVENT & STIMULATE",
+      "name": "C25 CREAM",
+      "type": "Antioxidant Concentrate",
+      "tagline": "VITAMIN C-BASED ANTIOXIDANT CREAM",
+      "size": "30 ml",
+      "requested_size": "",
+      "price_eur": 57.9,
+      "price_display": "€57.90",
+      "sku": "C25CRE030",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "57.90",
+          "sku": "C25CRE030"
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/c25-cream",
+      "collections": [
+        "Anti-dull complexion & anti-pollution routine"
+      ],
+      "description": "Our C25 Cream prevents free radical damage and premature skin aging with its powerful antioxidant formula.\n\nA synergy of vitamins C, A*, B5, and E neutralizes oxidative stress, revitalizing dull, uneven skin tones, reducing fine lines and wrinkles. Suitable for all skin types, the lightweight texture ensures maximum comfort and absorption.",
+      "benefits": [
+        "Prevents free radical damage",
+        "Reduces signs of aging",
+        "Revitalizes dull and uneven complexion"
+      ],
+      "key_actives": [
+        "25% VITAMIN C COMPLEX",
+        "VITAMIN A ESTER",
+        "2% VITAMIN B5",
+        "VITAMIN E ESTER",
+        "POLYPHENOLS"
+      ],
+      "inci": "Water (Aqua), Ascorbyl Methylsilanol Pectinate, Ethylhexyl Cocoate, Glycerin, Methylpropanediol, C15-19 Alkane, Caprylic/Capric Triglyceride, Panthenol, Pentylene Glycol, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Glyceryl Stearate, PEG-100 Stearate, Tocopheryl Acetate, Retinyl Palmitate, Lactic Acid, Tocopherol, Morus Alba Root Extract, Vitis Vinifera (Grape) Seed Extract, Isohexadecane, Butylene Glycol, Polysorbate 80, Sclerotium Gum, Citronellyl Methylcrotonate, Alcohol, Sorbitan Oleate, Citric Acid, PEG-40 Hydrogenated Castor Oil, Tetrasodium Glutamate Diacetate, Chlorphenesin, O-Cymen-5-Ol, Fragrance (Parfum).",
+      "suitable_for": "Suitable for all skin types",
+      "formulation": "**CLEAN FORMULA**  \n Specific preservatives such as phenoxyethanol as well as allergens, EDTA derivatives, cyclopentasiloxane and cyclohexasiloxane have been removed.\n\n**IMPROVED EFFICACY**  \n The concentration of active ingredients has been increased to improve efficacy: x20 vitamin B5 and x5 polyphenols.",
+      "clinical": "**65%**increase in hydration.*\n\n**14%** increase in complexion luminosity.**\n\n**12%** reduction in crow’s feet wrinkles.*\n\n_*In vivo study of the moisturizing potential of C25 Cream on 10 volunteers._\n\n_**In vivo study of C25 Cream combined with Light Ceutic on 20 volunteers for 56 days. European independent clinical research organization_",
+      "benefit_details": "- Skin is revitalized and protected from oxidative stress\n- Complexion appears radiant and harmonized\n- Appearance of fine lines and wrinkles is reduced",
+      "protocol": "Recommended for dull and irregular complexion, fine lines and wrinkles. Suitable for all skin types.\n\n- Apply to the face in the morning\n- Followed by high sun protection.",
+      "how_to_use": "Incorporating vitamin C complex alongside UV filters will benefit your skin.\n\nApply C25 Cream to the face in the morning\n\nApply sun protection like Sun Ceutic 50+ to protect your skin\n\n_*Contains Vitamin A. Consider your daily intake before use_",
+      "faq": [
+        {
+          "q": "C25 Cream is suitable for all skin types?",
+          "a": "Yes! C25 Cream is suitable for all skin types."
+        },
+        {
+          "q": "Is it vegan?",
+          "a": "Yes! C25 Cream is vegan and cruelty free."
+        }
+      ],
+      "reviews": {
+        "count": 21,
+        "testimonials": [],
+        "entries": [
+          {
+            "title": "très bon",
+            "text": "très bon produit"
+          },
+          {
+            "title": "Teint éclairé",
+            "text": "Satisfait des des première application merci ☺️"
+          },
+          {
+            "title": "Ma peau est plus",
+            "text": "Ma peau est plus tonique"
+          },
+          {
+            "title": "EXCELLENT",
+            "text": "Je l'utilise en crème de jour depuis plus de 10 ans maintenant. Parfait pour mon type de peau mature et sensible. Confort, hydratation, luminosité. Combinée à Light ceutic+ Regen Ceutic le soir. Je recommande plus que vivement. Je ne suis pas près de changer cette routine :)"
+          },
+          {
+            "title": "bien",
+            "text": "bien"
+          }
+        ],
+        "raw": "Based on 21 reviews\n\n[Write a review](https://www.dermaceutic.com/en/products/c25-cream#)\n\n62%\n\n(13)\n\n38%\n\n(8)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n[95.0](https://www.dermaceutic.com/en/products/c25-cream)\n\n[100.0](https://www.dermaceutic.com/en/products/c25-cream)\n\n A\n\nAnonyme\n\n**très bon**\n\ntrès bon produit\n\n A\n\nAnonyme\n\n**Teint éclairé**\n\nSatisfait des des première application merci ☺️\n\n I\n\nIrma Devaux\n\n**Ma peau est plus**\n\nMa peau est plus tonique\n\n M\n\nMichèle TENCIC\n\n**EXCELLENT**\n\nJe l'utilise en crème de jour depuis plus de 10 ans maintenant. Parfait pour mon type de peau mature et sensible. Confort, hydratation, luminosité. Combinée à Light ceutic+ Regen Ceutic le soir. Je recommande plus que vivement. Je ne suis pas près de changer cette routine :)\n\n A\n\nAnonyme\n\n**bien**\n\nbien\n\n1 2 3"
+      },
+      "claims": [
+        "Skintelligent science",
+        "Clinically tested",
+        "Expert in aesthetic dermatology",
+        "Made in France",
+        "Unique formulas",
+        "30,000 skin professionals"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "alt": "C25 CREAM",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Best_seller_C25_Cream.jpg?v=1770215072"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "C25 CREAM",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_C25_Cream-03.jpg?v=1770214862"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "C25 CREAM",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_C25_Cream-02.jpg?v=1770214862"
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "alt": "C25 CREAM",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_C25_Cream-01.jpg?v=1770214862"
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "alt": "C25 CREAM",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_C25_Cream-04.jpg?v=1770214862"
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "alt": "C25 CREAM",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_C25_Cream-05.jpg?v=1770214862"
+        },
+        {
+          "file": "07-visual.jpg",
+          "thumb": "thumbs/07-visual.jpg",
+          "alt": "C25 CREAM",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_C25_Cream-06.jpg?v=1770214862"
+        },
+        {
+          "file": "08-visual.jpg",
+          "thumb": "thumbs/08-visual.jpg",
+          "alt": "C25 CREAM",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_C25_Cream-07_a58c6041-3cb3-45b2-bd47-4ea604b8884f.jpg?v=1772639795"
+        }
+      ],
+      "video_urls": [
+        "https://www.dermaceutic.com/cdn/shop/videos/c/vp/dee5acfbf05d4c59908ec2a196786031/dee5acfbf05d4c59908ec2a196786031.HD-1080p-7.2Mbps-61811537.mp4?v=0"
+      ],
+      "warnings": [
+        "*Contains Vitamin A. Consider your daily intake before use"
+      ],
+      "match_notes": [
+        "Client list gives no size; the official page sells a 30 ml tube."
+      ],
+      "source": "https://www.dermaceutic.com/en/products/c25-cream",
+      "fetched_at": "2026-12-06"
+    },
+    {
+      "slug": "tri-vita-c30",
+      "handle": "tri-vita-c30",
+      "requested_name": "TRI VITA C30 — 30% Vitamin C serum",
+      "group": "prevent-stimulate",
+      "group_label": "PREVENT & STIMULATE",
+      "name": "TRI VITA C30",
+      "type": "Vitamin C Serum",
+      "tagline": "30% VITAMIN C SERUM.",
+      "size": "",
+      "requested_size": "30 ml",
+      "price_eur": null,
+      "price_display": "",
+      "sku": "TRIVIT030",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": null,
+          "sku": "TRIVIT030"
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/tri-vita-c30",
+      "collections": [
+        "Anti-aging"
+      ],
+      "description": "Industry-leading concentrations of vitamin C for optimal dermo-revitalization, free radical protection and skin restoration. Prevents the appearance of fine lines and wrinkles, loss of elasticity and uneven skin tone.\n\nAn innovative combination of 3 forms of vitamin C to reach several depths of the skin and release antioxidant benefits over time.\n\n_*Exclusively available through skincare professionals_\n\nProvides optimal antioxidant action.\n\nPotent antioxidant, obtained by vectorizing L-Ascorbic acid using silanol technology, providing protection against the free radicals responsible for photoaging.\n\nCombats the signs of photoaging, evens out complexion and boosts skin radiance.\n\nEster form of vitamin E renowned for its antioxidant properties that helps to combat the free radicals responsible for photoaging (damage caused by the sun).\n\nRenowned antioxidant that boosts and enhances the photoprotection action of the vitamins C & E.",
+      "benefits": [
+        "Skin looks younger and healthier",
+        "Skin appears more radiant"
+      ],
+      "key_actives": [
+        "15% L-Ascorbic acid",
+        "14.5% Ascorbyl silanol",
+        "0.5% Ascorbyl ester",
+        "Vitamin E ester",
+        "Ferulic acid ester"
+      ],
+      "inci": "Propylene Glycol, Water (Aqua), Ascorbic Acid, Ascorbyl Methylsilanol Pectinate, Alcohol Denat., Cyclopentasiloxane, Methylpropanediol, PVP, Dimethicone, Ascorbyl Tetraisopalmitate, Tocopheryl Acetate, Ethyl Ferulate, Tocopherol, Ferulic Acid, Sphingolipids, Phospholipids, Sodium PCA, Magnesium PCA, Zinc PCA, Manganese PCA, Dimethicone Crosspolymer, Xanthan Gum, Aminomethyl Propanol, Camphor, Potassium Sorbate, Sodium Citrate, Ethylhexylglycerin, Pentylene Glycol, Phenoxyethanol, p-Anisic Acid, Disodium EDTA.",
+      "suitable_for": "",
+      "formulation": "Its advanced formula contains industry-leading concentrations of vitamin C, for a double age-defense action.",
+      "clinical": "**90%** agree that this routine reduces the appearance of wrinkles.*\n\n**82%** agree that skin complexion is harmonized.*\n\n**82%** agree that skin complexion is brighter and more even.*\n\n*In vivo study of the efficacy of Tri Vita C30 combined with Advanced Cleanser and Sun Ceutic 50+ tinted on 20 females from 45 to 60 days.",
+      "benefit_details": "- Skin looks younger and healthier\n- Skin appears more radiant",
+      "protocol": "- Apply on clean skin\n- Use in the **evening**\n- 3-month treatment recommended\n- Avoid the eye contour area\n\nFor first use, **introduce progressively** into your skincare routine.\n\n**Do not combine** with other retinol and/or AHA-based products.\n\n**Avoid sun exposure** and include a high SPF 50 into your regimen.\n\n**Not recommended if pregnant or breastfeeding.**",
+      "how_to_use": "",
+      "faq": [
+        {
+          "q": "Why does the Tri Vita C30 change color?",
+          "a": "The Tri Vita C30 is a product made up of a blend of 3 forms of Vitamin C for a total Vitamin C concentration of 30%. Among the forms of Vitamin C is L-Ascorbic acid at 15%. This molecule is highly sensitive in the presence of certain factors such as high temperatures, oxygen, light, and water. The result is an oxidation reaction that translates into a noticeable change in color over time (from slightly yellow to brown). This phenomenon is, however, natural and expected in a formula containing L-Ascorbic acid at a high percentage. Note that to limit this phenomenon, Dermaceutic has chosen an opaque, airless pack and formulated the product with a minimum amount of water."
+        },
+        {
+          "q": "Why do you use 3 different forms of vitamin C in the Tri Vita C30?",
+          "a": "The combination of three forms of Vitamin C in the Tri Vita C30 creates a unique synergy that optimizes the product's efficacy."
+        },
+        {
+          "q": "Can I use it with pregnancy?",
+          "a": "It is not recommended to use Tri Vita C30 during pregnancy and breastfeeding because of due to the presence of highly concentrated in Vitamin C"
+        }
+      ],
+      "reviews": {
+        "count": 3,
+        "testimonials": [],
+        "entries": [
+          {
+            "title": "Super",
+            "text": "Un bon produit, qui rend la peau plus lumineuse, plus douce"
+          },
+          {
+            "title": "j'adOOOOre",
+            "text": "Le seul produit à la vitamine C qui me donne un teint lumineux ! Et j'en ai essayé beaucoup... J'ai 65 ans, et une peau... facile :))"
+          },
+          {
+            "title": "J'ai fait une allergie",
+            "text": "J'ai fait une allergie, donc pour ma peau réactive ça n'est pas le bon produit."
+          }
+        ],
+        "raw": "Based on 3 reviews\n\n[Write a review](https://www.dermaceutic.com/en/products/tri-vita-c30#)\n\n67%\n\n(2)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n33%\n\n(1)\n\n S\n\nSandrine\n\n**Super**\n\nUn bon produit, qui rend la peau plus lumineuse, plus douce\n\n a\n\namélia\n\n**j'adOOOOre**\n\nLe seul produit à la vitamine C qui me donne un teint lumineux ! Et j'en ai essayé beaucoup... J'ai 65 ans, et une peau... facile :))\n\n A\n\nAnonyme\n\n**J'ai fait une allergie**\n\nJ'ai fait une allergie, donc pour ma peau réactive ça n'est pas le bon produit.\n\nBonjour Colette,\nMerci pour votre retour. Nous sommes désolés que notre produit n’ait pas convenu à votre peau réactive. Nous vous avons également contactée par email pour vous proposer des conseils. N’hésitez pas à nous répondre afin que nous puissions vous aider rapidement.\n\nCordialement,\nL'équipe Dermaceutic\n\n[![Image 26: dermaceutic-white-logo-no-bg](https://www.dermaceutic.com/cdn/shop/files/dermaceutic-white-logo-no-bg.png?v=1727761563&width=516)Dermaceutic](https://www.dermaceutic.com/en)\n\n##### Don't Miss Out – Subscribe to our Newsletter!\n\nEmail\n\nSubmit\n\n##### DERMACEUTIC\n\n- [Dermagazine](https://www.dermaceutic.com/en/blogs/news \"Dermagazine\")\n- [Scientific News](https://www.dermaceutic.com/en/blogs/scientific-news \"Scientific News\")\n- [Formulation Charter](https://www.dermaceutic.com/en/pages/formulation-charter \"Formulation Charter\")\n- [Find Us](https://www.dermaceutic.com/en/pages/find-us \"Find Us\")\n- [CSR Approach](https://www.dermaceutic.com/en/pages/csr-approach \"CSR Approach\")\n\n##### LEGAL\n\n- [Legal Notice](https://www.dermaceutic.com/en/policies/legal-notice \"Legal Notice\")\n- [Terms & Conditions](https://www.dermaceutic.com/en/policies/terms-of-service \"Terms & Conditions\")\n- [Privacy Policy](https://www.dermaceutic.com/en/policies/privacy-policy \"Privacy Policy\")\n- [Shipping Policy](https://www.dermaceutic.com/en/policies/shipping-policy \"Shipping Policy\")\n- [Refund Policy](https://www.dermaceutic.com/en/policies/refund-policy \"Refund Policy\")\n- [Customer Reviews](https://www.dermaceutic.com/en/pages/customer-reviews \"Customer Reviews\")\n- [Loyalty Program Terms and Conditions](https://www.dermaceutic.com/en/pages/conditions-programme-dermaceutic-protocol \"Loyalty Program Terms and Conditions \")\n- [Cookie Policy](https://www.dermaceutic.com/pages/cookie-policy \"Cookie Policy\")\n\n##### GET HELP\n\n- [FAQ](https://www.dermaceutic.com/en/pages/faq \"FAQ\")\n- [Authenticity](https://traceability.dermaceutic.com/ \"Authenticity\")\n- [Customer Service](https://www.dermaceutic.com/pages/help-informations \"Customer Service\")\n- [For Professionals](https://www.dermaceutic.com/en/pages/pro-access \"For Professionals\")\n\n##### Connect\n\n- [](https://www.linkedin.com/company/dermaceutic-laboratoire/ \"LinkedIn\")\n- [](https://www.instagram.com/dermaceutic/ \"Instagram\")\n- [](https://www.facebook.com/dermaceutic \"Facebook\")\n- [](https://www.tiktok.com/@dermaceutic.official \"TikTok\")\n\n*\nDERMACEUTIC\n\n- [Dermagazine](https://www.dermaceutic.com/en/blogs/news \"Dermagazine\")\n- [Scientific News](https://www.dermaceutic.com/en/blogs/scientific-news \"Scientific News\")\n- [Formulation Charter](https://www.dermaceutic.com/en/pages/formulation-charter \"Formulation Charter\")\n- [Find Us](https://www.dermaceutic.com/en/pages/find-us \"Find Us\")\n- [CSR Approach](https://www.dermaceutic.com/en/pages/csr-approach \"CSR Approach\")\n\n*\nLEGAL\n\n- [Legal Notice](https://www.dermaceutic.com/en/policies/legal-notice \"Legal Notice\")\n- [Terms & Conditions](https://www.dermaceutic.com/en/policies/terms-of-service \"Terms & Conditions\")\n- [Privacy Policy](https://www.dermaceutic.com/en/policies/privacy-policy \"Privacy Policy\")\n- [Shipping Policy](https://www.dermaceutic.com/en/policies/shipping-policy \"Shipping Policy\")\n- [Refund Policy](https://www.dermaceutic.com/en/policies/refund-policy \"Refund Policy\")\n- [Customer Reviews](https://www.dermaceutic.com/en/pages/customer-reviews \"Customer Reviews\")\n- [Loyalty Program Terms and Conditions](https://www.dermaceutic.com"
+      },
+      "claims": [
+        "Skintelligent science",
+        "Clinically tested",
+        "Expert in aesthetic dermatology",
+        "Made in France",
+        "Unique formulas",
+        "30,000 skin professionals"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "alt": "TRI VITA C30",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitTriVitaFR-01_2335e496-54ff-4b08-970c-87fadc0a8414.jpg?v=1768316621"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "TRI VITA C30",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitTriVitaFR-02.jpg?v=1768316621"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "TRI VITA C30",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitTriVita.jpg?v=1768316621"
+        }
+      ],
+      "video_urls": [],
+      "warnings": [],
+      "match_notes": [
+        "The official page does not state a size; the client list specifies 30 ml.",
+        "No public price on the official page (sold through skincare professionals or out of stock)."
+      ],
+      "source": "https://www.dermaceutic.com/en/products/tri-vita-c30",
+      "fetched_at": "2026-12-06"
+    },
+    {
+      "slug": "activ-retinol-0-5",
+      "handle": "activ-retinol-0-5",
+      "requested_name": "ACTIV RETINOL 0.5 — Age defense serum",
+      "group": "prevent-stimulate",
+      "group_label": "PREVENT & STIMULATE",
+      "name": "ACTIV RETINOL 0.5",
+      "type": "Age Defense Serum",
+      "tagline": "RETINOL-BASED SERUM",
+      "size": "30 ml",
+      "requested_size": "30 ml",
+      "price_eur": 60.9,
+      "price_display": "€60.90",
+      "sku": "RET0.5030",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "60.90",
+          "sku": "RET0.5030"
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/activ-retinol-0-5",
+      "collections": [
+        "Anti-aging"
+      ],
+      "description": "Activ Retinol 0.5 helps protect the skin from free radical damage and delays the visible signs of premature aging thanks to its optimal retinol* concentration.\n\nThe newly enhanced Activ Retinol formulas feature triple-retinol technology together with strengthened skin-barrier support. By combining two forms of retinol for both immediate and long-lasting action, boosted by a next-generation bio-retinoid, they deliver powerful, clinically proven age-defense results.",
+      "benefits": [
+        "Visibly reduces fine lines & wrinkles",
+        "Smooths skin texture",
+        "Boosts radiance"
+      ],
+      "key_actives": [
+        "0.2% PURE RETINOL",
+        "1% RETINBOOST",
+        "1% CERAMIDES COMPLEX",
+        "VITAMIN C ESTER & VITAMIN E"
+      ],
+      "inci": "Water (Aqua), Pentylene Glycol, Polyglyceryl-10B Stearate, Caprylic/Capric Triglyceride, Diglycerin, Glycine Soja (Soybean) Oil, Undecane, Panthenol, Microcrystalline Cellulose, Retinol, Chlorella Vulgaris Extract, Ascorbyl Tetraisopalmitate,Tocopherol, Sodium Ascorbyl Phosphate, Tocopheryl Acetate, Phospholipids, Sphingolipids, Allantoin, Glycerin, Tridecane, Phosphatidylcholine, Carbomer, Polyglyceryl-10 Laurate, Propanediol, Sodium Gluconate, Xanthan Gum, Coco-Caprylate/ Caprate, Hydrogenated Olive Oil Unsaponi ables, O-Cymen-5-Ol, Sodium Dehydroacetate, Lecithin, Cetyl Alcohol, Sodium Hydroxide, Caesalpinia Spinosa Gum, Oryza Sativa (Rice) Hull Powder, Lactic Acid, Sodium Citrate, P-Anisic Acid.",
+      "suitable_for": "",
+      "formulation": "",
+      "clinical": "- 100% agree that their skin texture is visibly smoother and refined.*\n- 97% agree that their complexion is more even.*\n- 87% agree that wrinkles andfine lines are visibly reduced.*\n\n*In vivo study of Activ Retinol 0.5 on 32 volunteers for 28 days. European independent contract research organization.",
+      "benefit_details": "- Appearance of fine lines and wrinkles is reduced\n- Natural skin radiance appears restored\n- Skin texture is visibly smoother",
+      "protocol": "Combining peels and retinol serums in your skincare can help improve the appearance of fine lines and wrinkles and uneven skin tone. They will also both play a part reducing acne disorders by unclogging pores for peels with AHA or BHA and improving rough texture for retinol serums.\n\nApply to the face and neck in the evening before your daily care.\n\n**Avoid the eye contour area.**",
+      "how_to_use": "Apply to the face and neck in the evening before your daily care.\n\n_Please avoid the eye contour area. Contains Vitamin A. Consider your daily intake before use_",
+      "faq": [
+        {
+          "q": "Is it suitable using Activ Retinol 0.5 during summer?",
+          "a": "Activ Retinol 0.5 is indeed a product that can sensitize and make the skin more reactive when used too often. This is due to Retinol, a very powerful molecule recognized as one of the standard active ingredients for anti-aging (because it stimulates fibroblasts to reinforce the structure) and its \"irritating\" effects are mainly due to its action that stimulates cell renewal which provides a beautiful radiance, tightens pores, and gives a smoother skin texture. It is therefore important to avoid using it too intensively and to avoid combinations with other AHA-based products. We do not limit the use of the product to the winter period, but we strongly recommend using it in the evening and spacing out the use if there is discomfort."
+        },
+        {
+          "q": "Is Activ Retinol 0.5 suitable during pregnancy and breastfeeding?",
+          "a": "It is not recommended to use Activ Retinol 0.5 during pregnancy and breastfeeding because of its high concentration of retinol."
+        },
+        {
+          "q": "Can I use Activ Retinol 0.5 with other skincare products?",
+          "a": "We do not limit the use of the product to the winter period, but we strongly recommend using it in the evening and spacing out the use if there is discomfort."
+        }
+      ],
+      "reviews": {
+        "count": 3,
+        "testimonials": [],
+        "entries": [
+          {
+            "title": "Très agressif peau qui me tiraille et me démange",
+            "text": "Très agressif peau qui me tiraille et me démange énormément après l’avoir posé"
+          },
+          {
+            "title": "Ma commande ne m a pas été livrée",
+            "text": "Ma commande ne m a pas été livrée !!!"
+          },
+          {
+            "title": "Je n'ai pas reçu mon colis",
+            "text": "Je n'ai pas reçu mon colis. Service client dit que j'ai reçu et refuse me rembourser ou résoudre ce problème. J'étais le client fidèle est acheter les cosmétiques à la pharmacie avant. Commandé sur site et voilà...pas de produit pas de l'argent. Faites attention"
+          }
+        ],
+        "raw": "Based on 3 reviews\n\n[Write a review](https://www.dermaceutic.com/en/products/activ-retinol-0-5#)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n33%\n\n(1)\n\n0%\n\n(0)\n\n67%\n\n(2)\n\n M\n\nMARIE FADET\n\n**Très agressif peau qui me tiraille et me démange**\n\nTrès agressif peau qui me tiraille et me démange énormément après l’avoir posé\n\nBonjour Madame,\n\nMerci pour votre retour, nous sommes désolés pour votre expérience. Avec le rétinol, ces sensations peuvent arriver. Nous vous conseillons la technique du “sandwich” : crème hydratante → rétinol → crème hydratante, pour améliorer la tolérance.\n\nCordialement,\nLe service client\n\n B\n\nBEATRICE LEROY\n\n**Ma commande ne m a pas été livrée**\n\nMa commande ne m a pas été livrée !!!\n\n A\n\nAnna Vodka\n\n**Je n'ai pas reçu mon colis**\n\nJe n'ai pas reçu mon colis. Service client dit que j'ai reçu et refuse me rembourser ou résoudre ce problème. J'étais le client fidèle est acheter les cosmétiques à la pharmacie avant. Commandé sur site et voilà...pas de produit pas de l'argent. Faites attention"
+      },
+      "claims": [
+        "Skintelligent science",
+        "Clinically tested",
+        "Expert in aesthetic dermatology",
+        "Made in France",
+        "Unique formulas",
+        "30,000 skin professionals"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "alt": "ACTIV RETINOL 0.5",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Visuels_fiches_produits_Activ_Retinol_0.5.jpg?v=1773235809"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "ACTIV RETINOL 0.5",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activ_Retinol_0.5-03.jpg?v=1773235809"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "ACTIV RETINOL 0.5",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activ_Retinol_0.5-02.jpg?v=1773235809"
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "alt": "ACTIV RETINOL 0.5",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activ_Retinol_0.5-01.jpg?v=1773235809"
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "alt": "ACTIV RETINOL 0.5",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FICHEP_1.jpg?v=1783092050"
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "alt": "ACTIV RETINOL 0.5",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activ_Retinol_0.5-05.jpg?v=1773235809"
+        },
+        {
+          "file": "07-visual.jpg",
+          "thumb": "thumbs/07-visual.jpg",
+          "alt": "ACTIV RETINOL 0.5",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FICHEP_4_7a1fb6ef-9338-4fde-8243-1a14615e98ec.jpg?v=1783092050"
+        },
+        {
+          "file": "08-visual.jpg",
+          "thumb": "thumbs/08-visual.jpg",
+          "alt": "ACTIV RETINOL 0.5",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activ_Retinol_0.5-07_9224ab95-a2dd-487e-add3-fac617215cc6.jpg?v=1773235809"
+        }
+      ],
+      "video_urls": [
+        "https://www.dermaceutic.com/cdn/shop/videos/c/vp/518884953f8d4fe8b28d735e04794e9b/518884953f8d4fe8b28d735e04794e9b.HD-1080p-7.2Mbps-61811536.mp4?v=0"
+      ],
+      "warnings": [
+        "*Contains Vitamin A. Consider your daily intake before use."
+      ],
+      "match_notes": [],
+      "source": "https://www.dermaceutic.com/en/products/activ-retinol-0-5",
+      "fetched_at": "2026-12-06"
+    },
+    {
+      "slug": "activ-retinol-1-0",
+      "handle": "activ-retinol-1-0",
+      "requested_name": "ACTIV RETINOL 1.0 — Age defense serum",
+      "group": "prevent-stimulate",
+      "group_label": "PREVENT & STIMULATE",
+      "name": "ACTIV RETINOL 1.0",
+      "type": "Intense Age Defense Serum",
+      "tagline": "RETINOL-BASED SERUM",
+      "size": "30 ml",
+      "requested_size": "30 ml",
+      "price_eur": 68.9,
+      "price_display": "€68.90",
+      "sku": "RET1.0030",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "68.90",
+          "sku": "RET1.0030"
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/activ-retinol-1-0",
+      "collections": [
+        "Anti-aging"
+      ],
+      "description": "Activ Retinol 1.0 helps protect the skin from free radical damage and delays the visible signs of premature aging thanks to its optimal retinol* concentration.\n\nThe newly enhanced Activ Retinol formulas feature triple-retinol technology together with strengthened skin-barrier support. By combining two forms of retinol for both immediate and long-lasting action, boosted by a next-generation bio-retinoid, they deliver powerful, clinically proven age-defense results.",
+      "benefits": [
+        "Visibly reduces fine lines & wrinkles",
+        "Smooths skin texture",
+        "Boosts radiance"
+      ],
+      "key_actives": [
+        "0.3% PURE RETINOL",
+        "1% RETINBOOST",
+        "1% CERAMIDES COMPLEX",
+        "VITAMIN C ESTER & VITAMIN E"
+      ],
+      "inci": "Water (Aqua), Pentylene Glycol, Polyglyceryl-10B Stearate, Caprylic/Capric Triglyceride, Diglycerin, Glycine Soja (Soybean) Oil, Undecane, Panthenol, Microcrystalline Cellulose, Retinol, Chlorella Vulgaris Extract, Ascorbyl Tetraisopalmitate,Tocopherol, Sodium Ascorbyl Phosphate, Tocopheryl Acetate, Phospholipids, Sphingolipids, Allantoin, Glycerin, Tridecane, Phosphatidylcholine, Carbomer, Polyglyceryl-10 Laurate, Propanediol, Sodium Gluconate, Xanthan Gum, Coco-Caprylate/ Caprate, Hydrogenated Olive Oil Unsaponi ables, O-Cymen-5-Ol, Sodium Dehydroacetate, Lecithin, Cetyl Alcohol, Sodium Hydroxide, Caesalpinia Spinosa Gum, Oryza Sativa (Rice) Hull Powder, Lactic Acid, Sodium Citrate, P-Anisic Acid.",
+      "suitable_for": "",
+      "formulation": "",
+      "clinical": "",
+      "benefit_details": "- Appearance of fine lines & wrinkles is reduced\n- Skin texture is visibly smoother\n- Complexion is more radiant",
+      "protocol": "- Apply to the face and neck in the evening before your daily care.\n- Avoid the eye contour area.\n\nCombining peels and retinol serums in your skincare can help improve the appearance of fine lines and wrinkles and uneven skin tone. They will also both play a part reducing acne disorders by unclogging pores for peels with AHA or BHA and improving rough texture for retinol serums.",
+      "how_to_use": "Apply to the face and neck in the evening before your daily care.\n\n_Please avoid the eye contour area. Contains Vitamin A. Consider your daily intake before use_",
+      "faq": [
+        {
+          "q": "Is it suitable using Activ Retinol 1.0 during summer?",
+          "a": "Activ Retinol 1.0 is indeed a product that can sensitize and make the skin more reactive when used too often. This is due to Retinol, a very powerful molecule recognized as one of the standard active ingredients for anti-aging (because it stimulates fibroblasts to reinforce the structure) and its \"irritating\" effects are mainly due to its action that stimulates cell renewal which provides a beautiful radiance, tightens pores, and gives a smoother skin texture. It is therefore important to avoid using it too intensively and to avoid combinations with other AHA-based products. We do not limit the use of the product to the winter period, but we strongly recommend using it in the evening and spacing out the use if there is discomfort."
+        },
+        {
+          "q": "Is Activ Retinol 1.0 suitable during pregnancy and breastfeeding?",
+          "a": "It is not recommended to use Activ Retinol 1.0 during pregnancy and breastfeeding because of its high concentration of retinol."
+        }
+      ],
+      "reviews": {
+        "count": 7,
+        "testimonials": [],
+        "entries": [
+          {
+            "title": "Produit efficace",
+            "text": "Je suis satisfait de mon achat, j'utilise régulièrement ce produit qui marche bien sur moi."
+          },
+          {
+            "title": "encore trop tot pour donner un",
+            "text": "encore trop tot pour donner un avis"
+          },
+          {
+            "title": "J ai commencé depuis 2 mois et je constate une",
+            "text": "J ai commencé depuis 2 mois et je constate une nette amélioration de ma peu"
+          },
+          {
+            "title": "Peau plus lisse et plus ferme",
+            "text": "Peau plus lisse et plus ferme."
+          },
+          {
+            "title": "Impeccable Ma peaule tolère très bien",
+            "text": "Impeccable"
+          }
+        ],
+        "raw": "Based on 7 reviews\n\n[Write a review](https://www.dermaceutic.com/en/products/activ-retinol-1-0#)\n\n57%\n\n(4)\n\n14%\n\n(1)\n\n29%\n\n(2)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n A\n\nAnonyme\n\n**Produit efficace**\n\nJe suis satisfait de mon achat, j'utilise régulièrement ce produit qui marche bien sur moi.\n\n j\n\njacqueline guitton\n\n**encore trop tot pour donner un**\n\nencore trop tot pour donner un avis\n\n A\n\nAnonyme\n\n**J ai commencé depuis 2 mois et je constate une**\n\nJ ai commencé depuis 2 mois et je constate une nette amélioration de ma peu\n\n S\n\nStéphanie Lorenzini\n\n**Peau plus lisse et plus ferme**\n\nPeau plus lisse et plus ferme.\nTeint amélioré.\nJe peux l'utiliser quotidiennement avant la crème Regen.\n\n S\n\nStéphanie Lorenzini\n\n**Impeccable Ma peaule tolère très bien**\n\nImpeccable\nMa peaule tolère très bien, je l’utilise 2 fois par semaine (en alternance avec l’acide glycolique) et on voit déjà les effets\n\n[1](https://www.dermaceutic.com/en/products/activ-retinol-1-0)[2](https://www.dermaceutic.com/en/products/activ-retinol-1-0)[](https://www.dermaceutic.com/en/products/activ-retinol-1-0)[](https://www.dermaceutic.com/en/products/activ-retinol-1-0)"
+      },
+      "claims": [
+        "Skintelligent science",
+        "Clinically tested",
+        "Expert in aesthetic dermatology",
+        "Made in France",
+        "Unique formulas",
+        "30,000 skin professionals"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "alt": "ACTIV RETINOL 1.0",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Best_seller_Activ_Retinol_1.0.jpg?v=1770214979"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "ACTIV RETINOL 1.0",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activ_Retinol_1.0-03.jpg?v=1770214738"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "ACTIV RETINOL 1.0",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activ_Retinol_1.0-02.jpg?v=1770214738"
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "alt": "ACTIV RETINOL 1.0",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activ_Retinol_1.0-01.jpg?v=1770214738"
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "alt": "ACTIV RETINOL 1.0",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activ_Retinol_1.0-05.jpg?v=1770214738"
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "alt": "ACTIV RETINOL 1.0",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FICHEP_4_413b70ad-d7f3-4578-bed7-84b3b1e8ae12.jpg?v=1783090783"
+        },
+        {
+          "file": "07-visual.jpg",
+          "thumb": "thumbs/07-visual.jpg",
+          "alt": "ACTIV RETINOL 1.0",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activ_Retinol_1.0-07_450a534a-f608-45a6-8221-2520ad9aec30.jpg?v=1770214738"
+        }
+      ],
+      "video_urls": [
+        "https://www.dermaceutic.com/cdn/shop/videos/c/vp/35ae14f48cea4f90902ef8a6f5eefe6f/35ae14f48cea4f90902ef8a6f5eefe6f.HD-1080p-7.2Mbps-61715353.mp4?v=0"
+      ],
+      "warnings": [
+        "*Contains Vitamin A. Consider your daily intake before use."
+      ],
+      "match_notes": [],
+      "source": "https://www.dermaceutic.com/en/products/activ-retinol-1-0",
+      "fetched_at": "2026-12-06"
+    },
+    {
+      "slug": "light-ceutic",
+      "handle": "light-ceutic",
+      "requested_name": "LIGHT CEUTIC — Unifying night cream",
+      "group": "prevent-stimulate",
+      "group_label": "PREVENT & STIMULATE",
+      "name": "LIGHT CEUTIC",
+      "type": "Unifying Night Cream",
+      "tagline": "UNIFYING NIGHT CREAM",
+      "size": "40 ml",
+      "requested_size": "40 ml",
+      "price_eur": 42.9,
+      "price_display": "€42.90",
+      "sku": "LIGHTC040",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "42.90",
+          "sku": "LIGHTC040"
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/light-ceutic",
+      "collections": [
+        "Cosmeceuticals"
+      ],
+      "description": "Gentle exfoliator reduces the appearance of pigment spots. Our unique formula combines the potent actions of glycolic acid, phytic acid, and vitamin C to naturally regenerate your skin overnight, resulting in a smoother, more even complexion.\n\nLight Ceutic is perfect for those with irregular and dull skin tones, offering a brightening and unifying effect.",
+      "benefits": [
+        "Removes dead skin cells to reveal smoother, fresher skin.",
+        "Reduces the appearance of pigment spots for a more even skin tone."
+      ],
+      "key_actives": [
+        "5.6% GLYCOLIC ACID",
+        "2% PHYTIC ACID",
+        "3% VITAMIN C COMPLEX"
+      ],
+      "inci": "Water (Aqua), Caprylic/Capric Triglyceride,Glycolic Acid, Glycerin, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Ascorbyl Methylsilanol Pectinate, Sodium Hydroxide, Phytic Acid, Steareth-21, Gluconolactone, Steareth-2, Tocopheryl Acetate, Tocopherol, Cholesterol, Sclerotium Gum, Lecithin, Helianthus Annuus (Sun ower) Seed Oil, Silica, Calcium Gluconate, Xanthan Gum, Squalane, Pullulan, Sorbitan Isostearate, Tetrasodium Glutamate Diacetate, Ethylhexylglycerin, Polysorbate 60, Citronellyl Methylcrotonate, Phenethyl Alcohol, Methylpropanediol, Sodium Benzoate, Fragrance (Parfum).",
+      "suitable_for": "Suitable for all skin types",
+      "formulation": "**INNOVATIVE EMULSIFIER**  \n Thanks to the use of phospholipids which form lamellar structures, this new innovative emulsifier improves product texture, enables enhanced bioavailability and boosts active ingredient penetration.\n\nOur LIGHT CEUTIC glycolic acid's purity is >99,9%. One of the purest on the market.",
+      "clinical": "14% increase in complexion luminosity.*\n\n12% reduction in crow’s feet wrinkles.*\n\n_*In vivo study of Light Ceutic combined with C25 Cream on 20 volunteers for 56 days. European independent contract research organization._",
+      "benefit_details": "- Natural skin radiance appears restored\n- Overall complexion is visibly harmonized",
+      "protocol": "Revitalize and brighten your complexion with the powerful combination of Foamer 15, Light Ceutic, and C25 Cream.\n\nThis expert trio works together to smooth skin texture, restore radiance, and protect against oxidative stress for a more luminous, even complexion.\n\n- Restores natural skin radiance\n- Visibly harmonizes overall complexion\n- Protects against oxidative stress and reduces the appearance of fine lines and wrinkles\n\nAll skin types.\n\nRoutine\n\nFoamer 15: Once a day on clean, dry skin.\n\nMorning: Apply C25 Cream, a powerful antioxidant formula to protect and brighten the skin.\n\nEvening: Apply Light Ceutic, a gentle resurfacing treatment that smooths and evens the complexion.",
+      "how_to_use": "Cleanse your skin\n\nApply to face and neck area, to be used in the evening.\n\n_*Avoid the eye contour area._",
+      "faq": [
+        {
+          "q": "Does Light Ceutic suitable during pregnancy or breastfeeding?",
+          "a": "It's not recommended to use Light Ceutic during pregnancy or breastfeeding due to the presence of fruit acids such as Glycolic acid in high concentration."
+        },
+        {
+          "q": "Does Light Ceutic suitable for sensitive skin?",
+          "a": "You can use Light Ceutic if you have sensitive skin but apply it every other night."
+        },
+        {
+          "q": "Can I use Light Ceutic with other products?",
+          "a": "You can use Light Ceutic before your hydrating cream."
+        }
+      ],
+      "reviews": {
+        "count": 3,
+        "testimonials": [],
+        "entries": [
+          {
+            "title": "Bon produit",
+            "text": "Bon produit. Bien hydratant et léger. Parfait pour la nuit. Teint plus net en combinaison avec le Foamer 15."
+          },
+          {
+            "title": "Le dosage du produit ne correspond pas à celui commandéqui figurait bien sur le site et que",
+            "text": "Le dosage du produit ne correspond pas à celui commandéqui figurait bien sur le site et que j'utilise déjà,"
+          },
+          {
+            "title": "J'étais surprise du nouveau contenant",
+            "text": "J'étais surprise du nouveau contenant, mais le produit est toujours aussi éfficace."
+          }
+        ],
+        "raw": "Based on 3 reviews\n\n[Write a review](https://www.dermaceutic.com/en/products/light-ceutic#)\n\n67%\n\n(2)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n33%\n\n(1)\n\n V\n\nValeri\n\n**Bon produit**\n\nBon produit. Bien hydratant et léger. Parfait pour la nuit. Teint plus net en combinaison avec le Foamer 15.\n\n M\n\nMarie iribarne\n\n**Le dosage du produit ne correspond pas à celui commandéqui figurait bien sur le site et que**\n\nLe dosage du produit ne correspond pas à celui commandéqui figurait bien sur le site et que j'utilise déjà,\n\n A\n\nAnonyme\n\n**J'étais surprise du nouveau contenant**\n\nJ'étais surprise du nouveau contenant, mais le produit est toujours aussi éfficace."
+      },
+      "claims": [
+        "Skintelligent science",
+        "Clinically tested",
+        "Expert in aesthetic dermatology",
+        "Made in France",
+        "Unique formulas",
+        "30,000 skin professionals"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "alt": "LIGHT CEUTIC",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Light_Ceutic.jpg?v=1761213764"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "LIGHT CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Light_Ceutic-03.jpg?v=1765187778"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "LIGHT CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Light_Ceutic-02.jpg?v=1765187778"
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "alt": "LIGHT CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Light_Ceutic-01.jpg?v=1765187778"
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "alt": "LIGHT CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Light_Ceutic-04.jpg?v=1765187677"
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "alt": "LIGHT CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Light_Ceutic-05.jpg?v=1765187677"
+        },
+        {
+          "file": "07-visual.jpg",
+          "thumb": "thumbs/07-visual.jpg",
+          "alt": "LIGHT CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Light_Ceutic-06.jpg?v=1765187677"
+        },
+        {
+          "file": "08-visual.jpg",
+          "thumb": "thumbs/08-visual.jpg",
+          "alt": "LIGHT CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Light_Ceutic-07.jpg?v=1765187678"
+        }
+      ],
+      "video_urls": [
+        "https://www.dermaceutic.com/cdn/shop/videos/c/vp/c3ba8531703343929c4d53479d0d8844/c3ba8531703343929c4d53479d0d8844.HD-1080p-7.2Mbps-61524118.mp4?v=0"
+      ],
+      "warnings": [],
+      "match_notes": [],
+      "source": "https://www.dermaceutic.com/en/products/light-ceutic",
+      "fetched_at": "2026-12-06"
+    },
+    {
+      "slug": "actibiome",
+      "handle": "actibiome",
+      "requested_name": "ACTIVABIOME — Acne-prone skin night cream",
+      "group": "prevent-stimulate",
+      "group_label": "PREVENT & STIMULATE",
+      "name": "ACTIVABIOME",
+      "type": "Acne-Prone Skin Night Cream",
+      "tagline": "ACNE-PRONE SKIN NIGHT CREAM",
+      "size": "40 ml",
+      "requested_size": "40 ml",
+      "price_eur": 43.9,
+      "price_display": "€43.90",
+      "sku": "ACTBIO040",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "43.90",
+          "sku": "ACTBIO040"
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/actibiome",
+      "collections": [
+        "Acne prone"
+      ],
+      "description": "Activabiome is perfect for acne-prone skin, offering essential nutrients in a powerful formula. This night cream fights harmful bacteria, reduces excess sebum, and s upports the skin’s natural microbiota for a balanced complexion.\n\nIts powerful acids work overnight to enhance skin regeneration and diminish imperfections. With comedolytic and keratolytic action, it exfoliates, unclogs pores, and refines skin texture. It also reduces redness and soothes the skin.",
+      "benefits": [
+        "Skin imperfections and redness are visibly reduced",
+        "Pores are tightened and skin is smoothed",
+        "Skin microbiota is supported for clear and healthy skin"
+      ],
+      "key_actives": [
+        "7% GLYCOLIC ACID",
+        "1% SALICYLIC ACID",
+        "2% PURIFYING ACTIVE",
+        "2% MICROBIOTA REGULATOR"
+      ],
+      "inci": "Water (Aqua), Caprylic/Capric Triglyceride, Glycolic Acid, Propylene Glycol, Dimethicone, Glycerin, Betaine, Cetearyl Alcohol, Glyceryl Stearate, PEG-100 Stearate, Ammonia, Salicylic Acid, Zinc Sulfate, Chlorella Vulgaris Extract, Laminaria Digitata Extract, Maris Aqua (Sea Water), Saccharide Isomerate, Tetrasodium Glutamate Diacetate, Hydrolyzed Algin, Sclerotium Gum, Citronellyl Methylcrotonate, Fragrance (Parfum), Phenethyl Alcohol, Chlorphenesin, Sodium Hydroxide, O-Cymen-5-Ol.",
+      "suitable_for": "Suitable for all skin types",
+      "formulation": "",
+      "clinical": "**100%** of patients agree that skin feels healthy and fresh after following the protocol.*\n\n**100%** of patients agree that the protocol tightens pores, reduces imperfections and redness.*\n\n**100%** of patient agree that skin is free from impurities, clear and smooth.*\n\n**-65%** reduction in papules when used in combination with Oxybiome micellar water.*\n\n_*In vivo study of Oxybiome in combination with Activabiome on 23 volunteers for 28 days. European independent contract research organization._",
+      "benefit_details": "- Skin imperfections and redness are visibly reduced\n- Pores are tightened and skin is smoothed\n- Skin microbiota is supported for clear and healthy skin",
+      "protocol": "The Oxybiome and Activabiome dual protocol effectively targets imperfections while preserving the cutaneous flora. For optimal results, we advise following this protocol for at least 28 days as part of your daily skincare routine.\n\n**STEP 01**: purify your skin with Oxybiome micellar water. Apply to the face and ayes twice a day with a cotton pad.\n\n**STEP 02**: Stimulate your skin with Activabiome night cream. Apply to the face and neck area in the evening.",
+      "how_to_use": "Evening: Apply Activabiome to dry skin to promote skin regeneration and reduce imperfections overnight.",
+      "faq": [
+        {
+          "q": "Is Activabiome suitable for sensitive skin?",
+          "a": "You can use Activabiome if you have sensitive skin but apply it every other night."
+        },
+        {
+          "q": "Can I use Activabiome during pregnancy or breasfeeding?",
+          "a": "It's not recommended to use Activabiome during pregnancy or breastfeeding due to the presence of fruit acids such as Glycolic acid in high concentration."
+        },
+        {
+          "q": "Can I use Activabiome with other skincare products?",
+          "a": "Yes you can use Activabiome with other products."
+        }
+      ],
+      "reviews": {
+        "count": 0,
+        "testimonials": [],
+        "entries": [],
+        "raw": ""
+      },
+      "claims": [
+        "Skintelligent science",
+        "Clinically tested",
+        "Expert in aesthetic dermatology",
+        "Made in France",
+        "Unique formulas",
+        "30,000 skin professionals"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "alt": "ACTIVABIOME",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Activabiome.jpg?v=1761213718"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "ACTIVABIOME",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activabiome-03.jpg?v=1765453289"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "ACTIVABIOME",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activabiome-02.jpg?v=1765453289"
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "alt": "ACTIVABIOME",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activabiome-01.jpg?v=1765453289"
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "alt": "ACTIVABIOME",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activabiome-04_1e2e8b18-26cc-44b5-8c0d-a699d40cad8c.jpg?v=1772704003"
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "alt": "ACTIVABIOME",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activabiome-05.jpg?v=1772704003"
+        },
+        {
+          "file": "07-visual.jpg",
+          "thumb": "thumbs/07-visual.jpg",
+          "alt": "ACTIVABIOME",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activabiome-06_7d16f339-2ccf-4a0d-90eb-3350b7db776f.jpg?v=1772704003"
+        },
+        {
+          "file": "08-visual.jpg",
+          "thumb": "thumbs/08-visual.jpg",
+          "alt": "ACTIVABIOME",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activabiome-07_a45a0852-cd27-4ab9-bcea-c89ad8493351.jpg?v=1772703992"
+        }
+      ],
+      "video_urls": [
+        "https://www.dermaceutic.com/cdn/shop/videos/c/vp/f7b16093790d459abc9dcde7af3a7299/f7b16093790d459abc9dcde7af3a7299.HD-1080p-7.2Mbps-61524119.mp4?v=0"
+      ],
+      "warnings": [],
+      "match_notes": [],
+      "source": "https://www.dermaceutic.com/en/products/actibiome",
+      "fetched_at": "2026-12-06"
+    },
+    {
+      "slug": "turn-over-15",
+      "handle": "turn-over-15",
+      "requested_name": "TURN OVER 15 — Smoothing night cream",
+      "group": "prevent-stimulate",
+      "group_label": "PREVENT & STIMULATE",
+      "name": "TURN OVER 15",
+      "type": "Smoothing Night Cream",
+      "tagline": "INTENSE SMOOTHING NIGHT CREAM",
+      "size": "",
+      "requested_size": "40 ml",
+      "price_eur": 43.9,
+      "price_display": "€43.90",
+      "sku": "TURN15040",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "43.90",
+          "sku": "TURN15040"
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/turn-over-15",
+      "collections": [
+        "Anti-aging"
+      ],
+      "description": "Turn Over 15, the newest addition to the stimulate action, designed to complement the existing Turn Over 10. With a higher concentration of pure glycolic acid at 15%, Turn Over 15 offers a more intensive exfoliating and smoothing action to address more advanced signs of skin aging. Night after night, it helps to reveal visibly smoother and more radiant skin.",
+      "benefits": [
+        "Improves cell renewal",
+        "Visibly reduces wrinkles",
+        "Smoothes the skin",
+        "Restores skin radiance"
+      ],
+      "key_actives": [
+        "15% GLYCOLIC ACID"
+      ],
+      "inci": "Water (Aqua), Glycolic Acid, Caprylic/Capric Triglyceride, Glycerin, Cetearyl Alcohol, PEG-40 Stearate, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polysorbate 80, Dimethicone, Ammonia, Magnesium Aluminum Silicate, Cholesterol, Squalane, Xanthan Gum, Disodium EDTA, Polysorbate 60, Sorbitan Isostearate, Octadecyl Di-T-Butyl-4-Hydroxyhydrocinnamate.",
+      "suitable_for": "Suitable for all skin types",
+      "formulation": "The ideal pH for a product formulated with 15% glycolic acid lies between 3.0 and 4.0, where it remains most effective and stable. This pH range optimizes efficacy while ensuring a good tolerance, as it guarantees that a higher proportion of glycolic acid is in its active, free acid form, crucial for optimal skin penetration and cell renewal.\n\nBy formulating Turn Over 15 at a pH of 3.0 to 3.5, the product delivers its benefits in the most effective way, ensuring optimal yet safe exfoliation and skin renewal",
+      "clinical": "100% of patients agree that after using Turn Over 15 for  \n 56 days*:\n\n- Fine lines & wrinkles are visibly reduced\n- Their skin is smoother & more toned\n- Their skin looks more radiant\n\n-16% in wrinkle volume.\n\n-6% in average relief indicating reduced wrinkle depth.\n\n+117% smoother skin.\n\n+113% more even skin tone.\n\n*In vivo study of Turn Over 15 on 21 volunteers for 56 days. European independent contract research organization.",
+      "benefit_details": "- Skin is smoother\n- Skin appears rejuvenated\n- Signs of skin aging are visibly reduced",
+      "protocol": "Apply to face and neck area in the evening. Avoid the eye contour area.\n\nFREQUENCY\n\nBeginner: Every other night > Increase after 2 weeks Advanced: Nightly for maximum results",
+      "how_to_use": "Cleanse your skin& apply to face and neck area.\n\nTo be used in the evening.\n\n_*Avoid the eye contour area_",
+      "faq": [
+        {
+          "q": "Turn Over is suitable for all skin types?",
+          "a": "Yes! Turn Over is suitable for all skin types."
+        },
+        {
+          "q": "Can I use it with pregnancy?",
+          "a": "During pregnancy or breastfeeding, it is not recommended to use Turn Over due to the presence of fruit acids such as Glycolic acid in high concentration"
+        }
+      ],
+      "reviews": {
+        "count": 10,
+        "testimonials": [],
+        "entries": [
+          {
+            "title": "J ai pas encore d expérience mais apparemment un",
+            "text": "J ai pas encore d expérience mais apparemment un peu moins de rides"
+          },
+          {
+            "title": "j'ai eu la pèche très sèche",
+            "text": "j'ai eu la pèche très sèche, comme squamée, avec des picotements,"
+          },
+          {
+            "title": "À utiliser le soir et avec précaution",
+            "text": "Bonne crème mais à utiliser avec parcimonie car a tendance à piquer sur certaines zones du visage."
+          },
+          {
+            "title": "turnover 15 agréablement surprise",
+            "text": "Je viensde découvrir le produit turnover 15 et je le préfère au 10."
+          },
+          {
+            "title": "Un vrai booster pour la peau !",
+            "text": "J'ai essayé plusieurs crème avant, mais la Turn over 15 fait vraiment la différence, un vrai booster pour la peau !"
+          }
+        ],
+        "raw": "Based on 10 reviews\n\n[Write a review](https://www.dermaceutic.com/en/products/turn-over-15#)\n\n40%\n\n(4)\n\n30%\n\n(3)\n\n20%\n\n(2)\n\n0%\n\n(0)\n\n10%\n\n(1)\n\n[100.0](https://www.dermaceutic.com/en/products/turn-over-15)\n\n[88.9](https://www.dermaceutic.com/en/products/turn-over-15)\n\n I\n\nIrma Devaux\n\n**J ai pas encore d expérience mais apparemment un**\n\nJ ai pas encore d expérience mais apparemment un peu moins de rides\n\n k\n\nkatie Gentil\n\n**j'ai eu la pèche très sèche**\n\nj'ai eu la pèche très sèche, comme squamée, avec des picotements,\nce produit est trop fort\n\nBonjour Madame,\n\nMerci pour votre retour, nous sommes désolés pour votre expérience.\nNous venons de vous envoyer un email afin de mieux comprendre votre type de peau et vous proposer une solution adaptée.\n\nCordialement,\nLe service client\n\n M\n\nMartine S\n\n**À utiliser le soir et avec précaution**\n\nBonne crème mais à utiliser avec parcimonie car a tendance à piquer sur certaines zones du visage.\nC’est sûrement dû à son efficacité.\nSatisfaite tout de même du produit.\n\n S\n\nSOPHIE Le Visage\n\n**turnover 15 agréablement surprise**\n\nJe viensde découvrir le produit turnover 15 et je le préfère au 10.\n\n A\n\nAnonyme\n\n**Un vrai booster pour la peau !**\n\nJ'ai essayé plusieurs crème avant, mais la Turn over 15 fait vraiment la différence, un vrai booster pour la peau !\n\n[1](https://www.dermaceutic.com/en/products/turn-over-15)[2](https://www.dermaceutic.com/en/products/turn-over-15)[](https://www.dermaceutic.com/en/products/turn-over-15)[](https://www.dermaceutic.com/en/products/turn-over-15)"
+      },
+      "claims": [
+        "Skintelligent science",
+        "Clinically tested",
+        "Expert in aesthetic dermatology",
+        "Made in France",
+        "Unique formulas",
+        "30,000 skin professionals"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "alt": "TURN OVER 15",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Turn_Over_15.jpg?v=1761214072"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "TURN OVER 15",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Turn_Over_15-03.jpg?v=1765453362"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "TURN OVER 15",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Turn_Over_15-02.jpg?v=1765453362"
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "alt": "TURN OVER 15",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Turn_Over_15-01.jpg?v=1765453362"
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "alt": "TURN OVER 15",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Turn_Over_15-04_fe46cc0e-d2e4-40e6-973a-9591be2dc361.jpg?v=1772638369"
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "alt": "TURN OVER 15",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Turn_Over_15-05.jpg?v=1772638369"
+        },
+        {
+          "file": "07-visual.jpg",
+          "thumb": "thumbs/07-visual.jpg",
+          "alt": "TURN OVER 15",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Turn_Over_15-06.jpg?v=1772638369"
+        },
+        {
+          "file": "08-visual.jpg",
+          "thumb": "thumbs/08-visual.jpg",
+          "alt": "TURN OVER 15",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Turn_Over_15-07_fc86d016-cafb-49ae-b895-f2a2de735af8.jpg?v=1772638369"
+        }
+      ],
+      "video_urls": [
+        "https://www.dermaceutic.com/cdn/shop/videos/c/vp/71390fed8b6a4b91bdaf5959e12eb3d1/71390fed8b6a4b91bdaf5959e12eb3d1.HD-1080p-7.2Mbps-61524121.mp4?v=0"
+      ],
+      "warnings": [],
+      "match_notes": [
+        "The official page does not state a size; the client list specifies 40 ml."
+      ],
+      "source": "https://www.dermaceutic.com/en/products/turn-over-15",
+      "fetched_at": "2026-12-06"
+    },
+    {
+      "slug": "hyal-ceutic-redens",
+      "handle": "hyal-ceutic-redens",
+      "requested_name": "HYAL CEUTIC | REDENS+ — Rich redensifying cream",
+      "group": "restore-protect",
+      "group_label": "RESTORE & PROTECT",
+      "name": "HYAL CEUTIC REDENS+",
+      "type": "Rich Redensifying Cream",
+      "tagline": "Rich redensifying cream for mature skin",
+      "size": "",
+      "requested_size": "50 ml",
+      "price_eur": 55.9,
+      "price_display": "€55.90",
+      "sku": "HYALRE050",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "55.90",
+          "sku": "HYALRE050"
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/hyal-ceutic-redens",
+      "collections": [
+        "Anti-aging"
+      ],
+      "description": "This rich redensifying cream is specially formulated to address advanced signs of aging with:\n\nHyal Ceutic Redens+ has been rigorously formulated to meet the specific needs and physiological changes of very mature skin. It is indicated for advanced signs of cutaneous aging, loss of density and dehydration.",
+      "benefits": [
+        "A clinically proven remodeling action targeting the SENEB zone.",
+        "Enhanced hydration and nutrition, thanks to powerful active ingredients like hyaluronic acid, ceramides, and L-MTX."
+      ],
+      "key_actives": [
+        "POLYGLUTAMIC ACID",
+        "HYALURONIC ACID",
+        "CERAMIDES"
+      ],
+      "inci": "Water (Aqua), Glycerin, Caprylic/Capric Triglyceride, Cetearyl Alcohol, Butyrospermum Parkii (Shea) Butter, Glyceryl Stearate, Glyceryl Stearate Citrate, Olus Oil (Vegetable Oil), Simmondsia Chinensis (Jojoba) Seed Oil, Pentylene Glycol, Myristyl Myristate, Hydrolyzed Hyaluronic Acid, Sodium Hyaluronate, Natto Gum, Salicyloyl Phytosphingosine, Pistacia Lentiscus (Mastic) Gum, Hydrolyzed Rhodophyceae Extract, Tocopheryl Acetate, Glycine Soja (Soybean) Oil, Candelilla Cera (Euphorbia Cerifera (Candelilla) Wax), Glyceryl Caprylate, Sodium Stearoyl Glutamate, Microcrystalline Cellulose, Hydrogenated Vegetable Oil, Butylene Glycol, Polyacrylate Crosspolymer-6, Sodium Benzoate, Xanthan Gum, Cellulose Gum, Sodium Chloride, Citric Acid.",
+      "suitable_for": "Suitable for all skin types",
+      "formulation": "What makes Hyal Ceutic Redens+ innovative,superior, and distinctive regarding formulation, active ingredients, technology, quality, or packaging ?\n\n**Active ingredients**:\n\nA unique blend of highly concentrated active ingredients, carefully selected and precisely dosed, incorporating the latest innovations and the purest grades, designed to maximize bioavailability and target the physiological changes associated with skin aging.",
+      "clinical": "",
+      "benefit_details": "- Visibly redefines facial contours\n- Improves skin density & firmness\n- Intensely hydrates & nourishes the skin",
+      "protocol": "This cream targets sagging skin and redefines your facial contours with a formula rich in powerful active ingredients.\n\nGestures that make the difference:\n\n✔️ Apply from the bottom up for a lifting effect.\n\n✔️ Massage gently, following the natural lines of your face.",
+      "how_to_use": "Apply to face and neck area, use morning and evening\n\n- From the bottom up for a lifting effect.\n- Massage gently, following the natural lines of your face.\n\n_*Can be applied to the eye contour area._",
+      "faq": [
+        {
+          "q": "Can I use Hyal Ceutic Redens+ during pregnancy or breastfeeding?",
+          "a": "During pregnancy or breastfeeding, you can use Hyal Ceutic Redens+"
+        },
+        {
+          "q": "Can I use Hyal Ceutic Redens+ if I have a soy allergy?",
+          "a": "When using skincare products, the risk for soy allergies is small or non-existent since the ingredients used have been refined to the point that most of the proteins which may cause allergies have been removed."
+        },
+        {
+          "q": "Can I use Hyal Ceutic Redens+ if I have a nut allergy?",
+          "a": "When using skincare products, the risk for nut allergies is small or non-existent since the ingredients used (for example oils produced from nuts) have been refined to the point that most of the proteins which may cause allergies have been removed."
+        }
+      ],
+      "reviews": {
+        "count": 12,
+        "testimonials": [],
+        "entries": [
+          {
+            "title": "L'incontournable de ma routine beauté du soir",
+            "text": "L'incontournable de ma routine beauté du soir. Tient ses promesses, ma peau se réveille hydratée."
+          },
+          {
+            "title": "Creme incroyable",
+            "text": "Creme incroyable, adopté pour toujours"
+          },
+          {
+            "title": "Excellente réactivité de la marque et crème très agréable et très hydratante",
+            "text": "Excellente réactivité de la marque j’ai eu un problème sur le packaging, la crème est agréable etdonne vraiment du peps à ma peau déshydratée avec des ridules"
+          },
+          {
+            "title": "depuis la réception du produit",
+            "text": "depuis la réception du produit , j'essaie en vain d'ouvrir le contenu, déjà la précédente commande j'avais eu la plus grande difficulte, je ne pense pas recommander ce produit"
+          },
+          {
+            "title": "Je ne peux pas l'utiliser",
+            "text": "Je ne peux pas l'utiliser, je n'arrive pas à ouvrir le pot !!!"
+          }
+        ],
+        "raw": "Based on 12 reviews\n\n[Write a review](https://www.dermaceutic.com/en/products/hyal-ceutic-redens#)\n\n33%\n\n(4)\n\n8%\n\n(1)\n\n8%\n\n(1)\n\n8%\n\n(1)\n\n42%\n\n(5)\n\n[83.3](https://www.dermaceutic.com/en/products/hyal-ceutic-redens)\n\n A\n\nAnonyme\n\n**L'incontournable de ma routine beauté du soir**\n\nL'incontournable de ma routine beauté du soir. Tient ses promesses, ma peau se réveille hydratée.\n\n N\n\nNathalie Tabarini\n\n**Creme incroyable**\n\nCreme incroyable, adopté pour toujours\nTous les soins pour peaux mature sont incroyables une telle différence avec tout ce que j ai pu testé avant de découvrir dermaceutic\n\n d\n\ndelphine Derrier\n\n**Excellente réactivité de la marque et crème très agréable et très hydratante**\n\nExcellente réactivité de la marque j’ai eu un problème sur le packaging, la crème est agréable etdonne vraiment du peps à ma peau déshydratée avec des ridules\nMerci à dermaceutic je recommande fortement de même pour trivita c30 la meilleure du marché pour moi qui l’utilise depuis des années\n\n A\n\nAnonyme\n\n**depuis la réception du produit**\n\ndepuis la réception du produit , j'essaie en vain d'ouvrir le contenu, déjà la précédente commande j'avais eu la plus grande difficulte, je ne pense pas recommander ce produit\n\n E\n\nEmmanuelle Latimier\n\n**Je ne peux pas l'utiliser**\n\nJe ne peux pas l'utiliser, je n'arrive pas à ouvrir le pot !!!\n\n[1](https://www.dermaceutic.com/en/products/hyal-ceutic-redens)[2](https://www.dermaceutic.com/en/products/hyal-ceutic-redens)[3](https://www.dermaceutic.com/en/products/hyal-ceutic-redens)[](https://www.dermaceutic.com/en/products/hyal-ceutic-redens)[](https://www.dermaceutic.com/en/products/hyal-ceutic-redens)"
+      },
+      "claims": [
+        "Skintelligent science",
+        "Clinically tested",
+        "Expert in aesthetic dermatology",
+        "Made in France",
+        "Unique formulas",
+        "30,000 skin professionals"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "alt": "HYAL CEUTIC REDENS+",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Ficheproduit_HyalCeuticRedens.jpg?v=1761212535"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "HYAL CEUTIC REDENS+",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitRedens_-03.jpg?v=1761212571"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "HYAL CEUTIC REDENS+",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitRedens_-02.jpg?v=1761212571"
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "alt": "HYAL CEUTIC REDENS+",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitRedens_-01.jpg?v=1761212571"
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "alt": "HYAL CEUTIC REDENS+",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitRedens_-04.jpg?v=1761212535"
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "alt": "HYAL CEUTIC REDENS+",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitRedens_-05.jpg?v=1761212535"
+        },
+        {
+          "file": "07-visual.jpg",
+          "thumb": "thumbs/07-visual.jpg",
+          "alt": "HYAL CEUTIC REDENS+",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitRedens_-06.jpg?v=1761212535"
+        },
+        {
+          "file": "08-visual.jpg",
+          "thumb": "thumbs/08-visual.jpg",
+          "alt": "HYAL CEUTIC REDENS+",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Derma_Lift_5.0-07_46ec4789-0710-45fc-92f1-4051e874775a.jpg?v=1782304803"
+        }
+      ],
+      "video_urls": [
+        "https://www.dermaceutic.com/cdn/shop/videos/c/vp/e956b110f358475cae99a556354be480/e956b110f358475cae99a556354be480.HD-1080p-7.2Mbps-43525378.mp4?v=0"
+      ],
+      "warnings": [],
+      "match_notes": [
+        "The official page does not state a size; the client list specifies 50 ml."
+      ],
+      "source": "https://www.dermaceutic.com/en/products/hyal-ceutic-redens",
+      "fetched_at": "2026-12-06"
+    },
+    {
+      "slug": "regen-ceutic",
+      "handle": "regen-ceutic",
+      "requested_name": "REGEN CEUTIC — Nourishing hydrating cream",
+      "group": "restore-protect",
+      "group_label": "RESTORE & PROTECT",
+      "name": "REGEN CEUTIC",
+      "type": "Nourishing Hydrating Cream",
+      "tagline": "NOURISHING HYDRATING CREAM",
+      "size": "40 ml",
+      "requested_size": "40 ml",
+      "price_eur": 49.9,
+      "price_display": "€49.90",
+      "sku": "REGENC040",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "49.90",
+          "sku": "REGENC040"
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/regen-ceutic",
+      "collections": [
+        "Anti-aging"
+      ],
+      "description": "Regen Ceutic nourishes and firms the skin with its powerful peptide complex, hyaluronic acid, and antioxidants. This formula enhances the skin's natural protective and reparative abilities, effectively preventing signs of aging.",
+      "benefits": [
+        "Nourishes and firms skin",
+        "Boosts natural protection and repair",
+        "Helps prevent the signs of aging"
+      ],
+      "key_actives": [
+        "3% PEPTIDES COMPLEX",
+        "3% HYALURONIC ACID SOLUTION",
+        "VITAMIN C ESTER",
+        "VITAMIN E",
+        "SHEA BUTTER"
+      ],
+      "inci": "Water (Aqua), Decyl Oleate, Glycerin, Propanediol, Butyrospermum Parkii (Shea) Butter, Neopentyl Glycol Diheptanoate, Glyceryl Stearate Citrate, Isododecane, C12-16 Alcohols, C10-18 Triglycerides, Hydrogenated Vegetable Glycerides, Pentylene Glycol, 1,2-Hexanediol, Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7, Ascorbyl Tetraisopalmitate, Sodium Hyaluronate, Tocopherol, Leontopodium Alpinum Flower/Leaf Extract, Hydrogenated Lecithin, Hydrogenated Palm Glycerides Citrate, Butylene Glycol, Xanthan Gum, Hexamidine Diisethionate, Agar, Palmitic Acid, Sodium Lactate, Carbomer, Coco-Glucoside, Sodium Hydroxide, Citric Acid.",
+      "suitable_for": "Suitable for all skin types",
+      "formulation": "A perfect combination of active ingredients to **boost**skin's natural power to **protect** and **repair** itself.",
+      "clinical": "_+29% increase in hydration.  \n  \n +21% increase in firmness._  \n  \n 100% of patients reported their skin felt more nourished.*\n\n_In vivo study on Regen Ceutic conducted on 22 volunteers over 28 days. Independent European contract research organization._*",
+      "benefit_details": "• Smooths the skin  \n • Provides superior skin comfort  \n • Appearance of wrinkles is visibly reduced",
+      "protocol": "Nourish and restore your skin's firmness with the powerful combination of Foamer 15 and Regen Ceutic.\n\nThis expert duo works together to smooth skin texture, intensely nourish, and restore moisture for a more comfortable skin.\n\n- Deeply hydrates and nourishes the skin\n- Provides superior skin comfort\n- Diminishes the appearance of wrinkles caused by dryness\n\nAll skin types, ideal for dry and dehydrated skin.",
+      "how_to_use": "Apply on dry skin,use morning and evening,can be apply before make-up.\n\n_*Suitable for eye contours_\n\n_*Combinable with Dermaceutic serum_",
+      "faq": [
+        {
+          "q": "Does Regen Ceutic suitable for all skin types?",
+          "a": "Yes Regen Ceutic is suitable for all skin types."
+        },
+        {
+          "q": "Does Regen Ceutic suitable during pregnancy or breastfeeding?",
+          "a": "Yes Regen Ceutic can be used during pregnancy and breastfeeding."
+        },
+        {
+          "q": "Can I use Regen Ceutic if I have nut allergies?",
+          "a": "When using skincare products, the risk for nut allergies is small or non-existent since the ingredients used (for example oils produced from nuts) have been refined to the point that most of the proteins which may cause allergies have been removed."
+        }
+      ],
+      "reviews": {
+        "count": 2,
+        "testimonials": [],
+        "entries": [
+          {
+            "title": "satisfaite",
+            "text": "satisfaite , ma peau ne tiraille plus"
+          },
+          {
+            "title": "Creme parfaite",
+            "text": "Creme parfaite"
+          }
+        ],
+        "raw": "Based on 2 reviews\n\n[Write a review](https://www.dermaceutic.com/en/products/regen-ceutic#)\n\n100%\n\n(2)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n j\n\njacqueline guitton\n\n**satisfaite**\n\nsatisfaite , ma peau ne tiraille plus\n\n A\n\nAnonyme\n\n**Creme parfaite**\n\nCreme parfaite"
+      },
+      "claims": [
+        "Skintelligent science",
+        "Clinically tested",
+        "Expert in aesthetic dermatology",
+        "Made in France",
+        "Unique formulas",
+        "30,000 skin professionals"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "alt": "REGEN CEUTIC",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/RegenCeutic.jpg?v=1768987892"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "REGEN CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitRegenCeutic-03.jpg?v=1768987950"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "REGEN CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitRegenCeutic-02.jpg?v=1768987950"
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "alt": "REGEN CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitRegenCeutic-01.jpg?v=1768987950"
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "alt": "REGEN CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitRegenCeutic-04.jpg?v=1768987892"
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "alt": "REGEN CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitRegenCeutic-05.jpg?v=1768987892"
+        },
+        {
+          "file": "07-visual.jpg",
+          "thumb": "thumbs/07-visual.jpg",
+          "alt": "REGEN CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Regen_Ceutic-06.jpg?v=1772704047"
+        },
+        {
+          "file": "08-visual.jpg",
+          "thumb": "thumbs/08-visual.jpg",
+          "alt": "REGEN CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitRegenCeutic-07.jpg?v=1772704047"
+        }
+      ],
+      "video_urls": [
+        "https://www.dermaceutic.com/cdn/shop/videos/c/vp/7d05aae264c64d9c803bc04601bd504c/7d05aae264c64d9c803bc04601bd504c.HD-1080p-7.2Mbps-61714666.mp4?v=0"
+      ],
+      "warnings": [],
+      "match_notes": [],
+      "source": "https://www.dermaceutic.com/en/products/regen-ceutic",
+      "fetched_at": "2026-12-06"
+    },
+    {
+      "slug": "k-ceutic",
+      "handle": "k-ceutic",
+      "requested_name": "K CEUTIC — Post-treatment cream SPF 50+",
+      "group": "restore-protect",
+      "group_label": "RESTORE & PROTECT",
+      "name": "K CEUTIC",
+      "type": "Post-Treatment Cream",
+      "tagline": "POST-TREATMENT CREAM",
+      "size": "30 ml",
+      "requested_size": "30 ml",
+      "price_eur": 38.9,
+      "price_display": "€38.90",
+      "sku": "KCEUTI030",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "38.90",
+          "sku": "KCEUTI030"
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/k-ceutic",
+      "collections": [
+        "Cosmeceuticals"
+      ],
+      "description": "Restore and protect your skin with K Ceutic. This powerful formula delivers essential nutrients and a high SPF 50, offering UVA/UVB protection. For mulated to repair, nourish, protect, and soothe the skin.\n\nFor fragile skin, redness, and post-aesthetic treatments.",
+      "benefits": [
+        "Restores and protects with SPF 50",
+        "Repairs and nourishes skin",
+        "Soothes and reduces redness"
+      ],
+      "key_actives": [
+        "K COMPLEX",
+        "GLYCOPROTEIN",
+        "VITAMINS C & E",
+        "UV FILTERS"
+      ],
+      "inci": "Water (Aqua), Isononyl Isononanoate, Ethylhexyl Methoxycinnamate, Beeswax (Cera Alba), Titanium Dioxide [nano], Glycerin, Homosalate, PEG-30 Dipolyhydroxystearate, Butyl Methoxydibenzoylmethane, Diisopropyl Adipate, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Octyldodecanol, 1,2-Hexanediol, Butyrospermum Parkii (Shea) Butter, Oleic/Linoleic/Linolenic Polyglycerides, Tocopherol, Bisabolol, Zinc Stearate, Oxidized Corn Oil, Hyaluronic Acid, Tocopheryl Acetate, Pseudoalteromonas Ferment Extract, Octyldodecyl Xyloside, Sodium Ascorbyl Phosphate, Dipotassium Glycyrrhizate, Silica, Ammonium Acryloyldimethyltaurate/VP Copolymer, Magnesium Sulfate, Alpha Glucan Oligosaccharide, Methylpropanediol, Sclerotium Gum, Citric Acid, Sodium Benzoate, Dimethicone, O-Cymen-5-Ol, Yellow 5 (CI 19140), Silanetriol, Red 4 (CI 14700), Salicylic Acid, BHT, Sodium Sulfate, Red 33 (CI 17200), Blue 1 (CI 42090), Sodium Hydroxide.",
+      "suitable_for": "",
+      "formulation": "",
+      "clinical": "",
+      "benefit_details": "",
+      "protocol": "",
+      "how_to_use": "",
+      "faq": [],
+      "reviews": {
+        "count": 4,
+        "testimonials": [],
+        "entries": [
+          {
+            "title": "Pas de problème Colis reçu",
+            "text": "Pas de problème"
+          },
+          {
+            "title": "Satisfaite",
+            "text": "Satisfaite"
+          },
+          {
+            "title": "Déçu pour le prix franchement ça vaut pas le coup",
+            "text": "Déçu pour le prix franchement ça vaut pas le coup, j’aimerai recevoir des échantillons afin de tester d’autre produit qui m’intéresse avant de les acheter"
+          },
+          {
+            "title": "Livraison rapide",
+            "text": "Livraison rapide super"
+          }
+        ],
+        "raw": "Based on 4 reviews\n\n[Write a review](https://www.dermaceutic.com/en/products/k-ceutic#)\n\n50%\n\n(2)\n\n25%\n\n(1)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n25%\n\n(1)\n\n A\n\nAnonyme\n\n**Pas de problème Colis reçu**\n\nPas de problème\nColis reçu rapidement\n\n A\n\nAnonyme\n\n**Satisfaite**\n\nSatisfaite\n\n C\n\nCelia Bricquet\n\n**Déçu pour le prix franchement ça vaut pas le coup**\n\nDéçu pour le prix franchement ça vaut pas le coup, j’aimerai recevoir des échantillons afin de tester d’autre produit qui m’intéresse avant de les acheter\n\n V\n\nVeronique fontarosa\n\n**Livraison rapide**\n\nLivraison rapide super"
+      },
+      "claims": [
+        "Made in France"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "alt": "K CEUTIC",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/KCeutic.jpg?v=1768988208"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "K CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitKCeutic-03.jpg?v=1768988208"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "K CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitKCeutic-02.jpg?v=1768988208"
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "alt": "K CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitKCeutic-01.jpg?v=1768988208"
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "alt": "K CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitKCeutic-04.jpg?v=1768988208"
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "alt": "K CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitKCeutic-05.jpg?v=1768988208"
+        },
+        {
+          "file": "07-visual.jpg",
+          "thumb": "thumbs/07-visual.jpg",
+          "alt": "K CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_K_Ceutic-06.jpg?v=1783091642"
+        }
+      ],
+      "video_urls": [
+        "https://www.dermaceutic.com/cdn/shop/videos/c/vp/88eaa717746745918fbf2474961adbb0/88eaa717746745918fbf2474961adbb0.HD-1080p-7.2Mbps-61714663.mp4?v=0"
+      ],
+      "warnings": [],
+      "match_notes": [],
+      "source": "https://www.dermaceutic.com/en/products/k-ceutic",
+      "fetched_at": "2026-12-06"
+    },
+    {
+      "slug": "panthenol-ceutic",
+      "handle": "panthenol-ceutic",
+      "requested_name": "PANTHENOL CEUTIC — Nourishing restoring ointment",
+      "group": "restore-protect",
+      "group_label": "RESTORE & PROTECT",
+      "name": "PANTHENOL CEUTIC",
+      "type": "Nourishing Restoring Ointment",
+      "tagline": "NOURISHING RESTORING OINTMENT",
+      "size": "30 g",
+      "requested_size": "30 g",
+      "price_eur": 23.9,
+      "price_display": "€23.90",
+      "sku": "PANTHE030",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "23.90",
+          "sku": "PANTHE030"
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/panthenol-ceutic",
+      "collections": [
+        "Cosmeceuticals"
+      ],
+      "description": "Restore and deeply nourish your skin with our Panthenol Ceutic. Enriched with panthenol, shea butter, and beeswax,it combines powerful hydrating and repairing actives to soothe the skin.\n\nPerfect for post-aesthetic procedures and suitable for all skin types, especially sensitive and very dry skin.",
+      "benefits": [
+        "Restores and deeply nourishes",
+        "Soothes your skin",
+        "Ideal for sensitive and very dry skin"
+      ],
+      "key_actives": [
+        "5% PANTHENOL",
+        "1% BISABOLOL",
+        "SHEA BUTTER & BEESWAX",
+        "VITAMIN E ESTER"
+      ],
+      "inci": "Paraffinum Liquidum (Mineral Oil), Cera Microcristallina (Microcrystalline Wax), Paraffin, Panthenol, Helianthus Annuus (Sunflower) Seed Oil, Butyrospermum Parkii (Shea) Butter, Cera Alba (Beeswax), Bisabolol, Lanolin, Tocopheryl Acetate.",
+      "suitable_for": "Suitable for all skin types",
+      "formulation": "Its combination of powerful hydrating and repairing actives helps to soothe the skin.\n\nPanthenol is the stable form of panthenoic acid. It is well absorbed by skin and is rapidly converted into panthenoic acid, its active molecule.",
+      "clinical": "",
+      "benefit_details": "- Skin is soothed\n- Skin is highly nourished\n- Suppleness and comfort are restored",
+      "protocol": "",
+      "how_to_use": "Apply on dry skin, only a small amount to tight and itchy areas.\n\n_*Use as often as required,suitable for eye contour_",
+      "faq": [
+        {
+          "q": "Panthenol Ceutic is suitable for all skin types?",
+          "a": "Yes! Panthenol Ceutic restore and nourish your skin. Suitable for all skin types."
+        },
+        {
+          "q": "Can I use Panthenol Ceutic with other products?",
+          "a": "Yes, combine Panthenol Ceutic with other Dermaceutic products for global skin improvement."
+        },
+        {
+          "q": "Does Panthenol Ceutic suitable during pregnancy or breastfeeding?",
+          "a": "Yes! You can use Panthenol Ceutic during pregnancy or breastfeeding."
+        },
+        {
+          "q": "Is Panthenol Ceutic is suitable for patients with nut allergies?",
+          "a": "When using skincare products, the risk for nut allergies is small or non-existent since the ingredients used (for example oils produced from nuts) have been refined to the point that most of the proteins which may cause allergies have been removed."
+        }
+      ],
+      "reviews": {
+        "count": 2,
+        "testimonials": [],
+        "entries": [
+          {
+            "title": "Je connais déjà le produit",
+            "text": "Je cinna"
+          },
+          {
+            "title": "Crème trèshydratante",
+            "text": "Crème très hydratante"
+          }
+        ],
+        "raw": "Based on 2 reviews\n\n[Write a review](https://www.dermaceutic.com/en/products/panthenol-ceutic#)\n\n50%\n\n(1)\n\n50%\n\n(1)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n A\n\nAnonyme\n\n**Je connais déjà le produit**\n\nJe cinna\n\n M\n\nMarie LE PAGE\n\n**Crème trèshydratante**\n\nCrème très hydratante"
+      },
+      "claims": [
+        "Skintelligent science",
+        "Clinically tested",
+        "Expert in aesthetic dermatology",
+        "Made in France",
+        "Unique formulas",
+        "30,000 skin professionals"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "alt": "PANTHENOL CEUTIC",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/PanthenolCeutic.jpg?v=1768988052"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "PANTHENOL CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitPantenolCeutic-03.jpg?v=1768988052"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "PANTHENOL CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitPantenolCeutic-02.jpg?v=1768988052"
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "alt": "PANTHENOL CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitPantenolCeutic-01.jpg?v=1768988052"
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "alt": "PANTHENOL CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitPantenolCeutic-04.jpg?v=1768988052"
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "alt": "PANTHENOL CEUTIC",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitPantenolCeutic-05.jpg?v=1768988052"
+        }
+      ],
+      "video_urls": [
+        "https://www.dermaceutic.com/cdn/shop/videos/c/vp/5a451c4066cb4015b600d69cf033b1d8/5a451c4066cb4015b600d69cf033b1d8.HD-1080p-7.2Mbps-61714665.mp4?v=0"
+      ],
+      "warnings": [],
+      "match_notes": [],
+      "source": "https://www.dermaceutic.com/en/products/panthenol-ceutic",
+      "fetched_at": "2026-12-06"
+    },
+    {
+      "slug": "k-ceutic-advanced-repairing-care",
+      "handle": "k-ceutic-advanced-repairing-care",
+      "requested_name": "K CEUTIC+ — Advanced repairing care SPF 50+",
+      "group": "restore-protect",
+      "group_label": "RESTORE & PROTECT",
+      "name": "K Ceutic +",
+      "type": "Advanced Repairing Care",
+      "tagline": "Immediate soothing. Reinforced protection. Long-term regeneration.",
+      "size": "",
+      "requested_size": "30 ml",
+      "price_eur": null,
+      "price_display": "",
+      "sku": null,
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": null,
+          "sku": null
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/k-ceutic-advanced-repairing-care",
+      "collections": [
+        "Cliniceuticals"
+      ],
+      "description": "K Ceutic+ is Dermaceutic’s expert post-treatment solution, developed through our _Skintelligent Science_ approach. Specifically designed to address the needs of sensitized skin following aesthetic procedures, it combines a cutting-edge galenic formulation with clinically proven active ingredients.\n\nThanks to its triple action: soothe, protect, repair it restores skin homeostasis, accelerates recovery, and helps prolong the results of cosmetic treatments.\n\n_*Exclusively available through skincare professionals_\n\nK+ Complex combines enoxolone, bisabolol and oxidized corn oil to deliver a prolonged anti-inflammatory effect, immediately soothing redness and irritation after procedures.\n\nHyaluronic acid deeply hydrates and stimulates skin regeneration by boosting the skin’s own hyaluronic acid and supporting barrier repair.\n\nVitamins C & E K Ceutic+ features a powerful antioxidant duo to neutralize ROS, boost skin defenses, and restore homeostasis for optimal recovery.\n\nBlue light shield uses reflective minerals and filtering pigments to protect against HEV light, reinforcing the skin’s defenses beyond UV.",
+      "benefits": [
+        "Instant relief from redness and discomfort",
+        "Comprehensive protection against external aggressors: UV, blue light (HEV), and oxidative stress (ROS)",
+        "Enhanced barrier repair and skin regeneration"
+      ],
+      "key_actives": [],
+      "inci": "Water (Aqua), Ethylhexyl Stearate, Boron Nitride,Diethylamino Hydroxybenzoyl Hexyl Benzoate, Diisopropyl Adipate, Diisopropyl Sebacate, Glycerin, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Calcium Sodium Borosilicate, Ethylhexyl Triazone, Octyldodecanol, PEG-30 Dipolyhydroxystearate, Caprylic/Capric Triglyceride, 1,2-Hexanediol, Dextrin Palmitate, Magnesium Stearate, Magnesium\n Sulfate, Bisabolol, Butyrospermum Parkii (Shea) Butter, Beeswax (Cera Alba), Octyldodecyl Xyloside, Oxidized Corn Oil, Sclerotium Gum, Tocopheryl Acetate, Hyaluronic Acid, Salicylic Acid, Kaolin, Alpha-Glucan Oligosaccharide, Dipotassium Glycyrrhizate, Sodium Ascorbyl Phosphate, Pseudoalteromonas Ferment Extract, Stearalkonium Hectorite, Methylpropanediol, Xanthan Gum, Iron Oxides (CI 77492), Propylene Carbonate, O-Cymen-5-Ol, Ultramarines (CI 77007), Silica, Silanetriol, Hydrogenated Lecithin, Citric Acid, Iron Oxides (CI 77491), Sodium Hydroxide, Iron Oxides (CI 77499).",
+      "suitable_for": "Suitable for **all skin types and phototypes**, under professional supervision",
+      "formulation": "The advanced K+ Complex combines three complementary anti-inflammatory agents for a prolonged action that helps soothe inflammation, restore skin comfort, and re-establish skin homeostasis following an aesthetic procedure.\n\n**Enoxolone salt:**\n\nGlycyrrhetinic acid derivative that inhibits inflammatory mediators and reduces redness at its source.\n\n**Bisabolol:**\n\nNatural chamomile extract offering proven calming properties, reducing sensitivity and irritation.\n\n**Oxidized corn oil:**\n\nRich in soothing compounds, it helps regulate inflammatory pathways and supports barrier repair.\n\n**INSTANT REDNESS CORRECTION**  \n The pigments in K Ceutic+ provide an instant corrective effect by neutralizing visible redness and evening out skin tone. This rapid action improves the appearance of redness, supporting patient confidence while the skin works to recover its balance.",
+      "clinical": "-25% in irritation score after a single application.*\n\n-52% in redness intensity after 4 days of use.**\n\n-37% in transepidermal water loss after 4 days of use.**\n\n*In vivo study on 20 volunteers. **On 21 volunteers. European independent contract research organization.",
+      "benefit_details": "- Immediate soothing of irritations\n- Triple UV, HEV and ROS protection\n- Immediate and long-term repairing action",
+      "protocol": "K Ceutic+ is recommended **after aesthetic procedures** that temporarily disrupt skin balance, such as:\n\n- **Chemical peels**, **lasers**, **microneedling**, **injectables**, **LED therapy**\n- **Redness**, **irritation**, or **tightness** following treatments\n- **Weakened skin barrier** or **sensitivity**\n- **Risk of pigmentation rebound**, especially in higher phototypes (IV to VI)\n\nThanks to its triple action **soothe**, **protect**, **repair** K Ceutic+ helps restore comfort, prevent post-inflammatory hyperpigmentation, and **optimize clinical results**.\n\nSuitable for **all skin types and phototypes**, under professional supervision.",
+      "how_to_use": "",
+      "faq": [
+        {
+          "q": "Which needs and skin indications does K Ceutic+ address?",
+          "a": "K Ceutic+ is designed to meet the specific needs of post-aesthetic skin by helping to restore skin homeostasis."
+        },
+        {
+          "q": "Which skin processes does K Ceutic+ address, and how does it effectively act on them?",
+          "a": "K Ceutic+ acts on the three core processes essential to restoring skin homeostasis: inflammation, barrier integrity, and microbiota equilibrium."
+        }
+      ],
+      "reviews": {
+        "count": 0,
+        "testimonials": [],
+        "entries": [],
+        "raw": ""
+      },
+      "claims": [
+        "Skintelligent science",
+        "Clinically tested",
+        "Expert in aesthetic dermatology",
+        "Made in France",
+        "Unique formulas",
+        "30,000 skin professionals"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "alt": "K Ceutic +",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_K_Ceutic_-_FR_-_01.jpg?v=1768396000"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "K Ceutic +",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_K_Ceutic_-_FR_-_02.jpg?v=1768396000"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "K Ceutic +",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitKCeutic.jpg?v=1768395979"
+        }
+      ],
+      "video_urls": [],
+      "warnings": [],
+      "match_notes": [
+        "Official name: K Ceutic + (client list says K CEUTIC+).",
+        "The official page does not state a size; the client list specifies 30 ml.",
+        "No public price on the official page (sold through skincare professionals or out of stock)."
+      ],
+      "source": "https://www.dermaceutic.com/en/products/k-ceutic-advanced-repairing-care",
+      "fetched_at": "2026-12-06"
+    },
+    {
+      "slug": "sun-ceutic-50",
+      "handle": "sun-ceutic-50",
+      "requested_name": "SUN CEUTIC 50+ — Age defense sun protection SPF 50+",
+      "group": "restore-protect",
+      "group_label": "RESTORE & PROTECT",
+      "name": "SUN CEUTIC 50+",
+      "type": "Age Defense Sun Protection",
+      "tagline": "AGE DEFENSE SUN PROTECTION",
+      "size": "50 ml",
+      "requested_size": "50 ml",
+      "price_eur": 37.9,
+      "price_display": "€37.90",
+      "sku": "SUNCEU050",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "37.90",
+          "sku": "SUNCEU050"
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/sun-ceutic-50",
+      "collections": [
+        "Aloe vera"
+      ],
+      "description": "Sun Ceutic 50+ offers superior broad-spectrum protection with SPF 50+, providing triple action defense against UVA, UVB, and blue light (HEV light) damage. Enhanced with a stem cell stimulator and hyaluronic acid, it delivers optimal hydration while helping to prevent signs of photoaging.",
+      "benefits": [
+        "Provides broad-spectrum protection (UVA, UVB, and blue light)",
+        "Helps prevent the signs of photoaging",
+        "Hydrates and protects against dehydration",
+        "Invisible Finish"
+      ],
+      "key_actives": [
+        "BLUE LIGHT SHIELD",
+        "HYALURONIC ACID",
+        "ALOE VERA",
+        "STEM CELL STIMULATOR"
+      ],
+      "inci": "Water (Aqua), Diisopropyl Adipate, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Diisopropyl Sebacate, Butyloctyl Salicylate, Ethylhexyl Triazone, Oryza Sativa (Rice) Bran Wax, Polyglyceryl-3 Methylglucose Distearate, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Calcium Sodium Borosilicate, C15-19 Alkane, Oryza Sativa (Rice) Hull Powder, Pentylene Glycol, Glycerin, Potassium Cetyl Phosphate, Sodium Hyaluronate, Hydrolyzed Algin, Aloe Barbadensis Leaf Extract, Xanthan Gum, Chlorphenesin, O-Cymen-5-Ol.",
+      "suitable_for": "Suitable for all skin types",
+      "formulation": "This updated formula not only maintains its robust defense against UVA and UVB rays and age defense properties but is now improved with a new blue light protection technology, adhering to a strict formulation charter to deliver maximum efficacy and safety, without compromise.\n\nSun Ceutic 50+ offers broad-spectrum protection with SPF 50+ and triple action against UVA, UVB, and blue light (HEV light) damage. Enhanced with a stem cell stimulator and hyaluronic acid, it delivers optimal hydration while helping to prevent signs of photoaging. The skin is effectively protected against harmful rays, dehydration, and the appearance of dark spots and fine lines.",
+      "clinical": "100% of volunteers agree that Sun Ceutic 50+ is easy to apply, does not leave a white cast, and has an invisible finish.*\n\n100% of volunteers agree that Sun Ceutic 50+ does not dry out their skin.*\n\n31% hydration after 1 hour of application.**\n\n*In vivo study of Sun Ceutic 50+ on 21 volunteers for 28 days. European independent contract research organization.\n\n**In vivo study of Sun Ceutic 50+ on 11 volunteers. European independent contract research organization.",
+      "benefit_details": "- Skin is effectively protected from harmful UVA, UVB and HEV rays\n- Skin is protected against signs of photoaging\n-  Invisible finish",
+      "protocol": "Protect your skin from daily environmental stressors with the powerful combination of **C25 Cream** and **Sun Ceutic 50+**.\n\nThis expert duo works together to neutralize the effect of oxidative stress, protect against UV and blue light damage, and maintain a radiant complexion.\n\n- **Revitalizes and protects skin from oxidative stress**\n- **Provides high sun protection against UVA, UVB, and HEV (blue light)**\n- **Helps reduce the appearance of fine lines and wrinkles**\n\n**Morning**: Apply **C25 Cream** to clean, dry skin for antioxidant protection and a radiant complexion.\n\n**Afterwards:** Protect your skin with **Sun Ceutic 50+**, an advanced  \n solar shield against photoaging. Reapply throughout the day for optimum protection.",
+      "how_to_use": "Evenly apply to the face, neck and décolleté 10 minutes before sun exposure.\n\nRenew application frequently, especially after contact with water.",
+      "faq": [
+        {
+          "q": "Sun Ceutic 50+ is suitable for all skin types?",
+          "a": "Yes! SunCeutic50+ offers superior broad-spectrum protection with SPF 50+ that can be used everyday. Suitable for all skin types."
+        },
+        {
+          "q": "Can I use it with pregnancy?",
+          "a": "Yes! You can use Sun Ceutic 50+ during pregnancy."
+        },
+        {
+          "q": "Which spectra does the Sun Ceutic cover?",
+          "a": "Sun Ceutic 50+ contains a combination of chemical filters and mineral filters.They ensure high protection SPF but also protection in the two fields within the ultraviolet rays spectrum: UVA and UVB."
+        },
+        {
+          "q": "Is Sun Ceutic 50+ suitable for patients with wheat allergies?",
+          "a": "No, Sun Ceutic 50+ is not suitable for patients with wheat allergies because it contains wheat protein."
+        }
+      ],
+      "reviews": {
+        "count": 11,
+        "testimonials": [],
+        "entries": [
+          {
+            "title": "très déçu par votre livraison",
+            "text": "J'ai été très déçu par votre livraison au supermarché Le Clerc local sans me demander un point de livraison. Je pensais que le colis allait être livré à mon adresse personnelle (que je vous ai donnée) et non à un supermarché situé à une heure de route. N'avez-vous pas entendu parler de La Poste ?"
+          },
+          {
+            "title": "Protection optimale",
+            "text": "Protection optimale, bonne couvrance"
+          },
+          {
+            "title": "protection visage peau claire",
+            "text": "Ce produit m'a été prescrit la 1ère fois en 2023 par un chirurgien et je l'utilise depuis sur mon visage principalement."
+          },
+          {
+            "title": "Très bonne crème",
+            "text": "Crème invisible et non grasse qui pénètre très bien."
+          },
+          {
+            "title": "bonne crème",
+            "text": "protège bien du soleil"
+          }
+        ],
+        "raw": "Based on 11 reviews\n\n[Write a review](https://www.dermaceutic.com/en/products/sun-ceutic-50#)\n\n27%\n\n(3)\n\n45%\n\n(5)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n27%\n\n(3)\n\n[100.0](https://www.dermaceutic.com/en/products/sun-ceutic-50)\n\n A\n\nAnonyme\n\n**très déçu par votre livraison**\n\nJ'ai été très déçu par votre livraison au supermarché Le Clerc local sans me demander un point de livraison. Je pensais que le colis allait être livré à mon adresse personnelle (que je vous ai donnée) et non à un supermarché situé à une heure de route. N'avez-vous pas entendu parler de La Poste ?\n\n S\n\nStéphanie Lorenzini\n\n**Protection optimale**\n\nProtection optimale, bonne couvrance\n\n A\n\nAnonyme\n\n**protection visage peau claire**\n\nCe produit m'a été prescrit la 1ère fois en 2023 par un chirurgien et je l'utilise depuis sur mon visage principalement.\nJ'ai la peau très claire et sun ceutic 50+ me protège totalement des effets du soleil.\n\n M\n\nMartine S\n\n**Très bonne crème**\n\nCrème invisible et non grasse qui pénètre très bien.\nParfaite.\n\n A\n\nAnonyme\n\n**bonne crème**\n\nprotège bien du soleil\n\n1 2 3"
+      },
+      "claims": [
+        "Skintelligent science",
+        "Clinically tested",
+        "Expert in aesthetic dermatology",
+        "Made in France",
+        "Unique formulas",
+        "30,000 skin professionals"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "alt": "SUN CEUTIC 50+",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Best_seller_-__Sun_Ceutic_50.jpg?v=1770215274"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "SUN CEUTIC 50+",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Sun_Ceutic_50_-03.jpg?v=1776768943"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "SUN CEUTIC 50+",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitSunCeutic50_-02.jpg?v=1776768943"
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "alt": "SUN CEUTIC 50+",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitSunCeutic50_-01.jpg?v=1776768943"
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "alt": "SUN CEUTIC 50+",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitSunCeutic50_-04.jpg?v=1776768943"
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "alt": "SUN CEUTIC 50+",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitSunCeutic50_-05.jpg?v=1776768943"
+        },
+        {
+          "file": "07-visual.jpg",
+          "thumb": "thumbs/07-visual.jpg",
+          "alt": "SUN CEUTIC 50+",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitSunCeutic50_-06.jpg?v=1776768943"
+        },
+        {
+          "file": "08-visual.jpg",
+          "thumb": "thumbs/08-visual.jpg",
+          "alt": "SUN CEUTIC 50+",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Sun_Ceutic_50_-07.jpg?v=1776768943"
+        }
+      ],
+      "video_urls": [
+        "https://www.dermaceutic.com/cdn/shop/videos/c/vp/d00274f458a645478d6aafa756e67fca/d00274f458a645478d6aafa756e67fca.HD-1080p-7.2Mbps-61811263.mp4?v=0"
+      ],
+      "warnings": [],
+      "match_notes": [],
+      "source": "https://www.dermaceutic.com/en/products/sun-ceutic-50",
+      "fetched_at": "2026-12-06"
+    },
+    {
+      "slug": "dual",
+      "handle": "dual",
+      "requested_name": "DUAL+ — Anti-blemish serum",
+      "group": "target",
+      "group_label": "TARGET",
+      "name": "DUAL +",
+      "type": "Anti-Blemish Serum",
+      "tagline": "Exclusively available through skincare professionals*",
+      "size": "",
+      "requested_size": "30 ml",
+      "price_eur": null,
+      "price_display": "",
+      "sku": null,
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": null,
+          "sku": null
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/dual",
+      "collections": [],
+      "description": "Dual+ combines two forms of azelaic acid with advanced brightening ingredients in a targeted combination designed to address the appearance of pigmentation spots and blemishes. Specifically formulated to help reduce the appearance of dark spots and imperfections in acne-prone skin.\n\n- **Visibly reduces pigment spots and blemishes**\n\n- **Evens and brightens overall complexion**\n\n- **Smooths and refines skin texture**\n\nVersatile active recognized for helping to reduce ,melanin production, decrease bacteria growth in the follicle and normalize skin keratinization. Effective on acne-prone skin and pigment spots.\n\nInnovative skin lightening agent that reduces melanin synthesis by acting at different levels in the melanogenesis pathway. Increases the penetration of other active ingredients, which may help trigger a synergistic action.\n\nAzelaic acid derivative that helps to inhibit melanin synthesis, reduce sebum secretion and provide skin hydration.\n\nOne of the most potent actives that reduces tyrosinase activity and therefore the production of melanin.",
+      "benefits": [],
+      "key_actives": [
+        "AZELAIC ACID",
+        "HEXYLRESORCINOL",
+        "POTASSIUM AZELOYL DIGLYCINATE",
+        "ALPHA-ARBUTIN"
+      ],
+      "inci": "Water (Aqua), Azelaic Acid, Propylene Glycol, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Alpha Arbutin, Hexylresorcinol, Potassium Azeloyl Diglycinate, Polysorbate 20, Sodium Benzoate, Xanthan Gum, Citric Acid, Tetrasodium EDTA,\nPolysorbate 60, Sorbitan Isostearate.",
+      "suitable_for": "",
+      "formulation": "",
+      "clinical": "",
+      "benefit_details": "",
+      "protocol": "",
+      "how_to_use": "",
+      "faq": [
+        {
+          "q": "Is Dual+ suitable for teenage skin?",
+          "a": "Can Dual+ be layered with Activabiome or Activ Retinols?"
+        },
+        {
+          "q": "Is Dual + suitable during pregnancy or breastfeeding?",
+          "a": "Can we use Dual+ in summer as maintenance post-acne treatment or post-pigmentation treatment?"
+        }
+      ],
+      "reviews": {
+        "count": 0,
+        "testimonials": [],
+        "entries": [],
+        "raw": ""
+      },
+      "claims": [
+        "Skintelligent science",
+        "Clinically tested",
+        "Expert in aesthetic dermatology",
+        "Made in France",
+        "Unique formulas",
+        "30,000 skin professionals"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "alt": "DUAL +",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitDual_FR-01.jpg?v=1762768333"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "DUAL +",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitDual_FR-02.jpg?v=1762768686"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "DUAL +",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/DUAL.gif?v=1764762686"
+        }
+      ],
+      "video_urls": [],
+      "warnings": [],
+      "match_notes": [
+        "Official name: DUAL + (client list says DUAL+).",
+        "The official page does not state a size; the client list specifies 30 ml.",
+        "No public price on the official page (sold through skincare professionals or out of stock)."
+      ],
+      "source": "https://www.dermaceutic.com/en/products/dual",
+      "fetched_at": "2026-12-06"
+    },
+    {
+      "slug": "mela-cream",
+      "handle": "mela-cream",
+      "requested_name": "MELA CREAM — Pigmentation cream",
+      "group": "target",
+      "group_label": "TARGET",
+      "name": "MELA CREAM",
+      "type": "Pigmentation Cream",
+      "tagline": "Kojic Acid",
+      "size": "",
+      "requested_size": "30 ml",
+      "price_eur": null,
+      "price_display": "",
+      "sku": null,
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": null,
+          "sku": ""
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/mela-cream",
+      "collections": [
+        "Cliniceuticals"
+      ],
+      "description": "Mela Cream is a powerful depigmenting cream that targets melasma, dark spots, and post-inflammatory hyperpigmentation, helping to restore a uniform, radiant, and even skin tone.\n\nFormulated with a cocktail of 9 expert-grade actives, Mela Cream acts on multiple levels of the pigmentation process to inhibit melanin transfer, regulate pigment production, and enhance skin renewal. It is an essential part of the Mela Peel Treatment protocol\n\n_*Exclusively available through skincare professionals_\n\nKojic acid is known for its brightening properties, inhibiting melanin production and reducing the appearance of pigmentation spots for a more even complexion.\n\nArbutin, a natural derivative of hydroquinone, effectively fades dark spots and pigmentation irregularities, leaving the skin brighter and more even-toned.\n\nNiacinamide (Vitamin B3) reduces the appearance of enlarged pores, improves skin texture, and provides a natural glow while also addressing inflammation and redness.\n\nRetinol boosts cell turnover, reducing the appearance of wrinkles and fine lines, while improving skin texture and addressing visible signs of aging.\n\nSalicylic acid penetrates deeply to exfoliate dead skin cells, unclog pores, and prevent blackheads and blemishes, leaving the skin smoother and clearer.\n\nPhytic acid is a powerful antioxidant that helps even out skin tone while protecting the skin from free radical damage and reducing the appearance of dark spots.\n\nLicorice extract is known for its brightening and soothing properties. It helps lighten dark spots, reduce redness, and calm irritated skin.\n\nMandelic acid, a gentler AHA, exfoliates the skin delicately while improving texture, reducing imperfections, and brightening the complexion.",
+      "benefits": [
+        "Reduces visible pigment spots and melasma",
+        "Harmonizes complexion and improves skin radiance",
+        "Regulates melanin production and skin tone irregularities",
+        "Enhances and prolongs professional in-clinic results"
+      ],
+      "key_actives": [
+        "Arbutin",
+        "Niacinamide",
+        "Retinol",
+        "Salicylic Acid",
+        "Phytic Acid",
+        "Licorice Extract",
+        "Mandelic Acid"
+      ],
+      "inci": "Water (Aqua), Para\u001dnum Liquidum, Cetearyl Alcohol, Niacinamide, Arbutin, Mandelic Acid, Salicylic Acid, Kojic Acid, Glycyrrhetinic Acid, Retinol, Phytic Acid, Glycyrrhiza Glabra (Licorice) Root Extract, Tocopherol, Undecylenoyl Phenylalanine, Polysorbate 20, Ceteareth-12, Glycerin, Lecithin, Phenoxyethanol, Benzyl Alcohol, Ethylhexylglycerin, Potassium Sorbate, Sodium Lauryl Sulfate, Sodium Cetearyl Sulfate, Disodium Phosphate, BHA, Dipotassium Phosphate, BHT, Sodium hydroxide, Sodium Benzoate.",
+      "suitable_for": "",
+      "formulation": "Mela Cream is formulated with a blend of exfoliating acids and lightening agents that work in synergy to target pigment spots and uneven skin tone.",
+      "clinical": "- 100% agree that their complexion is more luminous.*\n- 92% agree that Mela Cream reduces the appearance of pigment imperfections.*\n- 92% agree that their complexion is more unified.*\n\n*In vivo study conducted on 12 women from 39 to 67 years old for 21 days. European independent contract research organization.",
+      "benefit_details": "- Reduces the appearance of pigment spots\n- Harmonizes complexion and evens skin tone\n- Regulates pigment production\n- Boosts depigmenting action of Mela Peel Treatment",
+      "protocol": "You may experience a tingling sensation, redness and slight desquamation.\n\n- Reduce the frequency of use if you feel discomfort.\n- Avoid contact with eyes and mucous membranes.\n- Do not use on children.\n-  Avoid direct exposure to sunlight.\n- May cause allergic reaction on sensitive skin.\n-  Do not use if pregnant or breastfeeding.\n-  Do not apply on sensitive and very dry skin.\n- Contains Vitamin A. Consider your daily intake before use.",
+      "how_to_use": "",
+      "faq": [
+        {
+          "q": "Is using Mela Cream day and night too much?",
+          "a": "The high concentration of acids in Mela Cream makes the skin more sensitive to UV rays and their harmful effects, this is why it is recommended to use it only in the evening."
+        },
+        {
+          "q": "Is Mela Cream suitable during pregnancy or breastfeeding?",
+          "a": "Mela Cream is not recomended for pregnant women or breastfeeding."
+        }
+      ],
+      "reviews": {
+        "count": 0,
+        "testimonials": [],
+        "entries": [],
+        "raw": ""
+      },
+      "claims": [
+        "Skintelligent science",
+        "Clinically tested",
+        "Expert in aesthetic dermatology",
+        "Made in France",
+        "Unique formulas",
+        "30,000 skin professionals"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "alt": "MELA CREAM",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitMelaCreamFR-01.jpg?v=1762768564"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "MELA CREAM",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitMelaCreamFR-02.jpg?v=1762768698"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "MELA CREAM",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Mela.gif?v=1764782248"
+        }
+      ],
+      "video_urls": [],
+      "warnings": [],
+      "match_notes": [
+        "The official page does not state a size; the client list specifies 30 ml.",
+        "No public price on the official page (sold through skincare professionals or out of stock)."
+      ],
+      "source": "https://www.dermaceutic.com/en/products/mela-cream",
+      "fetched_at": "2026-12-06"
+    },
+    {
+      "slug": "yellow-cream",
+      "handle": "yellow-cream",
+      "requested_name": "YELLOW CREAM — Dark spot corrector",
+      "group": "target",
+      "group_label": "TARGET",
+      "name": "YELLOW CREAM",
+      "type": "Dark Spot Corrector",
+      "tagline": "DARK SPOT CORRECTOR",
+      "size": "15 ml",
+      "requested_size": "15 ml",
+      "price_eur": 43.9,
+      "price_display": "€43.90",
+      "sku": "YELLOW015",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "43.90",
+          "sku": "YELLOW015"
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/yellow-cream",
+      "collections": [
+        "Cosmeceuticals"
+      ],
+      "description": "Yellow Cream targets and reduces dark spots with optimally concentrated lightening agents combined with the exfoliating action of glycolic and salicylic acids. It effectively addresses skin imperfections and irregular complexion, leaving your skin even-toned.",
+      "benefits": [
+        "Targets and reduces dark spots",
+        "Improves skin imperfections",
+        "Evens out complexion"
+      ],
+      "key_actives": [
+        "KOJIC ACID",
+        "ALPHA-ARBUTIN",
+        "LICORICE EXTRACT",
+        "MORUS ALBA EXTRACT",
+        "GLYCOLIC & SALICYLIC ACIDS"
+      ],
+      "inci": "Water (Aqua), Butylene Glycol, Glycolic Acid, Cetearyl Alcohol, Glyceryl Stearate, Ceteareth-20, Cetyl Palmitate, Arctostaphylos Uva Ursi Leaf Extract, Propylene Glycol, Glycine Soja (Soybean) Oil, Undecylenoyl Phenylalanine, Maltodextrin, Triethanolamine, Kojic Acid, Alpha-Arbutin, Glycyrrhiza Glabra (Licorice) Root Extract, Morus Alba Bark Extract, Morus Alba Root Extract, Salicylic Acid, Scutellaria Baicalensis Root Extract, Prunus Amygdalus Dulcis (Sweet Almond) Oil, Prunus Armeniaca (Apricot) Kernel Oil, Simmondsia Chinensis (Jojoba) Seed Oil, Tocopheryl Acetate, Triticum Vulgare (Wheat) Germ Oil, Pentylene Glycol, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Magnesium Aluminum Silicate, Xanthan Gum, Sodium Hydroxide, Sodium Metabisul‑te, Tetrasodium EDTA, Polysorbate 60, Sorbitan Isostearate, Yellow 5 (CI 19140).",
+      "suitable_for": "",
+      "formulation": "",
+      "clinical": "",
+      "benefit_details": "- Dark spots are visibly reduced\n- Overall complexion is more even",
+      "protocol": "",
+      "how_to_use": "Apply in the evening on dark spots\n\n*_Avoid the eye area_",
+      "faq": [
+        {
+          "q": "Is it vegan?",
+          "a": "Yes! Yellow cream is vegan and cruelty free."
+        },
+        {
+          "q": "Can I use it with pregnancy?",
+          "a": "It is not recommended to use Yellow Cream during pregnancy and breastfeeding because of due to the presence of Vitamin A and its derivates."
+        },
+        {
+          "q": "Can I use Yellow Cream if I have nut allergies?",
+          "a": "When using skincare products, the risk for nut allergies is small or non-existent since the ingredients used (for example oils produced from nuts) have been refined to the point that most of the proteins which may cause allergies have been removed."
+        },
+        {
+          "q": "Can I use Yellow Cream if I have wheat allergies?",
+          "a": "No, Yellow cream is not suitable for patients with wheat allergies because it contains wheat germ oil."
+        },
+        {
+          "q": "Is Yellow Cream suitable for people with celiac disease?",
+          "a": "Celiac Disease is a gluten intolerance disease.Gluten can only be ingested (orally and not topically), as a precaution and to avoid any problems and ambiguities, the recommendation for people with this disease is to avoid the use of cosmetic products containing wheat, barley, oats and rye."
+        }
+      ],
+      "reviews": {
+        "count": 1,
+        "testimonials": [],
+        "entries": [
+          {
+            "title": "+=+++++",
+            "text": "+=+++++"
+          }
+        ],
+        "raw": "Based on 1 review\n\n[Write a review](https://www.dermaceutic.com/en/products/yellow-cream#)\n\n100%\n\n(1)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n A\n\nAnonyme\n\n**+=+++++**\n\n+=+++++"
+      },
+      "claims": [
+        "Skintelligent science",
+        "Clinically tested",
+        "Expert in aesthetic dermatology",
+        "Made in France",
+        "Unique formulas",
+        "30,000 skin professionals"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "alt": "YELLOW CREAM",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Yellow_Cream.jpg?v=1761213934"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "YELLOW CREAM",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Yellow_cream-03.jpg?v=1768988887"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "YELLOW CREAM",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Yellow_cream-02.jpg?v=1768988887"
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "alt": "YELLOW CREAM",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Yellow_cream-01.jpg?v=1768988887"
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "alt": "YELLOW CREAM",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Yellow_cream-04.jpg?v=1768988868"
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "alt": "YELLOW CREAM",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Yellow_cream-05.jpg?v=1768988868"
+        },
+        {
+          "file": "07-visual.jpg",
+          "thumb": "thumbs/07-visual.jpg",
+          "alt": "YELLOW CREAM",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Yellow_cream-06.jpg?v=1768988868"
+        }
+      ],
+      "video_urls": [
+        "https://www.dermaceutic.com/cdn/shop/videos/c/vp/d630071ff2ca4e03a96f741ac66a8b75/d630071ff2ca4e03a96f741ac66a8b75.HD-1080p-7.2Mbps-61812200.mp4?v=0"
+      ],
+      "warnings": [],
+      "match_notes": [],
+      "source": "https://www.dermaceutic.com/en/products/yellow-cream",
+      "fetched_at": "2026-12-06"
+    },
+    {
+      "slug": "radiance",
+      "handle": "radiance",
+      "requested_name": "RADIANCE — Brightening cream",
+      "group": "target",
+      "group_label": "TARGET",
+      "name": "RADIANCE",
+      "type": "Brightening Cream",
+      "tagline": "NEW IMPROVED FORMULA - BRIGHTENING CREAM",
+      "size": "30 ml",
+      "requested_size": "30 ml",
+      "price_eur": 54.9,
+      "price_display": "€54.90",
+      "sku": "RADIAN030",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "54.90",
+          "sku": "RADIAN030"
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/radiance",
+      "collections": [
+        "Cosmeceuticals"
+      ],
+      "description": "Radiance gently exfoliates the skin and restores its luminosity thanks to the synergy of high-performance acids and lightening agents in optimal concentrations.\n\nPerfect for dull complexions and uneven skin texture.",
+      "benefits": [
+        "Gently exfoliates and renews skin",
+        "Restores radiance and luminosity"
+      ],
+      "key_actives": [
+        "KOJIC ACID",
+        "ARBUTIN",
+        "NIACINAMIDE",
+        "SALICYLIC & MANDELIC ACIDS",
+        "PROPIONIC ACID"
+      ],
+      "inci": "Water (Aqua), Coco-Caprylate/Caprate, Behenyl Alcohol, Arbutin, Niacinamide, Hydroxyphenoxy Propionic Acid, Mandelic Acid, Salicylic Acid, Cetearyl Alcohol, Sodium Hydroxide, Arachidyl Alcohol, Kojic Acid, Glycyrrhetinic Acid, Hydroxyacetophenone, Cetearyl Glucoside, Arachidyl Glucoside, Xanthan Gum, 1,2-Hexanediol, Caprylyl Glycol, Sodium Gluconate, Tocopherol, Citric Acid",
+      "suitable_for": "Suitable for all skin types",
+      "formulation": "",
+      "clinical": "100% of patients agree that their complexion is more even, more luminous and visibly brighter.*\n\n95% of patients agree that Radiance limits the reappearance of existing pigment spots while also limiting the formation of new ones.*\n\n91% of patients agree that Radiance visibly reduces pigment spots.*\n\n*In vivo study of Radiance on 22 volunteers for 28 days. European independent contract research organization.",
+      "benefit_details": "- Complexion is homogenized\n- Pigment spots are visibly reduced\n- Skin luminosity is restored",
+      "protocol": "Brighten and even out skin tone with the powerful combination of Foamer 15, Sun Ceutic 50+, and Radiance.\n\nThis expert trio works together to exfoliate, protect from UVA / UVB / HEV rays, and target pigmentation for a more radiant, uniform complexion.\n\n- Exfoliates the skin and removes dead cells\n- Provides high sun protection against UVA, UVB, and HEV (blue light)\n- Visibly reduces pigment spots and restores skin luminosity\n\nAll skin types.\n\nRoutine\n\nFoamer 15: Once a day on clean, dry skin.\n\nMorning: Apply your daily moisturizer, then Sun Ceutic 50+ for complete anti-aging protection. Reapply during the day if needed.\n\nEvening: Apply Radiance, a brightening treatment. For sensitive skin, space out applications to allow the skin to adjust.",
+      "how_to_use": "Apply in the evening, a single layer over the entire face, targeting pigmented areas.\n\n_*Start with 2 applications per week, then gradually increase the frequency._\n\n_*Recommended treatment duration: 3 months._",
+      "faq": [
+        {
+          "q": "Radiance is suitable for all skin types?",
+          "a": "Radiance can be used for all skin types but for phototypes V & VI, sensitive to exfoliation, be more attentive to skin reaction."
+        },
+        {
+          "q": "Can I combine Radiance with AHA and retinol-based products?",
+          "a": "Do not combine with other AHA and retinol-based products."
+        },
+        {
+          "q": "Does Radiance suitable during pregnancy or breasfeeding?",
+          "a": "It is not recommended to use Radiance during pregnancy or breastfeeding."
+        }
+      ],
+      "reviews": {
+        "count": 2,
+        "testimonials": [],
+        "entries": [
+          {
+            "title": "Agréable à appliquer",
+            "text": "Agréable à appliquer, mais peut être un peu tôt pour savoir si elle va bien jouer son rôle, je ne l’ai utilisée que 3 fois pour le moment."
+          },
+          {
+            "title": "Promesses tenues",
+            "text": "Crème éclaircissante peau lumineuse et teint homogène."
+          }
+        ],
+        "raw": "Based on 2 reviews\n\n[Write a review](https://www.dermaceutic.com/en/products/radiance#)\n\n100%\n\n(2)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n M\n\nMartine S\n\n**Agréable à appliquer**\n\nAgréable à appliquer, mais peut être un peu tôt pour savoir si elle va bien jouer son rôle, je ne l’ai utilisée que 3 fois pour le moment.\nBonne tolérance pour ma part.\n\n S\n\nSali\n\n**Promesses tenues**\n\nCrème éclaircissante peau lumineuse et teint homogène."
+      },
+      "claims": [
+        "Skintelligent science",
+        "Clinically tested",
+        "Expert in aesthetic dermatology",
+        "Made in France",
+        "Unique formulas",
+        "30,000 skin professionals"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "alt": "RADIANCE",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Radiance.jpg?v=1761213916"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "RADIANCE",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Radiance-03.jpg?v=1768988818"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "RADIANCE",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Radiance-02.jpg?v=1768988818"
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "alt": "RADIANCE",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Radiance-01.jpg?v=1768988818"
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "alt": "RADIANCE",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Radiance-05.jpg?v=1768988818"
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "alt": "RADIANCE",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Radiance-06.jpg?v=1768988818"
+        },
+        {
+          "file": "07-visual.jpg",
+          "thumb": "thumbs/07-visual.jpg",
+          "alt": "RADIANCE",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Radiance-07.jpg?v=1768988818"
+        },
+        {
+          "file": "08-visual.jpg",
+          "thumb": "thumbs/08-visual.jpg",
+          "alt": "RADIANCE",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Radiance-04.jpg?v=1768988793"
+        }
+      ],
+      "video_urls": [
+        "https://www.dermaceutic.com/cdn/shop/videos/c/vp/42c3cbf613414eaf9869568e5b2aaf5b/42c3cbf613414eaf9869568e5b2aaf5b.HD-1080p-7.2Mbps-35758874.mp4?v=0"
+      ],
+      "warnings": [],
+      "match_notes": [],
+      "source": "https://www.dermaceutic.com/en/products/radiance",
+      "fetched_at": "2026-12-06"
+    },
+    {
+      "slug": "reveal-4x",
+      "handle": "reveal-4x",
+      "requested_name": "REVEAL 4X — Advanced eye serum",
+      "group": "target",
+      "group_label": "TARGET",
+      "name": "REVEAL 4X",
+      "type": "Advanced Eye Serum",
+      "tagline": "ADVANCED EYE SERUM",
+      "size": "15 ml",
+      "requested_size": "15 ml",
+      "price_eur": 49.9,
+      "price_display": "€49.90",
+      "sku": "REVEAL015",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "49.90",
+          "sku": "REVEAL015"
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/reveal-4x",
+      "collections": [
+        "Cosmeceuticals"
+      ],
+      "description": "New advanced eye serum that simultaneously targets 4 key concerns of the eye contour area:\n\nIts synergic blend of potent active ingredients, combined with a ZAMAC applicator, acts on microcirculation, water retention and pigmentation in this delicate area.",
+      "benefits": [
+        "Dark circles",
+        "Under-eye bags",
+        "Fine lines",
+        "Dehydration"
+      ],
+      "key_actives": [
+        "5% CX COMPLEX",
+        "0.2% PGA-HA SYSTEM",
+        "3% CAFFEINE COMPLEX",
+        "3% AVOCADO EXTRACT"
+      ],
+      "inci": "Water (Aqua), Pentylene Glycol, Oryza Sativa (Rice) Starch, Butylene Glycol, C15-19 Alkane, Glycerin, Propanediol, Sodium Acrylates Copolymer, Niacinamide, Ethylhexyl Polyhydroxystearate, Prunus Amygdalus Dulcis (Sweet Almond) Oil, Caffeine, Hydrolyzed Hyaluronic Acid, Sodium Polyglutamate, Fraxinus Excelsior Bark Extract, Persea Gratissima (Avocado) Fruit Extract, Bacillus Ferment, Aloe Barbadensis Leaf Juice Powder, Siloxanetriol Alginate, Silanetriol, Tocopheryl Acetate, Tocopherol, Glycolic Acid, Glyceryl Caprylate, Lecithin, Sodium Stearoyl Glutamate, Xanthan Gum, Chlorphenesin, Sodium Gluconate, Citric Acid, Sodium Hydroxide.",
+      "suitable_for": "Suitable for all skin types",
+      "formulation": "What makes Reveal 4X innovative, superior and distinctive regarding formulation, active ingredients, integration technology, quality, or packaging?\n\n- Galenic: Innovative gel cream with a lamellar emulsification technology that mimics the skin’s layers, providing a refreshing sensation.\n\n- Packaging: The ZAMAC massaging applicator provides a cooling effect and a smooth application to enhance product absorption and promote blood circulation.\n\n- Active ingredients: Carefully selected and backed by scientific data actives that stimulate various natural skin mechanisms specific to the eye contour area.\n\n- Formulation: A tailored approach to the unique physiology of the eye contour area by carefully selecting and dosing each active ingredient to ensure specific benefits without exacerbating other concerns.",
+      "clinical": "**Clinically proven efficacy**\n\n**-25%** decrease in dark circles*\n\n**-36%** decrease in signs of fatigue*\n\n**+72%** increase in under-eye uniformity*\n\n**+76%** increase in under-eye brightness*\n\n*In vivo study or Reveal 4X on 21 volunteers for 28 days. European independent contract research organization.",
+      "benefit_details": "• Reduces dark circles  \n • Acts on under-eye bags  \n • Hydrates the eye contour  \n • Smooths fine lines",
+      "protocol": "Eye contour routine\n\n**Step 01**: clean your skin with Oxybiome or Advanced Cleanser\n\n**Step 02**: apply Reveal 4X morning and evening to the eye contour area.",
+      "how_to_use": "On a clean skin, massage the eye contour area with the ZAMAC applicator and your fingers.\n\n_*Use morning and evening before your daily care._\n\n**For an instant refreshing effect, store the product in the fridge.**",
+      "faq": [
+        {
+          "q": "Does Reveal 4X suitable for all skin types?",
+          "a": "Yes Reveal 4X is suitable for all skin types."
+        },
+        {
+          "q": "Does Reveal 4X suitable for contact lens wearers?",
+          "a": "Yes you can use Reveal 4X even if you are wearing contact lens."
+        },
+        {
+          "q": "Does Reveal 4X suitable during pregnancy or breastfeeding?",
+          "a": "Yes you can use Reveal 4X during pregnancy and breastfeeding."
+        }
+      ],
+      "reviews": {
+        "count": 6,
+        "testimonials": [],
+        "entries": [
+          {
+            "title": "Fait l'affaire",
+            "text": "Contour des yeux qui fait l'affaire"
+          },
+          {
+            "title": "pas de résultat pour",
+            "text": "pas de résultat pour l'instant"
+          },
+          {
+            "title": "Toujours le même avis",
+            "text": "Toujours le même avis ...incroyable"
+          },
+          {
+            "title": "Soin /Drainage",
+            "text": "Cet anti cerne permet d'hydrater et de retendre les cernes, son applicateur est bien pensé car il aide à faire pénétrer le soin et de drainer les cernes : effet soin et drainage."
+          },
+          {
+            "title": "Effet peeling",
+            "text": "Dès que je l'applique ça picote , il m 'a vraiment irrité et asséché le contour des yeux."
+          }
+        ],
+        "raw": "Based on 6 reviews\n\n[Write a review](https://www.dermaceutic.com/en/products/reveal-4x#)\n\n50%\n\n(3)\n\n17%\n\n(1)\n\n0%\n\n(0)\n\n17%\n\n(1)\n\n17%\n\n(1)\n\n A\n\nAnonyme\n\n**Fait l'affaire**\n\nContour des yeux qui fait l'affaire\n\n j\n\njacqueline guitton\n\n**pas de résultat pour**\n\npas de résultat pour l'instant\n\n N\n\nNathalie Tabarini\n\n**Toujours le même avis**\n\nToujours le même avis ...incroyable\n\n M\n\nMathieu FUHRMANN\n\n**Soin /Drainage**\n\nCet anti cerne permet d'hydrater et de retendre les cernes, son applicateur est bien pensé car il aide à faire pénétrer le soin et de drainer les cernes : effet soin et drainage.\n\n M\n\nMeriem\n\n**Effet peeling**\n\nDès que je l'applique ça picote , il m 'a vraiment irrité et asséché le contour des yeux.\n\nBonjour Meriem,\nMerci pour votre retour ! Nous vous avons bien répondu par email. Si vous ne l’avez pas reçu, n’hésitez pas à vérifier vos spams ou à nous recontacter directement, nous serons ravis de vous aider.\n\nCordialement,\nL'équipe Dermaceutic\n\n[1](https://www.dermaceutic.com/en/products/reveal-4x)[2](https://www.dermaceutic.com/en/products/reveal-4x)[](https://www.dermaceutic.com/en/products/reveal-4x)[](https://www.dermaceutic.com/en/products/reveal-4x)"
+      },
+      "claims": [
+        "Skintelligent science",
+        "Clinically tested",
+        "Expert in aesthetic dermatology",
+        "Made in France",
+        "Unique formulas",
+        "30,000 skin professionals"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "alt": "REVEAL 4X",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Best_seller_-__Reveal_4X_367896c0-c480-452b-8222-6f02a10c0817.jpg?v=1770215186"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "REVEAL 4X",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitReveal4x-03.jpg?v=1770215025"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "REVEAL 4X",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitReveal4x-02.jpg?v=1770215025"
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "alt": "REVEAL 4X",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitReveal4x-01.jpg?v=1770215025"
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "alt": "REVEAL 4X",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitReveal4x-04.jpg?v=1770215025"
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "alt": "REVEAL 4X",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitReveal4x-05.jpg?v=1770215025"
+        },
+        {
+          "file": "07-visual.jpg",
+          "thumb": "thumbs/07-visual.jpg",
+          "alt": "REVEAL 4X",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitReveal4x-06.jpg?v=1770215025"
+        },
+        {
+          "file": "08-visual.jpg",
+          "thumb": "thumbs/08-visual.jpg",
+          "alt": "REVEAL 4X",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Reveal_4x-07_6962315a-c588-4e67-8751-b6a86d5821c6.jpg?v=1772639847"
+        }
+      ],
+      "video_urls": [
+        "https://www.dermaceutic.com/cdn/shop/videos/c/vp/5ef74333d0db4599b3db1ae2e50b0dbf/5ef74333d0db4599b3db1ae2e50b0dbf.HD-1080p-7.2Mbps-35758876.mp4?v=0"
+      ],
+      "warnings": [],
+      "match_notes": [],
+      "source": "https://www.dermaceutic.com/en/products/reveal-4x",
+      "fetched_at": "2026-12-06"
+    },
+    {
+      "slug": "derma-lift-5-0",
+      "handle": "derma-lift-5-0",
+      "requested_name": "DERMA LIFT 5.0 — Lifting serum",
+      "group": "target",
+      "group_label": "TARGET",
+      "name": "DERMA LIFT 5.0",
+      "type": "Eye Lifting Serum",
+      "tagline": "LIFTING SERUM",
+      "size": "30 ml",
+      "requested_size": "30 ml",
+      "price_eur": 60.9,
+      "price_display": "€60.90",
+      "sku": "SERLFT030",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "60.90",
+          "sku": "SERLFT030"
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/derma-lift-5-0",
+      "collections": [
+        "Anti-aging"
+      ],
+      "description": "",
+      "benefits": [
+        "Instant lifting and smoothing",
+        "Reduces expression lines and fine wrinkles",
+        "Ideal for sagging skin and wrinkles."
+      ],
+      "key_actives": [
+        "Derma Lift 5.0 addresses multiple key skin indications associated with aging, offering both immediate and long-term benefits.",
+        "It is specifically designed to target visible signs of aging such as loss of skin firmness,loss of elasticity, fine lines,and wrinkles.",
+        "5% PEPTIDES COMPLEX",
+        "3% TENSING AGENTS",
+        "1% CERAMIDES COMPLEX",
+        "0.5% BAKUCHIOL"
+      ],
+      "inci": "Water (Aqua), Propanediol, Pentylene Glycol, Glycerin, Acrylates/Ethylhexyl Acrylate Copolymer, Undecane, Dicaprylyl Carbonate, Tridecane, Sorbitan Olivate, Cetearyl Olivate, Panthenol, Butylene Glycol, Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7, Phospholipids, Sphingolipids, Prunus Amygdalus Dulcis (Sweet Almond) Seed Extract, Bakuchiol, Allantoin, Sodium PCA, Zinc PCA, Magnesium PCA, Manganese PCA, Prunus Armeniaca (Apricot) Kernel Oil, Ascorbyl Tetraisopalmitate, Cetyl Palmitate, Maltodextrin, Ammonium Acryloyldimethyltaurate/VP Copolymer, Sorbitan Palmitate, Xanthan Gum, Chlorphenesin, Coco-Caprylate/Caprate, Hydrogenated Olive Oil Unsaponi¬ables, Stearalkonium Hectorite, Citric Acid, O-Cymen-5-Ol, Propylene Carbonate, Tocopherol, Carbomer, Sodium Lactate, 1,2-Hexanediol, Caprylyl Glycol, Laureth-21, Polysorbate 20, Sodium Dehydroacetate, P-Anisic Acid, Sodium Citrate.",
+      "suitable_for": "Suitable for all skin types",
+      "formulation": "• A dual tensing system designed to deliver an immediate and visible lifting effect  \n • A smart combination of ceramides, peptides and bakuchiol for long-term action on skin aging.  \n • An optimized texture that enhances application comfort and absorption, allowing flexible use.",
+      "clinical": "Dermaceutic conducted a rigorous in vivo study under dermatological control to assess efficacy, tolerability, and patient satisfaction, combining instrumental measurements and clinical scoring to guarantee results that are both scientifically precise and visibly noticeable.\n\nInstrumental measurements* performed with PRIMOS ® 3D Lite® clinically confirm the efficacy of Derma Lift 5.0 on signs of skin aging after 28 days of use.\n\n**SMOOTHING EFFECT:**\n\n**-7%**in average roughness indicating smoother skin texture.\n\n**ANTI-WRINKLE EFFECT:**\n\n-6% in average relief indicating reduced wrinkle depth.\n\nClinical scoring* performed by a trained technician evaluated the efficacy of Derma Lift 5.0 across various parameters before (D0) and after 28 days of use (D28).\n\n**+62%** in skin suppleness\n\n**+74%**in skin firmness\n\n**+75%** in skin hydration\n\n**-15%** in crow’s feet wrinkles\n\n**100%** of patients presented firmer and more supple skin.",
+      "benefit_details": "• Instant lifting effect  \n • Reduces wrinkles & fine lines  \n • Skin is visibly smoother & firmer",
+      "protocol": "Derma Lift 5.0 has been designed for flexible integration into various skincare routines, thanks to its optimized texture and high-performance formula. This versatility allows the product to adapt to different application methods while maintaining both immediate and long-term efficacy.\n\nPRE-MOISTURIZER SERUM\n\nApplied under moisturizer, Derma Lift 5.0 acts as an essential anti-aging step, delivering active ingredients that support collagen synthesis and help strengthen the skin barrier over time.\n\nMorning and evening routine:\n\n1.   Apply Derma Lift 5.0 to the eye contour to lift, firm, and refresh the skin.\n2.   Follow with Hyal Ceutic Redens+ to provide deep hydration and strengthen the skin barrier.  \n\nLOCAL APPLICATION\n\nApplied after moisturizer, Derma Lift 5.0 is ideal for targeting expression lines or areas prone to sagging. Designed for precise application, it helps boost firmness where it is needed most.\n\nSTANDALONE SOLUTION\n\nApplied on its own, the formula offers a visible immediate lifting effect. The dual tensing system creates an immediate firming sensation and a visibly smoother skin texture.",
+      "how_to_use": "Apply to the face and neck in the morning and evening on clean skin. Avoid the eye area.",
+      "faq": [
+        {
+          "q": "Is Derma Lift 5.0 safe for sensitive skin?",
+          "a": "Yes! Derma Lift 5.0 is suitable for sensitive skin."
+        },
+        {
+          "q": "Can I use Derma Lift 5.0 with other skincare products?",
+          "a": "Yes you can apply Derma Lift 5.0 with other products."
+        },
+        {
+          "q": "Can I use Derma Lift 5.0 during pregnancy and breasfeeding?",
+          "a": "You can use Derma Lift 5.0 during pregnancy and breasfeeding."
+        }
+      ],
+      "reviews": {
+        "count": 5,
+        "testimonials": [],
+        "entries": [
+          {
+            "title": "Tous les soins sont incroyables",
+            "text": "Tous les soins sont incroyables , efficace"
+          },
+          {
+            "title": "C'est crèmes et sérums sont incroyables Les sérums pénètrent rapidement et les crèmes également",
+            "text": "C'est crèmes et sérums sont incroyables"
+          },
+          {
+            "title": "Cestun produitque je connaisje l utilise régulièrement",
+            "text": "Cestun produitque je connaisje l utilise régulièrement.Trèsbon produit"
+          },
+          {
+            "title": "Pour le moment rien a dire",
+            "text": "Pour le moment rien a dire, c’est trop récent."
+          },
+          {
+            "title": "Parfait",
+            "text": "Parfait"
+          }
+        ],
+        "raw": "Based on 5 reviews\n\n[Write a review](https://www.dermaceutic.com/en/products/derma-lift-5-0#)\n\n80%\n\n(4)\n\n0%\n\n(0)\n\n20%\n\n(1)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n N\n\nNathalie Tabarini\n\n**Tous les soins sont incroyables**\n\nTous les soins sont incroyables , efficace\n\n N\n\nNathalie Tabarini\n\n**C'est crèmes et sérums sont incroyables Les sérums pénètrent rapidement et les crèmes également**\n\nC'est crèmes et sérums sont incroyables\nLes sérums pénètrent rapidement et les crèmes également, aucune sensation de \" collant\"\nCela fait longtemps que je cherchais une gamme de soins qui me conviennent pour une peau mature\n\n A\n\nAnonyme\n\n**Cestun produitque je connaisje l utilise régulièrement**\n\nCestun produitque je connaisje l utilise régulièrement.Trèsbon produit\n\n S\n\nStéphanie Lorenzini\n\n**Pour le moment rien a dire**\n\nPour le moment rien a dire, c’est trop récent.\nEn revanche je n’ai pas compris si je dois compléter avec une crème (comme c’est un sérum) et si oui laquelle ?\n\n A\n\nAnonyme\n\n**Parfait**\n\nParfait"
+      },
+      "claims": [
+        "Skintelligent science",
+        "Clinically tested",
+        "Expert in aesthetic dermatology",
+        "Made in France",
+        "Unique formulas",
+        "30,000 skin professionals"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.png",
+          "thumb": "thumbs/01-packshot.png",
+          "alt": "DERMA LIFT 5.0",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Derma_Lift_5.0_-_Serum_Liftant.png?v=1767346771"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "DERMA LIFT 5.0",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Derma_Lift_5.0-03.jpg?v=1768988693"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "DERMA LIFT 5.0",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Derma_Lift_5.0-02.jpg?v=1768988693"
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "alt": "DERMA LIFT 5.0",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Derma_Lift_5.0-04_9524df46-de36-4913-9e66-444b58145d10.jpg?v=1783332179"
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "alt": "DERMA LIFT 5.0",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Derma_Lift_5.0-01.jpg?v=1768988693"
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "alt": "DERMA LIFT 5.0",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Derma_Lift_5.0-05.jpg?v=1768988667"
+        },
+        {
+          "file": "07-visual.jpg",
+          "thumb": "thumbs/07-visual.jpg",
+          "alt": "DERMA LIFT 5.0",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Derma_Lift_5.0-06_8d0cef0e-8ced-4155-9faf-176fbebe5006.jpg?v=1783332180"
+        },
+        {
+          "file": "08-visual.jpg",
+          "thumb": "thumbs/08-visual.jpg",
+          "alt": "DERMA LIFT 5.0",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Derma_Lift_5.0-07.jpg?v=1768988667"
+        }
+      ],
+      "video_urls": [
+        "https://www.dermaceutic.com/cdn/shop/videos/c/vp/a9f0a5979f1342a49bfb350aa2bb3544/a9f0a5979f1342a49bfb350aa2bb3544.HD-1080p-2.5Mbps-66582851.mp4?v=0"
+      ],
+      "warnings": [],
+      "match_notes": [
+        "Official product type is an eye lifting serum (client list says 'Lifting serum')."
+      ],
+      "source": "https://www.dermaceutic.com/en/products/derma-lift-5-0",
+      "fetched_at": "2026-12-06"
+    },
+    {
+      "slug": "oxybiome",
+      "handle": "oxybiome",
+      "requested_name": "OXYBIOME — Cleansing micellar water",
+      "group": "purify",
+      "group_label": "PURIFY",
+      "name": "OXYBIOME",
+      "type": "Cleansing Micellar Water",
+      "tagline": "MICELLAR WATER",
+      "size": "400 ml",
+      "requested_size": "400 ml",
+      "price_eur": 29.9,
+      "price_display": "€29.90",
+      "sku": "OXYBIO400",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "29.90",
+          "sku": "OXYBIO400"
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/oxybiome",
+      "collections": [
+        "Acne prone"
+      ],
+      "description": "Oxybiome effectively cleanses, removes make-up and purifies the skin.\n\nEnriched with an innovative combination of microbiota regulators, zinc and niacinamide, it soothes skin, supports the cutaneous flora and promises an anti-pollution effect.\n\nOxybiome leaves skin feeling fresher, healthier and softer.",
+      "benefits": [
+        "Skin is clean and soothed",
+        "Skin is purified",
+        "Skin microbiota is supported for healthy skin"
+      ],
+      "key_actives": [
+        "2% MICROBIOTA REGULATOR",
+        "ZINC GLUCONATE",
+        "NIACINAMIDE"
+      ],
+      "inci": "Water (Aqua), Glycerin, Poloxamer 184, Pentylene Glycol, Niacinamide, Zinc Gluconate, Chlorella Vulgaris Extract, Laminaria Digitata Extract, Maris Aqua (Sea Water), Saccharide Isomerate, Tetrasodium Glutamate Diacetate, PPG-26-Buteth-26, Phenethyl Alcohol, PEG-40 Hydrogenated Castor Oil, Chlorphenesin, O Cymen-5-Ol, Citric Acid, Sodium Benzoate.",
+      "suitable_for": "Suitable for all skin types",
+      "formulation": "At Dermaceutic, we are dedicated to staying at the forefront of skin science: formulating with the latest active ingredients, certified and validated at the right concentration for maximum effectiveness to treat all major skin concerns.  \n  \n We are on a mission to elevate skincare standards using the latest scientific technology and expertise to provide your skin with the very best that science and nature have to offer.  \n  \n Oxybiome is 2 years of research & development with very high-range active ingredients such as:\n\n- Microbiota regulator: a blend of natural components that provides a variety of nutrients to reduce skin redness, imperfections, and inflammation by supporting the skin microbiota.\n\n- Zinc gluconate: sebum-regulating and smoothing agent that minimizes the appearance of enlarged pores and accelerates wound healing. Recognized for its antiseptic properties, zinc is useful for acne-prone skin.\n- Niacinamide: soothing and anti-seborrheic active, known as vitamin B3 or vitamin PP, that helps to reduce the appearance of acne-prone skin, sebum production, and redness.",
+      "clinical": "**98%**of carbon particles are removed from the skin surface versus 82% on control area.*\n\n**100%** of patients agree that their skin is free from impurities, clear and smooth.**\n\n**100%**of patients agree that their skin feels fresh after using Oxybiome.**\n\n*In vivo study of Oxybiome on 10 volunteers. European independent clinical research organization.  \n  \n **In vivo study of Oxybiome in combination with Actibiome on 23 volunteers for 28 days. European independent clinical research organization.",
+      "benefit_details": "- Skin is clean and soothed\n- Skin is purified\n- Skin microbiota is supported for healthy skin",
+      "protocol": "",
+      "how_to_use": "",
+      "faq": [
+        {
+          "q": "Oxybiome is suitable for all skin types?",
+          "a": "Yes! Oxybiome leaves skin feeling fresher, healthier and softer and can be used morning & evening. Suitable for all skin types."
+        },
+        {
+          "q": "Is it vegan?",
+          "a": "Yes! Oxybiome is vegan and cruelty free."
+        },
+        {
+          "q": "Does Oxybiome suitable during pregnancy or breastfeeding?",
+          "a": "Yes! You can use Oxybiome during pregnancy or breastfeeding."
+        }
+      ],
+      "reviews": {
+        "count": 2,
+        "testimonials": [],
+        "entries": [
+          {
+            "title": "Super produit qui ne laisse pas la peau sèche",
+            "text": "Super produit qui ne laisse pas la peau sèche. Je recommande ++"
+          }
+        ],
+        "raw": "Based on 2 reviews\n\n[Write a review](https://www.dermaceutic.com/en/products/oxybiome#)\n\n50%\n\n(1)\n\n50%\n\n(1)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n A\n\nAnonyme\n\nBon nettoyant\n\n M\n\nMarion\n\n**Super produit qui ne laisse pas la peau sèche**\n\nSuper produit qui ne laisse pas la peau sèche. Je recommande ++"
+      },
+      "claims": [
+        "Skintelligent science",
+        "Clinically tested",
+        "Expert in aesthetic dermatology",
+        "Made in France",
+        "Unique formulas",
+        "30,000 skin professionals"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "alt": "OXYBIOME",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Best_seller_-__Oxybiome.jpg?v=1770215407"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "Woman holding Oxybiome micellar water product",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitOxybiome-03.jpg?v=1770215173"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "OXYBIOME",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitOxybiome-02.jpg?v=1770215173"
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "alt": "OXYBIOME",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitOxybiome-01.jpg?v=1770215173"
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "alt": "OXYBIOME",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitOxybiome-04.jpg?v=1770215173"
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "alt": "OXYBIOME",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitOxybiome-05.jpg?v=1770215173"
+        },
+        {
+          "file": "07-visual.jpg",
+          "thumb": "thumbs/07-visual.jpg",
+          "alt": "OXYBIOME",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FicheproduitOxybiome-06.jpg?v=1770215173"
+        },
+        {
+          "file": "08-visual.jpg",
+          "thumb": "thumbs/08-visual.jpg",
+          "alt": "OXYBIOME",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activabiome-07_c50403ca-9ef8-43dd-9550-6ee3990dfce0.jpg?v=1772636378"
+        }
+      ],
+      "video_urls": [
+        "https://www.dermaceutic.com/cdn/shop/videos/c/vp/0244f6fcbe434543b9fcbdfec668a3bb/0244f6fcbe434543b9fcbdfec668a3bb.HD-1080p-7.2Mbps-61227441.mp4?v=0"
+      ],
+      "warnings": [],
+      "match_notes": [],
+      "source": "https://www.dermaceutic.com/en/products/oxybiome",
+      "fetched_at": "2026-12-06"
+    },
+    {
+      "slug": "foamer-5",
+      "handle": "foamer-5",
+      "requested_name": "FOAMER 5 — Exfoliating foam",
+      "group": "purify",
+      "group_label": "PURIFY",
+      "name": "FOAMER 5",
+      "type": "Exfoliating Foam",
+      "tagline": "GENTLE EXFOLIATING FOAM",
+      "size": "100 ml",
+      "requested_size": "100 ml",
+      "price_eur": 36.9,
+      "price_display": "€36.90",
+      "sku": "FOAM05100",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "36.90",
+          "sku": "FOAM05100"
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/foamer-5",
+      "collections": [],
+      "description": "Foamer 5 is the ideal exfoliant for dull, uneven-textured complexions and skin imperfections.\n\nIts formula helps exfoliate and purify the skin. Glycolic acid helps remove impurities and dead cells, while enoxolone, an anti-inflammatory agent, provides soothing and calming properties.\n\n- Skin is left clean and smooth\n\n- Natural skin glow is restored\n\n- Pores are visibly tightened\n\nExcellent dermatological tolerance.",
+      "benefits": [],
+      "key_actives": [
+        "5% GLYCOLIC ACID",
+        "ENOXOLONE"
+      ],
+      "inci": "Water (Aqua), Glycolic Acid, Glycerin, Cocamidopropyl Betaine, Sodium Hydroxide, Polysorbate 80, Propylene Glycol, Sodium Laureth Sulfate, Methylpropanediol, Glycyrrhetinic Acid, Dipotassium Glycyrrhizate, Potassium Sorbate",
+      "suitable_for": "Suitable for all skin types",
+      "formulation": "",
+      "clinical": "",
+      "benefit_details": "",
+      "protocol": "",
+      "how_to_use": "Once a day, apply a small amount to a clean and dry face. Massage and rinse with water after two minutes or as soon as you start to feel a tingling sensation. Avoid the eye contour area",
+      "faq": [
+        {
+          "q": "Can I use Foamer 5 if I have sensitive skin?",
+          "a": "What is the difference between Foamer 5 and Foamer 15?"
+        },
+        {
+          "q": "Can I use Foamer 5 during pregnancy or breasfeeding?",
+          "a": "Can I use Foamer 5 if I have nut allergies?"
+        }
+      ],
+      "reviews": {
+        "count": 1,
+        "testimonials": [],
+        "entries": [],
+        "raw": "Based on 1 review\n\n100%\n\n(1)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\nP\n\nPATRICIA FERNANDEZ\n\n**Sur conseil de ma dermato, à suivre**"
+      },
+      "claims": [
+        "Skintelligent science",
+        "Clinically tested",
+        "Expert in aesthetic dermatology",
+        "Made in France",
+        "Unique formulas",
+        "30,000 skin professionals"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "alt": "FOAMER 5",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Foamer_5.jpg?v=1761213544"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "FOAMER 5",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Foamer_5-03.jpg?v=1765187411"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "FOAMER 5",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Foamer_5-02.jpg?v=1765187411"
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "alt": "FOAMER 5",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Foamer_5-01.jpg?v=1765187411"
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "alt": "FOAMER 5",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Foamer_5-05.jpg?v=1772637267"
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "alt": "FOAMER 5",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Foamer_5-06.jpg?v=1772637267"
+        },
+        {
+          "file": "07-visual.jpg",
+          "thumb": "thumbs/07-visual.jpg",
+          "alt": "FOAMER 5",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Foamer_5-07.jpg?v=1772637267"
+        }
+      ],
+      "video_urls": [],
+      "warnings": [],
+      "match_notes": [],
+      "source": "https://www.dermaceutic.com/en/products/foamer-5",
+      "fetched_at": "2026-12-06"
+    },
+    {
+      "slug": "foamer-15",
+      "handle": "foamer-15",
+      "requested_name": "FOAMER 15 — Exfoliating foam",
+      "group": "purify",
+      "group_label": "PURIFY",
+      "name": "FOAMER 15",
+      "type": "Intense Exfoliating Foam",
+      "tagline": "INTENSE EXFOLIATING FOAM",
+      "size": "100 ml",
+      "requested_size": "100 ml",
+      "price_eur": 37.9,
+      "price_display": "€37.90",
+      "sku": "FOAM15100",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "37.90",
+          "sku": "FOAM15100"
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/foamer-15",
+      "collections": [],
+      "description": "Foamer 15 is the ideal exfoliant for dull, uneven-textured complexions and skin imperfections.\n\nIts formula helps exfoliate and purify the skin. Glycolic acid helps remove impurities and dead cells, while enoxolone, an anti-inflammatory agent, provides soothing and calming properties.\n\n- Purifies and exfoliates\n\n- Removes dead cells and impurities\n\n- Soothes and calms the skin\n\n- Leaves skin radiant and smooth\n\nExcellent dermatological tolerance.",
+      "benefits": [],
+      "key_actives": [
+        "15% GLYCOLIC ACID",
+        "ENOXOLONE"
+      ],
+      "inci": "Water (Aqua), Glycolic Acid, Sodium Hydroxide, Glycerin, Cocamidopropyl Betaine, Polysorbate 80, Propylene Glycol, Methylpropanediol, Glycyrrhetinic Acid, Dipotassium Glycyrrhizate, Potassium Sorbate.",
+      "suitable_for": "Suitable for all skin types",
+      "formulation": "",
+      "clinical": "",
+      "benefit_details": "",
+      "protocol": "",
+      "how_to_use": "Once a day, apply a small amount to a clean and dry face.  \nMassage and rinse with water after two minutes or as soon as  \nyou start to feel a tingling sensation. Avoid the eye contour area",
+      "faq": [
+        {
+          "q": "Can I use Foamer 15 if I have sensitive skin?",
+          "a": "What is the difference between Foamer 5 and Foamer 15?"
+        },
+        {
+          "q": "Can I use Foamer 15 during pregnancy and breasfeeding?",
+          "a": "Can I use Foamer 15 if I have nut allergies?"
+        }
+      ],
+      "reviews": {
+        "count": 6,
+        "testimonials": [],
+        "entries": [
+          {
+            "title": "Le foamed 15 m’a été prescrit par deux médecins et continue à préserver une peau saine",
+            "text": "Le foamed 15 m’a été prescrit par deux médecins et continue à préserver une peau saine. Je ne pourrais m’en passer"
+          },
+          {
+            "title": "Super produit",
+            "text": "Super produit. Peau nette et claire."
+          },
+          {
+            "title": "Super produit pratique et",
+            "text": "Super produit pratique et efficace"
+          },
+          {
+            "title": "Utile pour éclaircir le",
+            "text": "Utile pour éclaircir le visage"
+          },
+          {
+            "title": "great results",
+            "text": "great results !!!!"
+          }
+        ],
+        "raw": "Based on 6 reviews\n\n83%\n\n(5)\n\n17%\n\n(1)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\nE\n\nElisabeth Hofland\n\n**Le foamed 15 m’a été prescrit par deux médecins et continue à préserver une peau saine**\n\nLe foamed 15 m’a été prescrit par deux médecins et continue à préserver une peau saine. Je ne pourrais m’en passer\n\nV\n\nValeri\n\n**Super produit**\n\nSuper produit. Peau nette et claire.\n\nC\n\nCecile LAUVERJAT\n\n**Super produit pratique et**\n\nSuper produit pratique et efficace\n\nA\n\nAnonyme\n\n**Utile pour éclaircir le**\n\nUtile pour éclaircir le visage\n\nA\n\nAnonyme\n\n**great results**\n\ngreat results !!!!"
+      },
+      "claims": [
+        "Skintelligent science",
+        "Clinically tested",
+        "Expert in aesthetic dermatology",
+        "Made in France",
+        "Unique formulas",
+        "30,000 skin professionals"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "alt": "FOAMER 15",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Best_seller.jpg?v=1770215460"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "FOAMER 15",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Foamer_15-03.jpg?v=1770215235"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "FOAMER 15",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Foamer_15-02.jpg?v=1770215235"
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "alt": "FOAMER 15",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Foamer_15-01.jpg?v=1770215235"
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "alt": "FOAMER 15",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Foamer_15-04_6aa1a05c-3306-46da-bb4e-ef8c1ace9e79.jpg?v=1783090157"
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "alt": "FOAMER 15",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Foamer_15-05.jpg?v=1770215235"
+        },
+        {
+          "file": "07-visual.jpg",
+          "thumb": "thumbs/07-visual.jpg",
+          "alt": "FOAMER 15",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Foamer_15-06.jpg?v=1770215235"
+        },
+        {
+          "file": "08-visual.jpg",
+          "thumb": "thumbs/08-visual.jpg",
+          "alt": "FOAMER 15",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Foamer_15-07.jpg?v=1770215235"
+        }
+      ],
+      "video_urls": [],
+      "warnings": [],
+      "match_notes": [],
+      "source": "https://www.dermaceutic.com/en/products/foamer-15",
+      "fetched_at": "2026-12-06"
+    },
+    {
+      "slug": "advanced-cleanser",
+      "handle": "advanced-cleanser",
+      "requested_name": "ADVANCED CLEANSER — All-in-one cleansing foam",
+      "group": "purify",
+      "group_label": "PURIFY",
+      "name": "ADVANCED CLEANSER",
+      "type": "Face Wash & Facial Cleanser",
+      "tagline": "ALL-IN-ONE CLEANSING FOAM",
+      "size": "150 ml",
+      "requested_size": "150 ml",
+      "price_eur": 25.9,
+      "price_display": "€25.90",
+      "sku": "ADVCLE150",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "25.90",
+          "sku": "ADVCLE150"
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/advanced-cleanser",
+      "collections": [
+        "Anti-dull complexion & anti-pollution routine"
+      ],
+      "description": "Advanced Cleanser effectively removes make-up and excess sebum. Skin is clean, purified and feels hydrated.\n\nOur cleansing foam gently cleanses the skin, removing make-up while eliminating impurities and excess sebum.\n\nIts light texture adapts to all skin types for maximum comfort and a feeling of purified skin.",
+      "benefits": [],
+      "key_actives": [
+        "XYLITOL",
+        "ZINC PCA",
+        "UREA",
+        "GLYCERIN"
+      ],
+      "inci": "Water (Aqua), Cocamidopropyl Betaine, Glycerin, Sodium Cocoyl Glutamate, Xylitylglucoside, Pentylene Glycol, Xylitol, Anhydroxylitol, Urea, Zinc PCA, Tocopherol, Coco-Glucoside, Glyceryl Oleate, Capryloyl Glycine, Fragrance (Parfum), Tetrasodium Glutamate Diacetate, Propylene Glycol, Hydrogenated Palm Glycerides Citrate, Ethylhexylglycerin, Citric Acid, O-Cymen-5-Ol, Sodium Benzoate.",
+      "suitable_for": "Suitable for all skin types",
+      "formulation": "Its advanced formula contains a combination of ingredients designed to cleanse the skin, remove make-up and excess sebum.",
+      "clinical": "**42%** immediate decrease in sebum after 30 minutes of application. *\n\n**100%** of patients agree that Advanced Cleanser effectively cleanses the skin.*\n\n**90%** of patients agree that Advanced Cleanser effectively removes make-up.*\n\n_*In vivo study of Advanced Cleanser on 21 volunteers for 21 days. European independent contract research organization._",
+      "benefit_details": "• Effective make-up removal  \n • Skin appears clean & purified  \n • Maintains the skin barrier",
+      "protocol": "Cleansing the skin is probably the most important step in a skin care routine. Cleansing your face morning and night with the right solution paves the way for maintaining a healthy skin balance.\n\n**STEP 1**: Apply two pea-sized amounts\n\n**STEP 2**: Massage gently on wet face and neck\n\n**STEP 3**: Rinse off with water.",
+      "how_to_use": "Advanced Cleanser can be easily integrated in your daily skincare protocol.   \n Using Advanced Cleanser will leave the skin clean, purified and hydrated.\n\n**STEP 01**\n\nSimply apply two pea-sized amounts to wet skin.\n\n**STEP 02**\n\nMassage into the skin.\n\n**STEP 03**\n\nRinse with water.",
+      "faq": [
+        {
+          "q": "Advanced Cleanser is suitable for all skin types?",
+          "a": "Yes! Advanced Cleanser is a very soft cleanser that can be used morning & evening everyday. Suitable for all skin types."
+        },
+        {
+          "q": "Is it vegan?",
+          "a": "Yes! Advanced Cleanser is vegan and cruelty free."
+        },
+        {
+          "q": "Can I use it with pregnancy?",
+          "a": "Yes! You can use Advanced Cleanser during pregnancy."
+        },
+        {
+          "q": "Is Advanced Cleanser is suitable for patients with nut allergies?",
+          "a": "Advanced Cleanser is not suitable for patients with nut allergies because it contains Cocamidopropyl betaine, which is derived from coconut oil, a nut-derived ingredient. People with nut allergies should avoid products containing such ingredients to prevent potential allergic reactions."
+        }
+      ],
+      "reviews": {
+        "count": 4,
+        "testimonials": [],
+        "entries": [
+          {
+            "title": "Très doux et",
+            "text": "Très doux et efficace"
+          },
+          {
+            "title": "Excellent",
+            "text": "Excellent"
+          },
+          {
+            "title": "Ravie",
+            "text": "Très agréable nettoyant doux visage je recommande"
+          }
+        ],
+        "raw": "Based on 4 reviews\n\n[Write a review](https://www.dermaceutic.com/en/products/advanced-cleanser#)\n\n100%\n\n(4)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n A\n\nAnonyme\n\n**Très doux et**\n\nTrès doux et efficace\n\n H\n\nHelmi Guidara\n\n**Excellent**\n\nExcellent\n\n A\n\nAnonyme\n\n**Ravie**\n\nTrès agréable nettoyant doux visage je recommande\n\n A\n\nAnonyme\n\n**👍**\n\n👍"
+      },
+      "claims": [
+        "Skintelligent science",
+        "Clinically tested",
+        "Expert in aesthetic dermatology",
+        "Made in France",
+        "Unique formulas",
+        "30,000 skin professionals"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "alt": "ADVANCED CLEANSER",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Best_seller_-__Advanced_Cleanser.jpg?v=1770215031"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "ADVANCED CLEANSER",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Advanced_Cleanser-03.jpg?v=1770214804"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "ADVANCED CLEANSER",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Advanced_Cleanser-02.jpg?v=1770214804"
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "alt": "ADVANCED CLEANSER",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Advanced_Cleanser-01.jpg?v=1770214804"
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "alt": "ADVANCED CLEANSER",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FICHEP_4.jpg?v=1783087219"
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "alt": "ADVANCED CLEANSER",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Advanced_Cleanser-05.jpg?v=1772703936"
+        },
+        {
+          "file": "07-visual.jpg",
+          "thumb": "thumbs/07-visual.jpg",
+          "alt": "ADVANCED CLEANSER",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/FI7F19_1.jpg?v=1783087220"
+        },
+        {
+          "file": "08-visual.jpg",
+          "thumb": "thumbs/08-visual.jpg",
+          "alt": "ADVANCED CLEANSER",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Advanced_Cleanser-07_a81b95e8-8944-410c-b3e9-00331c67ce44.jpg?v=1772703927"
+        }
+      ],
+      "video_urls": [
+        "https://www.dermaceutic.com/cdn/shop/videos/c/vp/5da5361c64ef43cb99b452999d624d6f/5da5361c64ef43cb99b452999d624d6f.HD-1080p-7.2Mbps-61524045.mp4?v=0"
+      ],
+      "warnings": [],
+      "match_notes": [],
+      "source": "https://www.dermaceutic.com/en/products/advanced-cleanser",
+      "fetched_at": "2026-12-06"
+    },
+    {
+      "slug": "mask-15",
+      "handle": "mask-15",
+      "requested_name": "MASK 15 — Purifying mask",
+      "group": "purify",
+      "group_label": "PURIFY",
+      "name": "MASK 15",
+      "type": "Purifying Mask",
+      "tagline": "PURIFYING FACE MASK",
+      "size": "30 ml",
+      "requested_size": "30 ml",
+      "price_eur": 45.9,
+      "price_display": "€45.90",
+      "sku": "MASK15030",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price": "45.90",
+          "sku": "MASK15030"
+        }
+      ],
+      "url": "https://www.dermaceutic.com/en/products/mask-15",
+      "collections": [
+        "Acne prone"
+      ],
+      "description": "This powerful formula purifies by eliminating imperfections and dead skin cells. Salicylic and glycolic acids, combined with bentonite, help reduce excess oil and visibly minimize large pores.",
+      "benefits": [
+        "Removes imperfections and dead skin cells",
+        "Reduces oiliness and large pores",
+        "Ideal for oily and acne-prone skin",
+        "Suitable for all skin types"
+      ],
+      "key_actives": [
+        "15% GLYCOLIC ACID",
+        "2% SALICYLIC ACID",
+        "BENTONITE"
+      ],
+      "inci": "Water (Aqua), Glycolic Acid, Bentonite, Kaolin, Cetyl Palmitate, Cetearyl Alcohol, Ethylhexyl Palmitate, Glycerin, Titanium Dioxide (CI77891), Salicylic Acid, Steareth-21, Glyceryl Stearate, PEG-100 Stearate, Cocamidopropyl Betaine, Disodium Cocoamphodiacetate, Xanthan Gum, Sodium Chloride, Tetrasodium EDTA, Octadecyl Di-T-Butyl-4 Hydroxyhydrocinnamate.",
+      "suitable_for": "",
+      "formulation": "",
+      "clinical": "-31% Immediate decrease in excess sebum after 30 minutes of application.*\n\n+41% smoother skin.*\n\n-12% less imperfections.*\n\n_*In vivo study of Mask 15 on 20 volunteers for 28 days. European independent contract research organization._",
+      "benefit_details": "- Skin is purified, clear and radiant\n- Pores are visibly tightened\n- Skin imperfections are visibly reduced",
+      "protocol": "Mask 15 can be used as part of:\n\n- Pre-treatment\n- Post-treatment\n\nApply on cleansed and dry skin, leave on for 30sec to 2 min and use once or twice a week.\n\n_Avoid the eye contour area_.",
+      "how_to_use": "",
+      "faq": [
+        {
+          "q": "Mask 15 is suitable for all skin types?",
+          "a": "Yes! Mask 15 is suitable for all skin types."
+        },
+        {
+          "q": "Is Mask 15 suitable during pregnancy or breastfeeding?",
+          "a": "It is not recommended to use Mask 15 during pregnancy or breastfeeding due to the presence of fruit acids such as Glycolic acid in high concentration."
+        },
+        {
+          "q": "Is Mask 15 suitable for patients with nut allergies?",
+          "a": "When using skincare products, the risk for nut allergies is small or non-existent since the ingredients used (for example oils produced from nuts) have been refined to the point that most of the proteins which may cause allergies have been removed."
+        }
+      ],
+      "reviews": {
+        "count": 1,
+        "testimonials": [],
+        "entries": [
+          {
+            "title": "Concentre et efficace",
+            "text": "Concentre et efficace !"
+          }
+        ],
+        "raw": "Based on 1 review\n\n[Write a review](https://www.dermaceutic.com/en/products/mask-15#)\n\n100%\n\n(1)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n M\n\nMarie LE PAGE\n\n**Concentre et efficace**\n\nConcentre et efficace !"
+      },
+      "claims": [
+        "Skintelligent science",
+        "Clinically tested",
+        "Expert in aesthetic dermatology",
+        "Made in France",
+        "Unique formulas",
+        "30,000 skin professionals"
+      ],
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "alt": "MASK 15",
+          "kind": "packshot",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Mask_15_f992ccb2-87f9-4fc9-82fe-b21b371a0cf4.jpg?v=1768987834"
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "alt": "MASK 15",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Mask_15-03.jpg?v=1768987834"
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "alt": "MASK 15",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Mask_15-02.jpg?v=1768987834"
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "alt": "MASK 15",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Mask_15-01.jpg?v=1768987834"
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "alt": "MASK 15",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Mask_15-04_b01fe93c-72d9-41ce-b2fe-91e01b431bd0.jpg?v=1783090554"
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "alt": "MASK 15",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Mask_15-05_730a7a8e-dd24-43b9-88fe-c6a7235c1fab.jpg?v=1783090554"
+        },
+        {
+          "file": "07-visual.jpg",
+          "thumb": "thumbs/07-visual.jpg",
+          "alt": "MASK 15",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Mask_15-06_f8cb2a2c-5170-4b46-9aa2-197525020d9f.jpg?v=1783090554"
+        },
+        {
+          "file": "08-visual.jpg",
+          "thumb": "thumbs/08-visual.jpg",
+          "alt": "MASK 15",
+          "kind": "visual",
+          "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Mask_15-07_b65b43a5-a3d3-4e5f-b68d-ee4e85f29bea.jpg?v=1783090554"
+        }
+      ],
+      "video_urls": [
+        "https://www.dermaceutic.com/cdn/shop/videos/c/vp/595dcd7d9400472ebd7639a49f9934a4/595dcd7d9400472ebd7639a49f9934a4.HD-1080p-7.2Mbps-61228515.mp4?v=0"
+      ],
+      "warnings": [],
+      "match_notes": [],
+      "source": "https://www.dermaceutic.com/en/products/mask-15",
+      "fetched_at": "2026-12-06"
+    }
+  ]
+}

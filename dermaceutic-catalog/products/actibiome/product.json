@@ -1,0 +1,138 @@
+{
+  "slug": "actibiome",
+  "handle": "actibiome",
+  "requested_name": "ACTIVABIOME — Acne-prone skin night cream",
+  "group": "prevent-stimulate",
+  "group_label": "PREVENT & STIMULATE",
+  "name": "ACTIVABIOME",
+  "type": "Acne-Prone Skin Night Cream",
+  "tagline": "ACNE-PRONE SKIN NIGHT CREAM",
+  "size": "40 ml",
+  "requested_size": "40 ml",
+  "price_eur": 43.9,
+  "price_display": "€43.90",
+  "sku": "ACTBIO040",
+  "variants": [
+    {
+      "title": "Default Title",
+      "price": "43.90",
+      "sku": "ACTBIO040"
+    }
+  ],
+  "url": "https://www.dermaceutic.com/en/products/actibiome",
+  "collections": [
+    "Acne prone"
+  ],
+  "description": "Activabiome is perfect for acne-prone skin, offering essential nutrients in a powerful formula. This night cream fights harmful bacteria, reduces excess sebum, and s upports the skin’s natural microbiota for a balanced complexion.\n\nIts powerful acids work overnight to enhance skin regeneration and diminish imperfections. With comedolytic and keratolytic action, it exfoliates, unclogs pores, and refines skin texture. It also reduces redness and soothes the skin.",
+  "benefits": [
+    "Skin imperfections and redness are visibly reduced",
+    "Pores are tightened and skin is smoothed",
+    "Skin microbiota is supported for clear and healthy skin"
+  ],
+  "key_actives": [
+    "7% GLYCOLIC ACID",
+    "1% SALICYLIC ACID",
+    "2% PURIFYING ACTIVE",
+    "2% MICROBIOTA REGULATOR"
+  ],
+  "inci": "Water (Aqua), Caprylic/Capric Triglyceride, Glycolic Acid, Propylene Glycol, Dimethicone, Glycerin, Betaine, Cetearyl Alcohol, Glyceryl Stearate, PEG-100 Stearate, Ammonia, Salicylic Acid, Zinc Sulfate, Chlorella Vulgaris Extract, Laminaria Digitata Extract, Maris Aqua (Sea Water), Saccharide Isomerate, Tetrasodium Glutamate Diacetate, Hydrolyzed Algin, Sclerotium Gum, Citronellyl Methylcrotonate, Fragrance (Parfum), Phenethyl Alcohol, Chlorphenesin, Sodium Hydroxide, O-Cymen-5-Ol.",
+  "suitable_for": "Suitable for all skin types",
+  "formulation": "",
+  "clinical": "**100%** of patients agree that skin feels healthy and fresh after following the protocol.*\n\n**100%** of patients agree that the protocol tightens pores, reduces imperfections and redness.*\n\n**100%** of patient agree that skin is free from impurities, clear and smooth.*\n\n**-65%** reduction in papules when used in combination with Oxybiome micellar water.*\n\n_*In vivo study of Oxybiome in combination with Activabiome on 23 volunteers for 28 days. European independent contract research organization._",
+  "benefit_details": "- Skin imperfections and redness are visibly reduced\n- Pores are tightened and skin is smoothed\n- Skin microbiota is supported for clear and healthy skin",
+  "protocol": "The Oxybiome and Activabiome dual protocol effectively targets imperfections while preserving the cutaneous flora. For optimal results, we advise following this protocol for at least 28 days as part of your daily skincare routine.\n\n**STEP 01**: purify your skin with Oxybiome micellar water. Apply to the face and ayes twice a day with a cotton pad.\n\n**STEP 02**: Stimulate your skin with Activabiome night cream. Apply to the face and neck area in the evening.",
+  "how_to_use": "Evening: Apply Activabiome to dry skin to promote skin regeneration and reduce imperfections overnight.",
+  "faq": [
+    {
+      "q": "Is Activabiome suitable for sensitive skin?",
+      "a": "You can use Activabiome if you have sensitive skin but apply it every other night."
+    },
+    {
+      "q": "Can I use Activabiome during pregnancy or breasfeeding?",
+      "a": "It's not recommended to use Activabiome during pregnancy or breastfeeding due to the presence of fruit acids such as Glycolic acid in high concentration."
+    },
+    {
+      "q": "Can I use Activabiome with other skincare products?",
+      "a": "Yes you can use Activabiome with other products."
+    }
+  ],
+  "reviews": {
+    "count": 0,
+    "testimonials": [],
+    "entries": [],
+    "raw": ""
+  },
+  "claims": [
+    "Skintelligent science",
+    "Clinically tested",
+    "Expert in aesthetic dermatology",
+    "Made in France",
+    "Unique formulas",
+    "30,000 skin professionals"
+  ],
+  "images": [
+    {
+      "file": "01-packshot.jpg",
+      "thumb": "thumbs/01-packshot.jpg",
+      "alt": "ACTIVABIOME",
+      "kind": "packshot",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Activabiome.jpg?v=1761213718"
+    },
+    {
+      "file": "02-visual.jpg",
+      "thumb": "thumbs/02-visual.jpg",
+      "alt": "ACTIVABIOME",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activabiome-03.jpg?v=1765453289"
+    },
+    {
+      "file": "03-visual.jpg",
+      "thumb": "thumbs/03-visual.jpg",
+      "alt": "ACTIVABIOME",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activabiome-02.jpg?v=1765453289"
+    },
+    {
+      "file": "04-visual.jpg",
+      "thumb": "thumbs/04-visual.jpg",
+      "alt": "ACTIVABIOME",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activabiome-01.jpg?v=1765453289"
+    },
+    {
+      "file": "05-visual.jpg",
+      "thumb": "thumbs/05-visual.jpg",
+      "alt": "ACTIVABIOME",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activabiome-04_1e2e8b18-26cc-44b5-8c0d-a699d40cad8c.jpg?v=1772704003"
+    },
+    {
+      "file": "06-visual.jpg",
+      "thumb": "thumbs/06-visual.jpg",
+      "alt": "ACTIVABIOME",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activabiome-05.jpg?v=1772704003"
+    },
+    {
+      "file": "07-visual.jpg",
+      "thumb": "thumbs/07-visual.jpg",
+      "alt": "ACTIVABIOME",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activabiome-06_7d16f339-2ccf-4a0d-90eb-3350b7db776f.jpg?v=1772704003"
+    },
+    {
+      "file": "08-visual.jpg",
+      "thumb": "thumbs/08-visual.jpg",
+      "alt": "ACTIVABIOME",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Activabiome-07_a45a0852-cd27-4ab9-bcea-c89ad8493351.jpg?v=1772703992"
+    }
+  ],
+  "video_urls": [
+    "https://www.dermaceutic.com/cdn/shop/videos/c/vp/f7b16093790d459abc9dcde7af3a7299/f7b16093790d459abc9dcde7af3a7299.HD-1080p-7.2Mbps-61524119.mp4?v=0"
+  ],
+  "warnings": [],
+  "match_notes": [],
+  "source": "https://www.dermaceutic.com/en/products/actibiome",
+  "fetched_at": "2026-12-06"
+}

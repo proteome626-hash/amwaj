@@ -7,18 +7,38 @@ import requests
 BASE_URL = "http://amwaj.local"
 OUT_DIR = os.path.dirname(os.path.abspath(__file__))
 
-PAGES = [
-    ("/", "index.html"),
-    ("/about-us/", "about-us/index.html"),
-    ("/gamarde/", "gamarde/index.html"),
-    ("/dermaceutic/", "dermaceutic/index.html"),
-    ("/cebelia/", "cebelia/index.html"),
-    ("/contact-us/", "contact-us/index.html"),
-]
+session = requests.Session()
 
+# Auto-discover all published WordPress pages (including all child product pages!)
+PAGES = [("/", "index.html")]
+page_num = 1
+while True:
+    resp = session.get(f"{BASE_URL}/wp-json/wp/v2/pages?per_page=100&page={page_num}&_fields=link", timeout=20)
+    if resp.status_code != 200:
+        break
+    items = resp.json()
+    if not items:
+        break
+    for it in items:
+        link = it.get("link", "")
+        path = urllib.parse.urlparse(link).path
+        if not path or path == "/":
+            continue
+        if not path.endswith("/"):
+            path += "/"
+        out_rel = path.lstrip("/") + "index.html"
+        if (path, out_rel) not in PAGES:
+            PAGES.append((path, out_rel))
+    if len(items) < 100:
+        break
+    page_num += 1
+
+print(f"Discovered {len(PAGES)} pages to export.")
+
+EXPORT_ITEMS = {"about-us", "cebelia", "contact-us", "dermaceutic", "gamarde", "wp-content", "wp-includes", "index.html"}
 if os.path.exists(OUT_DIR):
     for item in os.listdir(OUT_DIR):
-        if item in (".git", ".gitattributes", ".gitignore", "README.md", "CNAME", "publish.bat", "export_static.py"):
+        if item not in EXPORT_ITEMS:
             continue
         p = os.path.join(OUT_DIR, item)
         if os.path.isdir(p):
@@ -27,11 +47,9 @@ if os.path.exists(OUT_DIR):
             os.remove(p)
 os.makedirs(OUT_DIR, exist_ok=True)
 
-session = requests.Session()
 downloaded_assets = {}
 
 def download_asset(url):
-    # Normalize URL
     parsed = urllib.parse.urlparse(url)
     path = parsed.path
     if not path or path == "/":
@@ -40,10 +58,7 @@ def download_asset(url):
         return downloaded_assets[path]
 
     full_url = BASE_URL + path
-    if parsed.query:
-        full_url_q = full_url + "?" + parsed.query
-    else:
-        full_url_q = full_url
+    full_url_q = full_url + "?" + parsed.query if parsed.query else full_url
 
     rel_local = path.lstrip("/")
     local_path = os.path.join(OUT_DIR, rel_local.replace("/", os.sep))
@@ -53,7 +68,6 @@ def download_asset(url):
         r = session.get(full_url_q, timeout=15)
         if r.status_code == 200:
             content = r.content
-            # If CSS, rewrite any url(/wp-...) or url(http://amwaj.local/...)
             if path.lower().endswith(".css"):
                 txt = content.decode("utf-8", errors="ignore")
                 txt = txt.replace("http://amwaj.local/", "/")
@@ -69,25 +83,22 @@ def download_asset(url):
 
 asset_pattern = re.compile(r'(?:https?:)?//amwaj\.local(/wp-(?:content|includes)/[^\s"\'<>)]+)')
 rel_asset_pattern = re.compile(r'(["\'])(/wp-(?:content|includes)/[^\s"\'<>)]+)\1')
+href_root_pattern = re.compile(r'href="(?:http://amwaj\.local)?/([^"]*?)"')
 
 for route, out_rel in PAGES:
     url = BASE_URL + route
-    print("Exporting", url)
     r = session.get(url, timeout=20)
     r.raise_for_status()
     html_txt = r.text
 
-    # Download all wp-content / wp-includes assets
     for m in asset_pattern.finditer(html_txt):
         download_asset("http://amwaj.local" + m.group(1))
     for m in rel_asset_pattern.finditer(html_txt):
         download_asset("http://amwaj.local" + m.group(2))
 
-    # Compute relative prefix from this page to root (e.g. "" for index.html, "../" for subpages)
     depth = out_rel.count("/")
     prefix = "../" * depth
 
-    # Rewrite internal page links and asset URLs to relative paths so it works on both github.io/repo/ and custom domain!
     html_txt = html_txt.replace("http://amwaj.local/wp-content/", f"{prefix}wp-content/")
     html_txt = html_txt.replace("http://amwaj.local/wp-includes/", f"{prefix}wp-includes/")
     html_txt = html_txt.replace('"/wp-content/', f'"{prefix}wp-content/')
@@ -95,13 +106,16 @@ for route, out_rel in PAGES:
     html_txt = html_txt.replace("'/wp-content/", f"'{prefix}wp-content/")
     html_txt = html_txt.replace("'/wp-includes/", f"'{prefix}wp-includes/")
 
-    # Rewrite internal page links
-    for page_slug in ["about-us", "gamarde", "dermaceutic", "cebelia", "contact-us"]:
-        html_txt = html_txt.replace(f"http://amwaj.local/{page_slug}/", f"{prefix}{page_slug}/")
-        html_txt = html_txt.replace(f'href="/{page_slug}/"', f'href="{prefix}{page_slug}/"')
+    # Rewrite internal page href="/..." or href="http://amwaj.local/..." to relative depth prefix
+    def rewrite_href(m):
+        sub = m.group(1)
+        if sub == "":
+            return f'href="{prefix}index.html"'
+        if sub.startswith("wp-"):
+            return f'href="{prefix}{sub}"'
+        return f'href="{prefix}{sub}"'
 
-    html_txt = html_txt.replace('href="http://amwaj.local/"', f'href="{prefix}index.html"')
-    html_txt = html_txt.replace('href="/"', f'href="{prefix}index.html"')
+    html_txt = href_root_pattern.sub(rewrite_href, html_txt)
     html_txt = html_txt.replace("http://amwaj.local", "")
 
     out_path = os.path.join(OUT_DIR, out_rel.replace("/", os.sep))
@@ -109,7 +123,6 @@ for route, out_rel in PAGES:
     with open(out_path, "w", encoding="utf-8") as f:
         f.write(html_txt)
 
-# Write .nojekyll so GitHub Pages doesn't strip underscores or wp- folders
 with open(os.path.join(OUT_DIR, ".nojekyll"), "w", encoding="utf-8") as f:
     f.write("")
 

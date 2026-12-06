@@ -1,0 +1,143 @@
+{
+  "slug": "mask-15",
+  "handle": "mask-15",
+  "requested_name": "MASK 15 — Purifying mask",
+  "group": "purify",
+  "group_label": "PURIFY",
+  "name": "MASK 15",
+  "type": "Purifying Mask",
+  "tagline": "PURIFYING FACE MASK",
+  "size": "30 ml",
+  "requested_size": "30 ml",
+  "price_eur": 45.9,
+  "price_display": "€45.90",
+  "sku": "MASK15030",
+  "variants": [
+    {
+      "title": "Default Title",
+      "price": "45.90",
+      "sku": "MASK15030"
+    }
+  ],
+  "url": "https://www.dermaceutic.com/en/products/mask-15",
+  "collections": [
+    "Acne prone"
+  ],
+  "description": "This powerful formula purifies by eliminating imperfections and dead skin cells. Salicylic and glycolic acids, combined with bentonite, help reduce excess oil and visibly minimize large pores.",
+  "benefits": [
+    "Removes imperfections and dead skin cells",
+    "Reduces oiliness and large pores",
+    "Ideal for oily and acne-prone skin",
+    "Suitable for all skin types"
+  ],
+  "key_actives": [
+    "15% GLYCOLIC ACID",
+    "2% SALICYLIC ACID",
+    "BENTONITE"
+  ],
+  "inci": "Water (Aqua), Glycolic Acid, Bentonite, Kaolin, Cetyl Palmitate, Cetearyl Alcohol, Ethylhexyl Palmitate, Glycerin, Titanium Dioxide (CI77891), Salicylic Acid, Steareth-21, Glyceryl Stearate, PEG-100 Stearate, Cocamidopropyl Betaine, Disodium Cocoamphodiacetate, Xanthan Gum, Sodium Chloride, Tetrasodium EDTA, Octadecyl Di-T-Butyl-4 Hydroxyhydrocinnamate.",
+  "suitable_for": "",
+  "formulation": "",
+  "clinical": "-31% Immediate decrease in excess sebum after 30 minutes of application.*\n\n+41% smoother skin.*\n\n-12% less imperfections.*\n\n_*In vivo study of Mask 15 on 20 volunteers for 28 days. European independent contract research organization._",
+  "benefit_details": "- Skin is purified, clear and radiant\n- Pores are visibly tightened\n- Skin imperfections are visibly reduced",
+  "protocol": "Mask 15 can be used as part of:\n\n- Pre-treatment\n- Post-treatment\n\nApply on cleansed and dry skin, leave on for 30sec to 2 min and use once or twice a week.\n\n_Avoid the eye contour area_.",
+  "how_to_use": "",
+  "faq": [
+    {
+      "q": "Mask 15 is suitable for all skin types?",
+      "a": "Yes! Mask 15 is suitable for all skin types."
+    },
+    {
+      "q": "Is Mask 15 suitable during pregnancy or breastfeeding?",
+      "a": "It is not recommended to use Mask 15 during pregnancy or breastfeeding due to the presence of fruit acids such as Glycolic acid in high concentration."
+    },
+    {
+      "q": "Is Mask 15 suitable for patients with nut allergies?",
+      "a": "When using skincare products, the risk for nut allergies is small or non-existent since the ingredients used (for example oils produced from nuts) have been refined to the point that most of the proteins which may cause allergies have been removed."
+    }
+  ],
+  "reviews": {
+    "count": 1,
+    "testimonials": [],
+    "entries": [
+      {
+        "title": "Concentre et efficace",
+        "text": "Concentre et efficace !"
+      }
+    ],
+    "raw": "Based on 1 review\n\n[Write a review](https://www.dermaceutic.com/en/products/mask-15#)\n\n100%\n\n(1)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n M\n\nMarie LE PAGE\n\n**Concentre et efficace**\n\nConcentre et efficace !"
+  },
+  "claims": [
+    "Skintelligent science",
+    "Clinically tested",
+    "Expert in aesthetic dermatology",
+    "Made in France",
+    "Unique formulas",
+    "30,000 skin professionals"
+  ],
+  "images": [
+    {
+      "file": "01-packshot.jpg",
+      "thumb": "thumbs/01-packshot.jpg",
+      "alt": "MASK 15",
+      "kind": "packshot",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Mask_15_f992ccb2-87f9-4fc9-82fe-b21b371a0cf4.jpg?v=1768987834"
+    },
+    {
+      "file": "02-visual.jpg",
+      "thumb": "thumbs/02-visual.jpg",
+      "alt": "MASK 15",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Mask_15-03.jpg?v=1768987834"
+    },
+    {
+      "file": "03-visual.jpg",
+      "thumb": "thumbs/03-visual.jpg",
+      "alt": "MASK 15",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Mask_15-02.jpg?v=1768987834"
+    },
+    {
+      "file": "04-visual.jpg",
+      "thumb": "thumbs/04-visual.jpg",
+      "alt": "MASK 15",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Mask_15-01.jpg?v=1768987834"
+    },
+    {
+      "file": "05-visual.jpg",
+      "thumb": "thumbs/05-visual.jpg",
+      "alt": "MASK 15",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Mask_15-04_b01fe93c-72d9-41ce-b2fe-91e01b431bd0.jpg?v=1783090554"
+    },
+    {
+      "file": "06-visual.jpg",
+      "thumb": "thumbs/06-visual.jpg",
+      "alt": "MASK 15",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Mask_15-05_730a7a8e-dd24-43b9-88fe-c6a7235c1fab.jpg?v=1783090554"
+    },
+    {
+      "file": "07-visual.jpg",
+      "thumb": "thumbs/07-visual.jpg",
+      "alt": "MASK 15",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Mask_15-06_f8cb2a2c-5170-4b46-9aa2-197525020d9f.jpg?v=1783090554"
+    },
+    {
+      "file": "08-visual.jpg",
+      "thumb": "thumbs/08-visual.jpg",
+      "alt": "MASK 15",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Mask_15-07_b65b43a5-a3d3-4e5f-b68d-ee4e85f29bea.jpg?v=1783090554"
+    }
+  ],
+  "video_urls": [
+    "https://www.dermaceutic.com/cdn/shop/videos/c/vp/595dcd7d9400472ebd7639a49f9934a4/595dcd7d9400472ebd7639a49f9934a4.HD-1080p-7.2Mbps-61228515.mp4?v=0"
+  ],
+  "warnings": [],
+  "match_notes": [],
+  "source": "https://www.dermaceutic.com/en/products/mask-15",
+  "fetched_at": "2026-12-06"
+}

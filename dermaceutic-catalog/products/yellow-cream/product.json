@@ -1,0 +1,145 @@
+{
+  "slug": "yellow-cream",
+  "handle": "yellow-cream",
+  "requested_name": "YELLOW CREAM — Dark spot corrector",
+  "group": "target",
+  "group_label": "TARGET",
+  "name": "YELLOW CREAM",
+  "type": "Dark Spot Corrector",
+  "tagline": "DARK SPOT CORRECTOR",
+  "size": "15 ml",
+  "requested_size": "15 ml",
+  "price_eur": 43.9,
+  "price_display": "€43.90",
+  "sku": "YELLOW015",
+  "variants": [
+    {
+      "title": "Default Title",
+      "price": "43.90",
+      "sku": "YELLOW015"
+    }
+  ],
+  "url": "https://www.dermaceutic.com/en/products/yellow-cream",
+  "collections": [
+    "Cosmeceuticals"
+  ],
+  "description": "Yellow Cream targets and reduces dark spots with optimally concentrated lightening agents combined with the exfoliating action of glycolic and salicylic acids. It effectively addresses skin imperfections and irregular complexion, leaving your skin even-toned.",
+  "benefits": [
+    "Targets and reduces dark spots",
+    "Improves skin imperfections",
+    "Evens out complexion"
+  ],
+  "key_actives": [
+    "KOJIC ACID",
+    "ALPHA-ARBUTIN",
+    "LICORICE EXTRACT",
+    "MORUS ALBA EXTRACT",
+    "GLYCOLIC & SALICYLIC ACIDS"
+  ],
+  "inci": "Water (Aqua), Butylene Glycol, Glycolic Acid, Cetearyl Alcohol, Glyceryl Stearate, Ceteareth-20, Cetyl Palmitate, Arctostaphylos Uva Ursi Leaf Extract, Propylene Glycol, Glycine Soja (Soybean) Oil, Undecylenoyl Phenylalanine, Maltodextrin, Triethanolamine, Kojic Acid, Alpha-Arbutin, Glycyrrhiza Glabra (Licorice) Root Extract, Morus Alba Bark Extract, Morus Alba Root Extract, Salicylic Acid, Scutellaria Baicalensis Root Extract, Prunus Amygdalus Dulcis (Sweet Almond) Oil, Prunus Armeniaca (Apricot) Kernel Oil, Simmondsia Chinensis (Jojoba) Seed Oil, Tocopheryl Acetate, Triticum Vulgare (Wheat) Germ Oil, Pentylene Glycol, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Magnesium Aluminum Silicate, Xanthan Gum, Sodium Hydroxide, Sodium Metabisul‑te, Tetrasodium EDTA, Polysorbate 60, Sorbitan Isostearate, Yellow 5 (CI 19140).",
+  "suitable_for": "",
+  "formulation": "",
+  "clinical": "",
+  "benefit_details": "- Dark spots are visibly reduced\n- Overall complexion is more even",
+  "protocol": "",
+  "how_to_use": "Apply in the evening on dark spots\n\n*_Avoid the eye area_",
+  "faq": [
+    {
+      "q": "Is it vegan?",
+      "a": "Yes! Yellow cream is vegan and cruelty free."
+    },
+    {
+      "q": "Can I use it with pregnancy?",
+      "a": "It is not recommended to use Yellow Cream during pregnancy and breastfeeding because of due to the presence of Vitamin A and its derivates."
+    },
+    {
+      "q": "Can I use Yellow Cream if I have nut allergies?",
+      "a": "When using skincare products, the risk for nut allergies is small or non-existent since the ingredients used (for example oils produced from nuts) have been refined to the point that most of the proteins which may cause allergies have been removed."
+    },
+    {
+      "q": "Can I use Yellow Cream if I have wheat allergies?",
+      "a": "No, Yellow cream is not suitable for patients with wheat allergies because it contains wheat germ oil."
+    },
+    {
+      "q": "Is Yellow Cream suitable for people with celiac disease?",
+      "a": "Celiac Disease is a gluten intolerance disease.Gluten can only be ingested (orally and not topically), as a precaution and to avoid any problems and ambiguities, the recommendation for people with this disease is to avoid the use of cosmetic products containing wheat, barley, oats and rye."
+    }
+  ],
+  "reviews": {
+    "count": 1,
+    "testimonials": [],
+    "entries": [
+      {
+        "title": "+=+++++",
+        "text": "+=+++++"
+      }
+    ],
+    "raw": "Based on 1 review\n\n[Write a review](https://www.dermaceutic.com/en/products/yellow-cream#)\n\n100%\n\n(1)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n0%\n\n(0)\n\n A\n\nAnonyme\n\n**+=+++++**\n\n+=+++++"
+  },
+  "claims": [
+    "Skintelligent science",
+    "Clinically tested",
+    "Expert in aesthetic dermatology",
+    "Made in France",
+    "Unique formulas",
+    "30,000 skin professionals"
+  ],
+  "images": [
+    {
+      "file": "01-packshot.jpg",
+      "thumb": "thumbs/01-packshot.jpg",
+      "alt": "YELLOW CREAM",
+      "kind": "packshot",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Yellow_Cream.jpg?v=1761213934"
+    },
+    {
+      "file": "02-visual.jpg",
+      "thumb": "thumbs/02-visual.jpg",
+      "alt": "YELLOW CREAM",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Yellow_cream-03.jpg?v=1768988887"
+    },
+    {
+      "file": "03-visual.jpg",
+      "thumb": "thumbs/03-visual.jpg",
+      "alt": "YELLOW CREAM",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Yellow_cream-02.jpg?v=1768988887"
+    },
+    {
+      "file": "04-visual.jpg",
+      "thumb": "thumbs/04-visual.jpg",
+      "alt": "YELLOW CREAM",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Yellow_cream-01.jpg?v=1768988887"
+    },
+    {
+      "file": "05-visual.jpg",
+      "thumb": "thumbs/05-visual.jpg",
+      "alt": "YELLOW CREAM",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Yellow_cream-04.jpg?v=1768988868"
+    },
+    {
+      "file": "06-visual.jpg",
+      "thumb": "thumbs/06-visual.jpg",
+      "alt": "YELLOW CREAM",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Yellow_cream-05.jpg?v=1768988868"
+    },
+    {
+      "file": "07-visual.jpg",
+      "thumb": "thumbs/07-visual.jpg",
+      "alt": "YELLOW CREAM",
+      "kind": "visual",
+      "original_url": "https://cdn.shopify.com/s/files/1/0600/9238/3305/files/Fiche_produit_Yellow_cream-06.jpg?v=1768988868"
+    }
+  ],
+  "video_urls": [
+    "https://www.dermaceutic.com/cdn/shop/videos/c/vp/d630071ff2ca4e03a96f741ac66a8b75/d630071ff2ca4e03a96f741ac66a8b75.HD-1080p-7.2Mbps-61812200.mp4?v=0"
+  ],
+  "warnings": [],
+  "match_notes": [],
+  "source": "https://www.dermaceutic.com/en/products/yellow-cream",
+  "fetched_at": "2026-12-06"
+}
