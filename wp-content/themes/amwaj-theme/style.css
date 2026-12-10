@@ -477,3 +477,71 @@ div[style*="background-color:#1b365d"] .amwaj-brand-logo-box img {
 	opacity: 1;
 	transform: translateY(0);
 }
+
+/* Mobile Navigation Drawer & Responsive Fixes */
+.amwaj-mobile-menu-btn {
+	display: none;
+	align-items: center;
+	justify-content: center;
+	width: 42px;
+	height: 42px;
+	border-radius: 10px;
+	border: 1px solid #cbd5e1;
+	background: #ffffff;
+	color: #0c2c4c;
+	font-size: 22px;
+	line-height: 1;
+	cursor: pointer;
+	flex-shrink: 0;
+}
+
+.amwaj-mobile-drawer {
+	display: none;
+	flex-direction: column;
+	gap: 4px;
+	background: #ffffff;
+	border-top: 1px solid #e2e8f0;
+	padding: 12px 20px 18px;
+	margin-top: 12px;
+}
+
+.amwaj-mobile-drawer.is-open {
+	display: flex;
+}
+
+.amwaj-mobile-drawer a {
+	display: block;
+	padding: 10px 12px;
+	border-radius: 10px;
+	color: #0c2c4c !important;
+	font-weight: 600;
+	font-size: 1rem;
+	text-decoration: none;
+}
+
+.amwaj-mobile-drawer a:hover {
+	background: #eaf4fa;
+	color: #086ca8 !important;
+}
+
+@media (max-width: 780px) {
+	.amwaj-header-glass {
+		padding: 12px 16px !important;
+	}
+	.amwaj-header-glass .wp-block-site-logo img {
+		max-width: 125px !important;
+		height: auto !important;
+	}
+	.amwaj-header-glass .wp-block-navigation {
+		display: none !important;
+	}
+	.amwaj-mobile-menu-btn {
+		display: inline-flex;
+	}
+	.amwaj-hero-slider {
+		height: 240px;
+	}
+	.amwaj-detail-main-img {
+		height: 280px;
+	}
+}

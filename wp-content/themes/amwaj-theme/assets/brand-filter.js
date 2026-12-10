@@ -83,7 +83,6 @@ document.addEventListener('DOMContentLoaded', function () {
       });
     });
 
-    // Also allow hero "Filter Care Lines" button to open & scroll to filter bar
     var heroFilterJump = document.querySelector('a[href="#care-lines-filter"]');
     if (heroFilterJump && panel) {
       heroFilterJump.addEventListener('click', function () {
@@ -106,5 +105,44 @@ document.addEventListener('DOMContentLoaded', function () {
     reveals.forEach(function (el) { obs.observe(el); });
   } else {
     reveals.forEach(function (el) { el.classList.add('is-visible'); });
+  }
+
+  // 4. Clean Mobile Navigation Drawer
+  var header = document.querySelector('.amwaj-header-glass');
+  var nav = header ? header.querySelector('.wp-block-navigation') : null;
+  var headerRow = header ? header.querySelector('.alignwide') : null;
+  if (header && nav && headerRow) {
+    var links = Array.prototype.slice.call(nav.querySelectorAll('a.wp-block-navigation-item__content, ul a'));
+    if (links.length) {
+      var menuBtn = document.createElement('button');
+      menuBtn.type = 'button';
+      menuBtn.className = 'amwaj-mobile-menu-btn';
+      menuBtn.setAttribute('aria-label', 'Toggle menu');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.innerHTML = '&#9776;';
+      headerRow.appendChild(menuBtn);
+
+      var drawer = document.createElement('nav');
+      drawer.className = 'amwaj-mobile-drawer';
+      drawer.setAttribute('aria-label', 'Mobile navigation');
+      links.forEach(function (a) {
+        var item = document.createElement('a');
+        item.href = a.getAttribute('href');
+        item.textContent = a.textContent.trim();
+        item.addEventListener('click', function () {
+          drawer.classList.remove('is-open');
+          menuBtn.innerHTML = '&#9776;';
+          menuBtn.setAttribute('aria-expanded', 'false');
+        });
+        drawer.appendChild(item);
+      });
+      header.appendChild(drawer);
+
+      menuBtn.addEventListener('click', function () {
+        var open = drawer.classList.toggle('is-open');
+        menuBtn.innerHTML = open ? '&times;' : '&#9776;';
+        menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    }
   }
 });
