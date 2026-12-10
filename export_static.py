@@ -97,7 +97,7 @@ for route, out_rel in PAGES:
         download_asset("http://amwaj.local" + m.group(2))
 
     depth = out_rel.count("/")
-    prefix = "../" * depth
+    prefix = "./" if depth == 0 else "../" * depth
 
     html_txt = html_txt.replace("http://amwaj.local/wp-content/", f"{prefix}wp-content/")
     html_txt = html_txt.replace("http://amwaj.local/wp-includes/", f"{prefix}wp-includes/")
