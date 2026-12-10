@@ -1,0 +1,70 @@
+{
+  "slug": "hydrating-concentrate-n1",
+  "requested_name": "HYDRATING CONCENTRATE N°1",
+  "name": "Cebelia Hydrating Concentrate No.1",
+  "group": "boosters",
+  "size": "10 × 1 ml (10 ml)",
+  "price_eur": null,
+  "price_display": "",
+  "sku": "",
+  "mpn": "",
+  "url": "https://ohrajin.com/product/hydrating-concentrate",
+  "source_type": "pro",
+  "source_label": "authorised distributor OHRAJIN (Canada)",
+  "subtitle": "Hydration concentrate for the L-HA Boosters",
+  "tagline": "Hydration concentrate for the L-HA Boosters",
+  "description": [
+    "The Hydrating Concentrate is added to the Pro L-HA Booster Doctor Serum or to the My L-HA Booster Serum to provide a moisturising benefit. It can be combined with the Anti-Ageing, Brightening or Depigmenting concentrates for up to 3 skin benefits in one serum.",
+    "Use 1 concentrated ampoule per benefit with Pro L-HA Booster, or 2 concentrated ampoules per benefit with My L-HA Booster. Each box contains 10 x 1 ml ampoules (10 ml total)."
+  ],
+  "actives": [
+    {
+      "name": "Hyaluronic acid",
+      "description": "Humectant; re-plumps and hydrates."
+    },
+    {
+      "name": "Elastin",
+      "description": "Brings firmness and elasticity to the skin."
+    },
+    {
+      "name": "Centella asiatica extract",
+      "description": "Repairs, soothes, stimulates collagen production, brings tonicity and suppleness and restores the skin moisture barrier."
+    },
+    {
+      "name": "Panthenol (provitamin B5)",
+      "description": "Protects the hydrolipid film, hydrates and improves elasticity and softness."
+    },
+    {
+      "name": "Mimosa extract",
+      "description": "Regenerates epidermal tissue."
+    }
+  ],
+  "benefits": [
+    "Intense, lasting hydration",
+    "Improves skin comfort, suppleness and elasticity",
+    "Helps restore the skin barrier"
+  ],
+  "results": "",
+  "how_to_use": [
+    "Add 1 ampoule to one 3 ml Pro L-HA Booster vial (or 2 ampoules to the My L-HA Booster serum).",
+    "Shake to mix before use.",
+    "Apply to cleansed skin, alone or before the day cream."
+  ],
+  "procedures": [],
+  "inci": "AQUA (WATER), PANTHENOL, PROPYLENE GLYCOL, CENTELLA ASIATICA EXTRACT, DISODIUM EDTA, MIMOSA TENUIFLORA BARK EXTRACT, SODIUM HYALURONATE, POTASSIUM SORBATE, HYDROLYSED ELASTIN, SODIUM HYDROXIDE, CITRIC ACID, SODIUM BENZOATE, SILANETRIOL.",
+  "inci_note": "",
+  "images": [
+    {
+      "file": "01-packshot.jpg",
+      "thumb": "thumbs/01-packshot.jpg",
+      "source": "https://static.wixstatic.com/media/1c2d0a_90bb4e56978b4c31849f93313dc8bab4~mv2.png",
+      "width": 500,
+      "height": 500
+    }
+  ],
+  "match_notes": [
+    "CEBELIA PRO concentrate sold as a box of 10 x 1 ml ampoules. The consumer site only lists a 2-ampoule home kit version.",
+    "Pro L-HA Booster / My L-HA Booster serums are not included."
+  ],
+  "requested_size": ""
+}

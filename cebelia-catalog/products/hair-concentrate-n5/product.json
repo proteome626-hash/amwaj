@@ -1,0 +1,73 @@
+{
+  "slug": "hair-concentrate-n5",
+  "requested_name": "HAIR CONCENTRATE N°5",
+  "name": "Cebelia Hair Concentrate No.5",
+  "group": "boosters",
+  "size": "10 × 5 ml (50 ml)",
+  "price_eur": null,
+  "price_display": "",
+  "sku": "",
+  "mpn": "",
+  "url": "https://ohrajin.com/product/copy-of-depigmenting-concentrate",
+  "source_type": "pro",
+  "source_label": "authorised distributor OHRAJIN (Canada)",
+  "subtitle": "Hair concentrate for scalp microneedling",
+  "tagline": "Hair concentrate for scalp microneedling",
+  "description": [
+    "The Hair Concentrate nourishes and strengthens the hair and helps prevent hair loss. It is added to the Pro L-HA Booster Doctor Serum for scalp microneedling sessions.",
+    "Add 5 ampoules (5 ml each) to the 3 ml Pro L-HA Booster to make a total of 8 ml, enough for the whole scalp. For textured hair it can be combined with 1 ampoule of the Hydrating Concentrate."
+  ],
+  "actives": [
+    {
+      "name": "Panthenol (provitamin B5)",
+      "description": "Helps prevent hair loss; positive results in the treatment of alopecia."
+    },
+    {
+      "name": "Vitamin B6",
+      "description": "Helps prevent hair loss and improves hair condition."
+    },
+    {
+      "name": "Vitamin B1 (thiamine)",
+      "description": "Supports hair texture and shine."
+    },
+    {
+      "name": "Ferrous gluconate (iron)",
+      "description": "Brings nutrition and vitality to the hair and helps prevent deterioration and hair loss."
+    },
+    {
+      "name": "Vitamin B8 (biotin)",
+      "description": "Nourishes the hair fibre."
+    }
+  ],
+  "benefits": [
+    "Nourishes and strengthens the hair",
+    "Helps prevent hair loss",
+    "Designed for scalp microneedling protocols"
+  ],
+  "results": "",
+  "how_to_use": [
+    "During the procedure: add the Hair Concentrate to the Cebelia Pro L-HA Booster and apply topically to the treated area before and after using the device.",
+    "For textured hair, combine with one ampoule of the Hydrating Concentrate.",
+    "After the procedure (home care): spray Cebelia Soothing Lotion over the area and massage gently; then use Cebelia Anti-Hair Loss Lotion once or twice a day on a clean, dry scalp."
+  ],
+  "procedures": [
+    "Scalp microneedling"
+  ],
+  "inci": "",
+  "inci_note": "The full INCI list is not published on the distributor page for this professional item.",
+  "images": [
+    {
+      "file": "01-packshot.jpg",
+      "thumb": "thumbs/01-packshot.jpg",
+      "source": "https://static.wixstatic.com/media/1c2d0a_16279bd69b6842e7bb4e78c0105f231b~mv2.png",
+      "width": 500,
+      "height": 500
+    }
+  ],
+  "match_notes": [
+    "CEBELIA PRO concentrate specific to scalp microneedling; sold as a box of 10 x 5 ml ampoules.",
+    "Pro L-HA Booster is not included.",
+    "The distributor page states \"10 vials x 5 ml\" in the title but \"1 ml x 10\" in the body text; the title size is used here."
+  ],
+  "requested_size": ""
+}

@@ -1,0 +1,129 @@
+{
+  "slug": "extreme-care",
+  "requested_name": "EXTREME CARE",
+  "name": "Extreme Care",
+  "group": "face-eyes",
+  "size": "75 ml",
+  "price_eur": 44.6,
+  "price_display": "€44,60",
+  "sku": "1124",
+  "mpn": "2854723",
+  "url": "https://www.cebelia.paris/en/extreme-care-xml-246-1124.html",
+  "source_type": "official",
+  "source_label": "cebelia.paris (official site)",
+  "subtitle": "Soothing and anti-redness",
+  "tagline": "Extreme care is a complete soothing and anti-redness repair treatment for the face and body. Designed to soothe the skin after aesthetic procedures (laser, peeling...) or to calm everyday redness (depilation, sunburn...), it is the SOS treatment that refreshes the epidermis and immediately calms reactive and aggressed skin thanks to the repairing action of the patented active ingredient Cebeline®.",
+  "description": [
+    "Do you suffer from rosacea, eczema, irritation, sunburn or have you had a cosmetic procedure (laser, pulsed light, peel...)? Then this soothing, anti-redness cream is for you! Soin Extrême has been formulated to soothe and combat redness, reduce skin temperature, promote epidermal repair and rehydrate sensitive, reactive and overheated skin. Its gel-cream texture with \"quick break\" technology transforms into water on contact with the skin for an ultra-refreshing effect and optimal penetration."
+  ],
+  "actives": [
+    {
+      "name": "CEBELINE®",
+      "description": "a patented peptide fragment of Laminin-5, it accelerates epidermal regeneration by restoring the mechanical and biological properties of the dermo-epidermal junction for faster, optimal skin repair."
+    },
+    {
+      "name": "NEUROPEPTIDE",
+      "description": "a modulator of skin inflammation, it acts on so-called neurogenic skin sensitivity (linked to over-reactivity of the nerve endings in the skin) and soothes irritated skin to lower its sensitivity threshold."
+    },
+    {
+      "name": "MEXICAN CACTUS EXTRACT",
+      "description": "thanks to the molecules contained in its leaves, this plant retains a large quantity of water, enabling it to maintain an optimal level of hydration even in very dry conditions, which is why this active ingredient gives the skin an immediate feeling of freshness."
+    },
+    {
+      "name": "SALICORN EXTRACT",
+      "description": "stimulates urea synthesis in the skin for intense, deep hydration."
+    }
+  ],
+  "benefits": [],
+  "results": [
+    "*TEST (A) Objective of the study: to evaluate the activity of Pekaline® (patented active *Use test: immediate application after an IPL + laser procedure on 10 patients with sensitive skin prone to irritation, allergies and eczema. Evaluation of the effectiveness of Extreme Care on irritation, redness and skin temperature after a superficial peel and a micro-needling pen. Immediately after the procedure, applied as a mask for 30 minutes.",
+    "Results :",
+    "The skin is immediately refreshed, soothed, rehydrated and repaired. Redness and inflammation are reduced after 30 minutes."
+  ],
+  "how_to_use": [
+    "Directions for use :",
+    "Apply Soin Extrême as often as necessary to the area concerned (face or body).",
+    "Cebelissime Tip N°1:",
+    "For an intense cooling effect, keep the tube in the fridge before applying.",
+    "Cebelissime Tip N°2:",
+    "to deeply soothe and moisturise the skin, use as a mask: apply a thick layer to the face, leave on for 15 minutes then rinse off the excess with water. Ideal for very sensitive and intolerant skin."
+  ],
+  "procedures": [
+    "Doctors use it in medical-aesthetic practice following an attack on the skin, significant heating:",
+    "- Post-laser face and body (particularly fractional)",
+    "- Post-laser hair removal (sensitive areas: armpits, bikini line, etc.)",
+    "- Post-radiofrequency",
+    "- Post-IPL (flash lamp)",
+    "- Medium and deep post peel",
+    "- Post-multi-injections, roller, mesotherapy",
+    "Used in dermatological practice by doctors:",
+    "- In conjunction with flush, rosacea, rosacea treatments",
+    "- Reactive and intolerant skin",
+    "- Inflammatory pathologies (psoriasis, eczema, seborrheic dermatitis)",
+    "- Erythema (including sunburn)",
+    "- Warming up the skin (shaving, sport)",
+    "- Pre and post-radiotherapy, dynamic phototherapy",
+    "- In addition to anti-acne treatments"
+  ],
+  "inci": "AQUA (WATER), GOSSYPIUM HERBACEUM (COTTON) SEED OIL, GLYCERIN, HELIANTHUS ANNUUS SEED OIL, OCTYLDODECANOL, PROPANEDIOL, HYDROGENATED COCONUT ACID, SODIUM ACRYLATE COPOLYMER, CAPRYLIC/CAPRIC TRIGLYCERIDE, ADANSONIA DIGITATA SEED OIL, PENTYLENE GLYCOL, ALUMINIUM STARCH OCTENYLSUCCINATE, PALMITOYL TRIPEPTIDE-8, OPUNTIA FICUS INDICA STEM EXTRACT, SALICORNIA HERBACEA EXTRACT, OLIGOPEPTIDE-69, INULIN LAURYL CARBAMATE, BUTYLENE GLYCOL, BENZYL ALCOHOL, LECITHIN, CHLORPHENESIN, COCO-CAPRYLATE/CAPRATE, TOCOPHEROL, DISODIUM EDTA, DEHYDROACETIC ACID, SODIUM HYDROXIDE, DEXTRAN",
+  "images": [
+    {
+      "file": "01-packshot.jpg",
+      "thumb": "thumbs/01-packshot.jpg",
+      "source": "https://www.cebelia.paris/images/Image/Soin-Extreme-2854723-1.webp",
+      "width": 1600,
+      "height": 1600
+    },
+    {
+      "file": "02-visual.jpg",
+      "thumb": "thumbs/02-visual.jpg",
+      "source": "https://www.cebelia.paris/images/Image/Soin-Extreme-2854723-3-1.png",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "03-visual.jpg",
+      "thumb": "thumbs/03-visual.jpg",
+      "source": "https://www.cebelia.paris/images/Image/Soin-Extreme-2854723-6-1.png",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "04-visual.jpg",
+      "thumb": "thumbs/04-visual.jpg",
+      "source": "https://www.cebelia.paris/images/Image/Soin-Extreme-2854723-3-2.png",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "05-visual.jpg",
+      "thumb": "thumbs/05-visual.jpg",
+      "source": "https://www.cebelia.paris/images/Image/Soin-Extreme-2854723-1-1.png",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "06-visual.jpg",
+      "thumb": "thumbs/06-visual.jpg",
+      "source": "https://www.cebelia.paris/images/Image/Soin-Extreme-2854723-4-1-1.png",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "07-visual.jpg",
+      "thumb": "thumbs/07-visual.jpg",
+      "source": "https://www.cebelia.paris/images/Image/Soin-Extreme-2854723-5-1.png",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "08-visual.jpg",
+      "thumb": "thumbs/08-visual.jpg",
+      "source": "https://www.cebelia.paris/images/Image/Soin-Extreme-2854723-4.jpg",
+      "width": 1500,
+      "height": 1125
+    }
+  ],
+  "match_notes": [],
+  "requested_size": ""
+}

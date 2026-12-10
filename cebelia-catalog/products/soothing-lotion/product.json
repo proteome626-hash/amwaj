@@ -1,0 +1,100 @@
+{
+  "slug": "soothing-lotion",
+  "requested_name": "SOOTHING LOTION",
+  "name": "Soothing Lotion",
+  "group": "repair",
+  "size": "60 ml",
+  "price_eur": 40.5,
+  "price_display": "€40,50",
+  "sku": "1135",
+  "mpn": "600041",
+  "url": "https://www.cebelia.paris/en/soothing-lotion-xml-246-1135.html",
+  "source_type": "official",
+  "source_label": "cebelia.paris (official site)",
+  "subtitle": "Scalp",
+  "tagline": "The Soothing Lotion calms and repairs damaged and irritated scalp. Its fragrance-free formula combines our patented active ingredient Cebeline® for its reparative action with soothing and anti-inflammatory agents.",
+  "description": [
+    "When you experience itching, redness, tightness or irritation on your scalp, it's essential to soothe and regenerate it. Our Soothing Scalp Lotion Spray combines a unique complex of soothing and skin-repairing active ingredients. It is also recommended after any aesthetic procedure (grafting, microneedling, PRP...) that combats hair loss and has side effects on the patient (irritation, burning sensation, swelling...) to accelerate healing and enable the patient to return to normal life more quickly. It is also recommended for treating dermatological problems. Its liquid texture has been designed for easy application to irritated and inflamed scalps. Tested and approved by the medical profession, soothing lotion is a real ally in bringing softness to your scalp."
+  ],
+  "actives": [
+    {
+      "name": "Cebeline®",
+      "description": "our patented active improves hair folicle anchorage acting one the dermo-epidermal junction and prevents hair loss."
+    },
+    {
+      "name": "Mexican cactus extract",
+      "description": "provides an immediate sensation of freshness, reduces redness and irritation, and moisturizes the scalp."
+    },
+    {
+      "name": "Neuropeptide",
+      "description": "has an anti-irritant and anti-inflammatory action thanks to their actions on substance P and pro-inflammatory cytokines. They also offer soothing properties and reduce redness and heat sensations."
+    }
+  ],
+  "benefits": [],
+  "results": [
+    "*TEST (A) Clinical test on 24 post-transplant patients over 15 days of use according to recommended instructions.",
+    "Reported by the surgeon:",
+    "-85% post-transplant redness -100% post-transplant swelling **TEST (B) Clinical test on 24 post-transplant patients over 15 days of use according to recommended directions.",
+    "Reported by patients:",
+    "-82% post-transplant itching -87% post-transplant skin sensitivity"
+  ],
+  "how_to_use": [
+    "DIRECTIONS FOR USE :",
+    "Daily use to treat dermatological problems:",
+    "spray once evenly over the area concerned. Massage gently into the scalp. For overly irritated or inflamed scalps, leave the product on. Use once a day, or as often as necessary, until the area is completely healed or soothed.",
+    "Post-hair transplant:",
+    "use immediately after the hair transplant on both the donor and recipient areas, then every hour for 48 hours. Thereafter, use 3-4 times a day for 15 days or until fully healed. Spray once evenly over the area concerned, then massage in gently in circular movements, or leave on.",
+    "ROUTINE TIPS:",
+    "CEBELIA Soothing Lotion and CEBELIA Anti-Hair Loss Lotion can be used simultaneously."
+  ],
+  "procedures": [
+    "Dermatological practices:",
+    "- Scalp irritations (dandruff, psoriasis, eczema, seborrheic dermatitis)",
+    "- Itchy scalp",
+    "Aesthetic procedures:",
+    "Doctors use it in medical-aesthetic practice following aesthetic procedures targeted on the scalp:",
+    "- Post-hair transplant (FUT or FUE)",
+    "- Hair post-microneedling",
+    "- Post-PRP"
+  ],
+  "inci": "AQUA (WATER), PENTYLENE GLYCOL, POLYGLYCERYL-10 OLEATE, BUTYLENE GLYCOL, GLYCERIN, SCLEROTIUM GUM, POLYLYSIN, O-CYMEN-5-OL, CITRIC ACID, OPUNTIA FICUS-INDICA STEM EXTRACT, SODIUM HYDROXIDE, DEXTRAN, PALMITOYL TRIPEPTIDE -8, OLIGOPEPTIDE-69",
+  "images": [
+    {
+      "file": "01-packshot.jpg",
+      "thumb": "thumbs/01-packshot.jpg",
+      "source": "https://www.cebelia.paris/images/Image/Lotion-Apaisante-600041.webp",
+      "width": 1600,
+      "height": 1600
+    },
+    {
+      "file": "02-visual.jpg",
+      "thumb": "thumbs/02-visual.jpg",
+      "source": "https://www.cebelia.paris/images/Image/Lotion-Apaisante-600041-1-1.png",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "03-visual.jpg",
+      "thumb": "thumbs/03-visual.jpg",
+      "source": "https://www.cebelia.paris/images/Image/Lotion-Apaisante-600041-2-1.png",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "04-visual.jpg",
+      "thumb": "thumbs/04-visual.jpg",
+      "source": "https://www.cebelia.paris/images/Image/Lotion-Apaisante-600041-1-1.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "05-visual.jpg",
+      "thumb": "thumbs/05-visual.jpg",
+      "source": "https://www.cebelia.paris/images/Image/Lotion-Apaisante-600041-3-1.png",
+      "width": 1500,
+      "height": 1500
+    }
+  ],
+  "match_notes": [],
+  "requested_size": ""
+}

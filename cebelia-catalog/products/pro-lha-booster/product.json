@@ -1,0 +1,80 @@
+{
+  "slug": "pro-lha-booster",
+  "requested_name": "PRO L-HA BOOSTER — 10 Vial",
+  "name": "Cebelia Pro L-HA Booster",
+  "group": "boosters",
+  "size": "10 × 3 ml (30 ml)",
+  "price_eur": null,
+  "price_display": "",
+  "sku": "",
+  "mpn": "",
+  "url": "https://ohrajin.com/product/cebelia-pro-l-ha-booster",
+  "source_type": "pro",
+  "source_label": "authorised distributor OHRAJIN (Canada)",
+  "subtitle": "Customisable bio-revitalising doctor serum",
+  "tagline": "Customisable bio-revitalising doctor serum",
+  "description": [
+    "Pro L-HA Booster Doctor Serum is a customisable bio-revitalising base designed for professional use during aesthetic treatments. Formulated with glutathione, Cebeline®, peptides, hyaluronic acid, amino acids and vitamins, it hydrates, repairs and enhances skin elasticity while reducing wrinkles and the signs of ageing.",
+    "Used alone or combined with targeted concentrates, it provides a versatile foundation for personalised treatment protocols that restore radiance, firmness and comfort to the skin."
+  ],
+  "actives": [
+    {
+      "name": "Cebeline® & glutathione",
+      "description": "Slow down wrinkles and the skin ageing process."
+    },
+    {
+      "name": "Hyaluronic acid",
+      "description": "Humectant; re-plumps and hydrates the skin."
+    },
+    {
+      "name": "6 revitalising vitamins",
+      "description": "Selected to improve elasticity and skin tone thanks to their antioxidant properties."
+    },
+    {
+      "name": "13 revitalising amino acids",
+      "description": "Improve elasticity, softness and hydration."
+    },
+    {
+      "name": "Scalp action",
+      "description": "Cebeline® and glutathione increase hair anchorage and help prevent hair loss; hyaluronic acid supports dermal papilla activity."
+    }
+  ],
+  "benefits": [
+    "Doctor serum for bio-revitalising procedures",
+    "Customisable with 5 concentrates: hydrating, brightening, anti-ageing, depigmenting and hair",
+    "Usable for multiple skin concerns",
+    "Box of 10 sterile 3 ml vials (30 ml total)"
+  ],
+  "results": "",
+  "how_to_use": [
+    "Open the vial with the flip-tear opening, pulling the metallic opening down.",
+    "Select up to 3 concentrates and open them with the ampoule breaker.",
+    "Add the selected concentrates into the vial.",
+    "Close and shake the vial energetically to mix the concentrates with the serum."
+  ],
+  "procedures": [
+    "Face microneedling",
+    "Hair scalp microneedling",
+    "Peeling",
+    "Fractional laser",
+    "Radiofrequency",
+    "Iontophoresis",
+    "LED"
+  ],
+  "inci": "",
+  "inci_note": "The full INCI list is not published on the distributor page for this professional item.",
+  "images": [
+    {
+      "file": "01-packshot.jpg",
+      "thumb": "thumbs/01-packshot.jpg",
+      "source": "https://static.wixstatic.com/media/1c2d0a_f4ea106114a44dc794a33f99f2293cb7~mv2.png",
+      "width": 500,
+      "height": 500
+    }
+  ],
+  "match_notes": [
+    "CEBELIA PRO professional range — not listed on the consumer site (cebelia.paris). Sold as a box of 10 x 3 ml vials.",
+    "Professional-use item; concentrates are not included and must be ordered separately."
+  ],
+  "requested_size": "10 vials"
+}

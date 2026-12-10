@@ -1,0 +1,66 @@
+{
+  "slug": "anti-aging-concentrate-n2",
+  "requested_name": "ANTI-AGING CONCENTRATE N°2",
+  "name": "Cebelia Anti-aging Concentrate No.2",
+  "group": "boosters",
+  "size": "10 × 1 ml (10 ml)",
+  "price_eur": null,
+  "price_display": "",
+  "sku": "",
+  "mpn": "",
+  "url": "https://ohrajin.com/product/anti-aging-concentrate",
+  "source_type": "pro",
+  "source_label": "authorised distributor OHRAJIN (Canada)",
+  "subtitle": "Anti-ageing concentrate for the L-HA Boosters",
+  "tagline": "Anti-ageing concentrate for the L-HA Boosters",
+  "description": [
+    "The Anti-Ageing Concentrate is added to the Pro L-HA Booster Doctor Serum or to the My L-HA Booster Serum for an anti-ageing benefit. It combines argireline, coenzyme Q10, ferulic acid and plant oils to smooth the skin and fight the visible signs of ageing.",
+    "Use 1 concentrated ampoule per benefit with Pro L-HA Booster, or 2 concentrated ampoules per benefit with My L-HA Booster. Each box contains 10 x 1 ml ampoules (10 ml total)."
+  ],
+  "actives": [
+    {
+      "name": "Argireline peptide",
+      "description": "Botox-like smoothing effect on expression lines."
+    },
+    {
+      "name": "Coenzyme Q10",
+      "description": "Increases the skin antioxidant capacity, revitalises and regenerates the skin."
+    },
+    {
+      "name": "Ferulic acid",
+      "description": "Synergistic effect with vitamins C and E for a powerful anti-ageing action."
+    },
+    {
+      "name": "Castor oil & olive oil",
+      "description": "Moisturising properties."
+    }
+  ],
+  "benefits": [
+    "Smooths wrinkles and fine lines",
+    "Protects against oxidative stress",
+    "Improves firmness and skin comfort"
+  ],
+  "results": "",
+  "how_to_use": [
+    "Add 1 ampoule to one 3 ml Pro L-HA Booster vial (or 2 ampoules to the My L-HA Booster serum).",
+    "Shake to mix before use.",
+    "Apply to cleansed skin, alone or before the day cream."
+  ],
+  "procedures": [],
+  "inci": "AQUA (WATER), SODIUM CHLORIDE, SODIUM DNA, TRIETHANOLAMINE, PEG-8, FERULIC ACID, PEG-40 HYDROGENATED CASTOR OIL, PROPANEDIOL, UBIQUINONE, BUTYROSPERMUM PARKII (SHEA) BUTTER, CERAMIDE NP, HYDROLYZED WHEAT PROTEIN, LECITHIN, OLEA EUROPAEA FRUIT OIL, PHYTOSTEROLS, SQUALANE, SODIUM LACTATE, CAPRYLYL GLYCOL, ACETYL HEXAPEPTIDE-8.",
+  "inci_note": "",
+  "images": [
+    {
+      "file": "01-packshot.jpg",
+      "thumb": "thumbs/01-packshot.jpg",
+      "source": "https://static.wixstatic.com/media/1c2d0a_f0bafa7d4dfc4f78afa4555a5e55ce48~mv2.png",
+      "width": 500,
+      "height": 500
+    }
+  ],
+  "match_notes": [
+    "CEBELIA PRO concentrate sold as a box of 10 x 1 ml ampoules. The consumer site only lists a 2-ampoule home kit version.",
+    "Pro L-HA Booster / My L-HA Booster serums are not included."
+  ],
+  "requested_size": ""
+}

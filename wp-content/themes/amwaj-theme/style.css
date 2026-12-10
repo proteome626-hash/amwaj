@@ -121,6 +121,8 @@ html {
 /* On dark brand hero backgrounds, render black/dark logos in crisp white with no box */
 div[style*="background-color:#0f3d3e"] .amwaj-brand-logo-box img,
 div[style*="background-color:#0b2545"] .amwaj-brand-logo-box img,
+div[style*="background-color:#0c2c4c"] .amwaj-brand-logo-box img,
+div[style*="background-color:#5a2064"] .amwaj-brand-logo-box img,
 div[style*="background-color:#1b365d"] .amwaj-brand-logo-box img {
 	filter: brightness(0) invert(1);
 }

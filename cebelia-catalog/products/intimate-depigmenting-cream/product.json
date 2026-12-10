@@ -1,0 +1,96 @@
+{
+  "slug": "intimate-depigmenting-cream",
+  "requested_name": "INTIMATE DEPIGMENTING CREAM",
+  "name": "Intimate Depigmenting Cream",
+  "group": "intimate",
+  "size": "30 ml",
+  "price_eur": 57.2,
+  "price_display": "€57,20",
+  "sku": "1119",
+  "mpn": "600096",
+  "url": "https://www.cebelia.paris/en/intimate-depigmenting-cream-xml-246-1119.html",
+  "source_type": "official",
+  "source_label": "cebelia.paris (official site)",
+  "subtitle": "Intimate and friction areas",
+  "tagline": "Intimate Depigmenting Cream is the solution for hyperpigmentation of the body. Used on its own or to prolong the effects of an aesthetic procedure, this cream is ideal for combating existing and new pigmentation spots.",
+  "description": [
+    "Whether aesthetic or biological in origin, more and more people are seeking solutions to their intimate problems. Many doctors have told us that their patients feel really unwell, which can have an impact on their social, romantic and/or private lives due to the hyperpigmentation of intimate areas and friction. That's why, with our knowledge and our PEKALINE® patent to combat hyperpigmentation, we decided to launch Intimate Depigmenting Cream. It combines a cocktail of highly effective depigmenting ingredients with a gentle, moisturising cream for the most sensitive skin and areas. It is ideal on its own or as a complement to aesthetic procedures (carried out on intimate or rubbing areas: armpits, thighs, groin, chest) to even out and brighten skin after two months of daily application. The applicator cap makes application even, quick and easy."
+  ],
+  "actives": [
+    {
+      "name": "PEKALINE®",
+      "description": "Acts at 2 major and complementary stages in the spot formation process: it prevents the production of the tyrosinase enzyme and blocks the remaining enzymes (acidification of the melanosome)."
+    },
+    {
+      "name": "Tranexamic acid",
+      "description": "Stops the development of melanin, the dark pigment responsible for skin colouring, by blocking interactions between melanocytes (cells that produce melanin) and keratinocytes (cells that make up the epidermis), thereby lightening the affected areas."
+    },
+    {
+      "name": "Mandelic acid",
+      "description": "This is the largest molecule of AHA, which is a fruit acid that gently exfoliates the skin. It is therefore suitable for sensitive areas such as the intimate zone and beautifies skin texture."
+    },
+    {
+      "name": "Bellis perennis extract",
+      "description": "Reduces tyrosinase synthesis and disrupts the transfer of melanin between melanosomes and keratinocytes to inhibit skin pigmentation and limit skin hyperpigmentation."
+    },
+    {
+      "name": "Glycerin",
+      "description": "Emollient and humectant, Glycerin plays an important role in our formula as it moisturises the epidermis and reduces water loss to keep the application areas hydrated."
+    }
+  ],
+  "benefits": [],
+  "results": [
+    "Clinical test:",
+    "Topical application 2 times a day for 56 days on the external intimate area and on the groin fold hyperpigmented area. 19 women aged 19 to 49, phototypes IV and V. SATISFACTION RESULTS SCIENTIFIC RESULTS",
+    "Colorimetric measurements with a Colorimeter ® CL400:",
+    "ITA measurement (Intensity of pigmentation) = p-value (ITA°) = 0.008 = very significant reduction in the intensity of pigmentation in 2 months."
+  ],
+  "how_to_use": [
+    "Directions for use",
+    "At home:",
+    "apply 1 to 2 times a day to the areas concerned (intimate and friction areas) using the applicator specially adapted for intimate and sensitive areas. Can be used alone or in combination with other dermo-aesthetic treatments. Results are visible after 2 months' use. Combining treatments In addition to the Intimate Depigmenting Cream, you can use the Gentle Intimate Cleanser to cleanse your intimate area while respecting its natural balance."
+  ],
+  "procedures": [
+    "Doctors and dermatologists prescribe Intimate Depigmenting Cream to correct hyperpigmentation. It can be used on its own or as a complement to procedures such as Depigmenting Peels. Used a few days after the procedure, daily application of this depigmenting cream will prolong and improve the radiance, luminosity and uniformity of the treated area."
+  ],
+  "inci": "Aqua (Water), Caprylic/Capric Triglyceride, Glycerin, C14-22 Alcohols, Cetyl Alcohol, Mandelic Acid, Tranexamic Acid, Propylheptyl Caprylate, Bellis Perennis (Daisy) Flower Extract, Pentylene Glycol, Potassium Cetyl Phosphate, 1,2-Hexanediol, Bromophenyl Propenaminoethyl Isoquinolinesulfonamide HCL, Glycine Soja (Soybean) Oil, Caprylyl Glycol, C12-20 Alkyl Glucoside, Sodium Polyacrylate, Tocopherol, Sodium Hydroxide, Carbomer, Phenethyl Alcohol, Disodium Phosphate, Potassium Chloride, Potassium Phosphate, Sodium Chloride",
+  "images": [
+    {
+      "file": "01-packshot.jpg",
+      "thumb": "thumbs/01-packshot.jpg",
+      "source": "https://www.cebelia.paris/images/Image/Creme-Depigmentante-Intime-600096-1-1.webp",
+      "width": 1600,
+      "height": 1600
+    },
+    {
+      "file": "02-visual.jpg",
+      "thumb": "thumbs/02-visual.jpg",
+      "source": "https://www.cebelia.paris/images/Image/Creme-Depigmentante-Intime-600096-3.png",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "03-visual.jpg",
+      "thumb": "thumbs/03-visual.jpg",
+      "source": "https://www.cebelia.paris/images/Image/Creme-Depigmentante-Intime-600096.png",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "04-visual.jpg",
+      "thumb": "thumbs/04-visual.jpg",
+      "source": "https://www.cebelia.paris/images/Image/Creme-Depigmentante-Intime-600096-1.png",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "05-visual.jpg",
+      "thumb": "thumbs/05-visual.jpg",
+      "source": "https://www.cebelia.paris/images/Image/Creme-Depigmentante-Intime-600096.jpg",
+      "width": 1500,
+      "height": 1124
+    }
+  ],
+  "match_notes": [],
+  "requested_size": ""
+}

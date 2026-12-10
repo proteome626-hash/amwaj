@@ -1,0 +1,84 @@
+{
+  "slug": "gentle-intimate-cleanser",
+  "requested_name": "GENTLE INTIMATE CLEANSER",
+  "name": "Gentle Intimate Cleanser",
+  "group": "intimate",
+  "size": "150 ml",
+  "price_eur": 22.7,
+  "price_display": "€22,70",
+  "sku": "1138",
+  "mpn": "600089",
+  "url": "https://www.cebelia.paris/en/gentle-intimate-cleanser-xml-246-1138.html",
+  "source_type": "official",
+  "source_label": "cebelia.paris (official site)",
+  "subtitle": "Comfort and balance for the intimate area",
+  "tagline": "This intimate cleanser gently cleanses the intimate area every day. It relieves discomfort, soothes irritation and itching and respects the vaginal flora. Anti-odour",
+  "description": [
+    "Gentle Intimate Cleanser has been specially formulated to soothe discomfort and irritation in the intimate area. Thanks to its physiological pH, it cleanses and helps prevent inflammation and itching, while combating the bacteria responsible for unpleasant odours. Gentle and soothing, this cleanser will become a real ally in your daily routine, restoring the natural balance of your vaginal flora."
+  ],
+  "actives": [
+    {
+      "name": "Chaste tree",
+      "description": "Reduces prolactin secretion, which normalises progesterone levels and increases levels of β-Endorphin. This increase makes it possible to: - Improve the skin's moisture balance and texture - Reduce irritation and itching - Help prevent inflammation and infection of the intimate area - Maintain a normal hormonal balance"
+    },
+    {
+      "name": "Surfactants",
+      "description": "Cleanses the intimate area. Very gentle and non-irritating, suitable for sensitive skin and intimate areas, they provide the creaminess of the foam and the texture of the cleanser."
+    },
+    {
+      "name": "Ethylhexyglycerine",
+      "description": "Fights the bacteria responsible for unpleasant odours."
+    },
+    {
+      "name": "Glycerine",
+      "description": "Hydrates the epidermis and reduces water loss for intense hydration."
+    }
+  ],
+  "benefits": [],
+  "results": [
+    "Method:",
+    "Topical application to the outer part of the intimate area once a day.",
+    "Population:",
+    "22 women aged between 29 and 70 years",
+    "Period:",
+    "21 days Very good tolerance",
+    "Gynaecologist's note:",
+    "attenuation of atrophy* * thinning, drying and inflammation of the vaginal walls which can lead to atrophy*.",
+    "- thinning, drying and inflammation of the vaginal walls that can occur when the body has less oestrogen.",
+    "Following the perceived effectiveness test, the product ..."
+  ],
+  "how_to_use": [
+    "Home use:",
+    "Gently wash and rinse the intimate area with clean water once a day, preferably in the evening. Can be used before a cosmetic procedure.",
+    "In the clinic:",
+    "Clean the intimate area, rinse with water and wipe dry before undergoing an aesthetic procedure such as Cebelia Pro Intimate Depigmenting Peel."
+  ],
+  "procedures": [
+    "Dermatologists recommend using Gentle Intimate Cleanser to combat the following symptoms:",
+    "- Bad odours",
+    "- Genital itching",
+    "- Intimate dryness",
+    "- Discomfort caused by hormonal changes",
+    "- Inflammation",
+    "When used in conjunction with cosmetic procedures, this product can be used both beforehand to gently cleanse the area and afterwards to combat any irritation or itching."
+  ],
+  "inci": "AQUA (WATER), COCAMIDOPROPYL BETAINE, SODIUM COCOAMPHOACETATE, GLYCERIN, POLYSORBATE 20, PHENETHYL ALCOHOL, CITRIC ACID, PENTYLENE GLYCOL, XANTHAN GUM, SODIUM COCOYL APPLE AMINO ACIDS, CARRAGEENAN, GLUCOSE, ETHYLHEXYLGLYCERIN, ALCOHOL, VITEX AGNUS CASTUS EXTRACT, HEXYLENE GLYCOL, TETRASODIUM GLUAMATE DIACETATE",
+  "images": [
+    {
+      "file": "01-packshot.jpg",
+      "thumb": "thumbs/01-packshot.jpg",
+      "source": "https://www.cebelia.paris/images/Image/Nettoyant-Doux-Intime-600089-1-1.webp",
+      "width": 1600,
+      "height": 1600
+    },
+    {
+      "file": "02-visual.jpg",
+      "thumb": "thumbs/02-visual.jpg",
+      "source": "https://www.cebelia.paris/images/Image/Nettoyant-Doux-Intime-600089-2-1.webp",
+      "width": 1600,
+      "height": 1600
+    }
+  ],
+  "match_notes": [],
+  "requested_size": ""
+}

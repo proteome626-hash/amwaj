@@ -1,0 +1,66 @@
+{
+  "slug": "brightening-concentrate-n3",
+  "requested_name": "BRIGHTENING CONCENTRATE N°3",
+  "name": "Cebelia Brightening Concentrate No.3",
+  "group": "boosters",
+  "size": "10 × 1 ml (10 ml)",
+  "price_eur": null,
+  "price_display": "",
+  "sku": "",
+  "mpn": "",
+  "url": "https://ohrajin.com/product/brightening-concentrate",
+  "source_type": "pro",
+  "source_label": "authorised distributor OHRAJIN (Canada)",
+  "subtitle": "Radiance concentrate for the L-HA Boosters",
+  "tagline": "Radiance concentrate for the L-HA Boosters",
+  "description": [
+    "The Brightening Concentrate is added to the Pro L-HA Booster Doctor Serum or to the My L-HA Booster Serum to boost radiance and even out the skin tone. It combines a glutathione peptide, keratoline, vitamin B9 and a brown-algae tyrosinase inhibitor.",
+    "Use 1 concentrated ampoule per benefit with Pro L-HA Booster, or 2 concentrated ampoules per benefit with My L-HA Booster. Each box contains 10 x 1 ml ampoules (10 ml total)."
+  ],
+  "actives": [
+    {
+      "name": "Glutathione peptide",
+      "description": "Synergistic effect with vitamins C and E for a powerful glow effect and a more even skin tone."
+    },
+    {
+      "name": "Keratoline",
+      "description": "Enzymatic scrub that unifies the skin tone and promotes brighter, healthier-looking skin."
+    },
+    {
+      "name": "Vitamin B9",
+      "description": "Antioxidant; promotes cell regeneration."
+    },
+    {
+      "name": "Halidrys siliquosa extract",
+      "description": "Brown-algae tyrosinase inhibitor."
+    }
+  ],
+  "benefits": [
+    "Boosts radiance and luminosity",
+    "Evens out the complexion",
+    "Smooths the skin surface thanks to enzymatic exfoliation"
+  ],
+  "results": "",
+  "how_to_use": [
+    "Add 1 ampoule to one 3 ml Pro L-HA Booster vial (or 2 ampoules to the My L-HA Booster serum).",
+    "Shake to mix before use.",
+    "Apply to cleansed skin, alone or before the day cream."
+  ],
+  "procedures": [],
+  "inci": "AQUA (WATER), GLUTATHION, SODIUM HYDROXIDE, FOLIC ACID, HALIDRYS SILIQUOSA EXTRACT, GLYCERIN, PROPYLENE GLYCOL, BACYLUS FERMENT, POTASSIUM SORBATE, SODIUM BENZOATE.",
+  "inci_note": "",
+  "images": [
+    {
+      "file": "01-packshot.jpg",
+      "thumb": "thumbs/01-packshot.jpg",
+      "source": "https://static.wixstatic.com/media/1c2d0a_47e1de6874ba460eb1234289866db6fa~mv2.png",
+      "width": 500,
+      "height": 500
+    }
+  ],
+  "match_notes": [
+    "CEBELIA PRO concentrate sold as a box of 10 x 1 ml ampoules. The consumer site only lists a 2-ampoule home kit version.",
+    "Pro L-HA Booster / My L-HA Booster serums are not included."
+  ],
+  "requested_size": ""
+}

@@ -1,0 +1,1548 @@
+{
+  "brand": "Cebelia",
+  "site": "https://www.cebelia.paris/en/",
+  "generated_at": "2026-12-10 08:13 UTC",
+  "groups": [
+    {
+      "key": "boosters",
+      "label": "BOOSTERS & CONCENTRATES",
+      "count": 7
+    },
+    {
+      "key": "face-eyes",
+      "label": "FACE & EYES",
+      "count": 4
+    },
+    {
+      "key": "intimate",
+      "label": "INTIMATE CARE",
+      "count": 3
+    },
+    {
+      "key": "hair-scalp",
+      "label": "HAIR & SCALP",
+      "count": 1
+    },
+    {
+      "key": "repair",
+      "label": "SOOTHING & REPAIR",
+      "count": 2
+    }
+  ],
+  "products": [
+    {
+      "slug": "pro-lha-booster",
+      "requested_name": "PRO L-HA BOOSTER — 10 Vial",
+      "name": "Cebelia Pro L-HA Booster",
+      "group": "boosters",
+      "size": "10 × 3 ml (30 ml)",
+      "price_eur": null,
+      "price_display": "",
+      "sku": "",
+      "mpn": "",
+      "url": "https://ohrajin.com/product/cebelia-pro-l-ha-booster",
+      "source_type": "pro",
+      "source_label": "authorised distributor OHRAJIN (Canada)",
+      "subtitle": "Customisable bio-revitalising doctor serum",
+      "tagline": "Customisable bio-revitalising doctor serum",
+      "description": [
+        "Pro L-HA Booster Doctor Serum is a customisable bio-revitalising base designed for professional use during aesthetic treatments. Formulated with glutathione, Cebeline®, peptides, hyaluronic acid, amino acids and vitamins, it hydrates, repairs and enhances skin elasticity while reducing wrinkles and the signs of ageing.",
+        "Used alone or combined with targeted concentrates, it provides a versatile foundation for personalised treatment protocols that restore radiance, firmness and comfort to the skin."
+      ],
+      "actives": [
+        {
+          "name": "Cebeline® & glutathione",
+          "description": "Slow down wrinkles and the skin ageing process."
+        },
+        {
+          "name": "Hyaluronic acid",
+          "description": "Humectant; re-plumps and hydrates the skin."
+        },
+        {
+          "name": "6 revitalising vitamins",
+          "description": "Selected to improve elasticity and skin tone thanks to their antioxidant properties."
+        },
+        {
+          "name": "13 revitalising amino acids",
+          "description": "Improve elasticity, softness and hydration."
+        },
+        {
+          "name": "Scalp action",
+          "description": "Cebeline® and glutathione increase hair anchorage and help prevent hair loss; hyaluronic acid supports dermal papilla activity."
+        }
+      ],
+      "benefits": [
+        "Doctor serum for bio-revitalising procedures",
+        "Customisable with 5 concentrates: hydrating, brightening, anti-ageing, depigmenting and hair",
+        "Usable for multiple skin concerns",
+        "Box of 10 sterile 3 ml vials (30 ml total)"
+      ],
+      "results": "",
+      "how_to_use": [
+        "Open the vial with the flip-tear opening, pulling the metallic opening down.",
+        "Select up to 3 concentrates and open them with the ampoule breaker.",
+        "Add the selected concentrates into the vial.",
+        "Close and shake the vial energetically to mix the concentrates with the serum."
+      ],
+      "procedures": [
+        "Face microneedling",
+        "Hair scalp microneedling",
+        "Peeling",
+        "Fractional laser",
+        "Radiofrequency",
+        "Iontophoresis",
+        "LED"
+      ],
+      "inci": "",
+      "inci_note": "The full INCI list is not published on the distributor page for this professional item.",
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "source": "https://static.wixstatic.com/media/1c2d0a_f4ea106114a44dc794a33f99f2293cb7~mv2.png",
+          "width": 500,
+          "height": 500
+        }
+      ],
+      "match_notes": [
+        "CEBELIA PRO professional range — not listed on the consumer site (cebelia.paris). Sold as a box of 10 x 3 ml vials.",
+        "Professional-use item; concentrates are not included and must be ordered separately."
+      ],
+      "requested_size": "10 vials"
+    },
+    {
+      "slug": "my-lha-booster",
+      "requested_name": "MY L-HA BOOSTER",
+      "name": "My L-HA Booster",
+      "group": "boosters",
+      "size": "20 ml",
+      "price_eur": 60.0,
+      "price_display": "€60,00",
+      "sku": "1108",
+      "mpn": "604612MYB",
+      "url": "https://www.cebelia.paris/en/my-lha-booster-xml-246-1149.html",
+      "source_type": "official",
+      "source_label": "cebelia.paris (official site)",
+      "subtitle": "100% customisable serum",
+      "tagline": "My L-HA Booster serum is a 100% customizable serum based on the specific needs of your skin. It is composed of a serum base with hyaluronic acid and collagen to provide hydration, radiance and youthfulness to your skin. We then add 1, 2 or 3 skin benefits in the form of concentrated ampoules (2 ampoules per benefit): Moisturizing, Anti-Aging, Radiance, Depigmenting.",
+      "description": [
+        "My L-HA Booster Serum is a serum that can be 100% customised to your skin's specific needs. It's made up of a serum base with hyaluronic acid and collagen to give your skin hydration, radiance and youthfulness. We then add 1, 2 or 3 skin benefits in the form of concentrated ampoules (2 ampoules per benefit): Moisturising, Anti-Ageing, Radiance, Depigmenting. It's the ideal product to start your beauty routine with, thanks to its light texture and rapid absorption by the skin. It's a must-have to have at home. Its advantage lies in the fact that you can give your skin a skincare product that responds precisely to your skin concerns by customising it as you wish. 1 revitalising serum base (30 ml bottle) + 1, 2 or 3 skin benefits of your choice (2 ampoules per benefit). You'll receive the base and the box of ampoules you've selected and it's up to you to mix them at home. Your made-to-measure \"Do it Yourself\" (DIY) skincare that's fun, effective and safe, thanks to the \"sterile ampoule\" formats that preserve the integrity of the formulas.",
+        "Combinations recommended and tested by doctors on their patients:",
+        "Dry, dehydrated and rough skin:",
+        "Moisturising + Anti-ageing",
+        "Wrinkled, sagging skin:",
+        "Moisturiser and/or Radiance + Anti-ageing",
+        "Dull, lacklustre skin:",
+        "Moisturiser + Brightener",
+        "Skin with spots (age spots, post-inflammatory spots):",
+        "Depigmenting + Radiance"
+      ],
+      "actives": [
+        {
+          "name": "SERUM BASE",
+          "description": "Cebeline, patented peptide fragment of Laminin 5: Cebeline slows the appearance of wrinkles and the skin's ageing process thanks to its action on the dermal-epidermal junction."
+        },
+        {
+          "name": "Hyaluronic acid",
+          "description": "Stimulates the proliferation and differentiation of skin cells. It restores optimal skin function."
+        },
+        {
+          "name": "Vitamin B3",
+          "description": "An antioxidant, vitamin B3 also regulates melanin production and therefore acts directly on pigmentation spots. It regulates sebum production, soothes redness, stimulates ceramide synthesis and strengthens the skin's barrier function."
+        },
+        {
+          "name": "Vitamin C",
+          "description": "A radiance booster, it reduces the appearance of brown spots and stimulates collagen synthesis."
+        },
+        {
+          "name": "HYDRATING CONCENTRATE",
+          "description": "hyaluronic acid, centella asiatica extract, elastin, panthenol, mimosa extract."
+        },
+        {
+          "name": "ANTI-AGEING CONCENTRATE",
+          "description": "coenzyme Q10, ferulic acid, argireline (peptide), castor and olive oils."
+        },
+        {
+          "name": "GLOW CONCENTRATE",
+          "description": "glutathione, keratolin, halydris siliquosa extract, vitamin B9."
+        },
+        {
+          "name": "DEPIGMENT CONCENTRATE",
+          "description": "Pekaline (patented Cebelia depigmenting active ingredient), tranexamic acid."
+        }
+      ],
+      "benefits": [],
+      "results": [],
+      "how_to_use": [
+        "How to use: Mix the My L-HA Booster serum with the selected ampoules using the pipette supplied in the pack and apply once or twice a day to cleansed skin on its own or before your day cream."
+      ],
+      "procedures": [
+        "Doctors use it in medical aesthetic practice to prolong the results of the following procedures:",
+        "- Post microneedling",
+        "- Post dermaroller and dermapen",
+        "- Post laser",
+        "- Post radiofrequency",
+        "- Post LED lamps"
+      ],
+      "inci": "AQUA (WATER), GLYCERIN, 1,2-HEXANEDIOL, SIMMONDSIA CHINENSIS SEED OIL, SODIUM ACRYLATE COPOLYMER, LECITHIN, COCONUT ALKANES, PENTYLENE GLYCOL, SODIUM BENZOATE, CITRIC ACID, FRUCTOSE, SODIUM HYDROXIDE, UREA, PARFUM, POTASSIUM SORBATE, LACTIC ACID, TOCOPHERYL ACETATE, SODIUM CHLORIDE, ALLANTOIN, CUCUMIS SATIVUS FRUIT EXTRACT, MALTOSE, SODIUM LACTATE, SODIUM PCA, TREHALOSE, COCO-CAPRYLATE/CAPRATE, CAPRYLYL GLYCOL, SODIUM HYALURONATE, COUMARIN, GLUCOSE, ALPHA-ISOMETHYL IONONE, ALANINE, LYSINE HCL, NIACINAMIDE, GERANIOL, ACETYL HEXAPEPTIDE-8, PROPYLENE GLYCOL, SOLUBLE COLLAGEN, ACETYL GLUTAMINE, GLUTATHIONE, THIAMINE HCL, HYDROLYSED WHEAT PROTEIN, MANNITOL, PHOSPHATIDYLCHOLINE, OLIGOPEPTIDE-69, CHOLESTEROL, SODIUM ASCORBYL PHOSPHATE, BACILLUS FERMENT/FOLIC ACID EXTRACT, BUTYLENE GLYCOL, DMDM HYDANTOIN, XANTHAN GUM, SILANETRIOL, SH-OLIGOPEPTIDE-1, SH-OLIGOPEPTIDE-2, SH-POLYPEPTIDE-1, SH-POLYPEPTIDE-11, SH-POLYPEPTIDE-9",
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "source": "https://www.cebelia.paris/images/Image/My-L-HA-Booster-604612MYB-1-1.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/My-L-HA-Booster-604612MYB-2-1.jpg",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/My-L-HA-Booster-604612MYB-4.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/My-L-HA-Booster-604612MYB-2.jpg",
+          "width": 1500,
+          "height": 1500
+        }
+      ],
+      "match_notes": [
+        "The official capacity field says 20 ml; the page text describes a 30 ml serum base plus the chosen ampoules."
+      ],
+      "requested_size": ""
+    },
+    {
+      "slug": "hydrating-concentrate-n1",
+      "requested_name": "HYDRATING CONCENTRATE N°1",
+      "name": "Cebelia Hydrating Concentrate No.1",
+      "group": "boosters",
+      "size": "10 × 1 ml (10 ml)",
+      "price_eur": null,
+      "price_display": "",
+      "sku": "",
+      "mpn": "",
+      "url": "https://ohrajin.com/product/hydrating-concentrate",
+      "source_type": "pro",
+      "source_label": "authorised distributor OHRAJIN (Canada)",
+      "subtitle": "Hydration concentrate for the L-HA Boosters",
+      "tagline": "Hydration concentrate for the L-HA Boosters",
+      "description": [
+        "The Hydrating Concentrate is added to the Pro L-HA Booster Doctor Serum or to the My L-HA Booster Serum to provide a moisturising benefit. It can be combined with the Anti-Ageing, Brightening or Depigmenting concentrates for up to 3 skin benefits in one serum.",
+        "Use 1 concentrated ampoule per benefit with Pro L-HA Booster, or 2 concentrated ampoules per benefit with My L-HA Booster. Each box contains 10 x 1 ml ampoules (10 ml total)."
+      ],
+      "actives": [
+        {
+          "name": "Hyaluronic acid",
+          "description": "Humectant; re-plumps and hydrates."
+        },
+        {
+          "name": "Elastin",
+          "description": "Brings firmness and elasticity to the skin."
+        },
+        {
+          "name": "Centella asiatica extract",
+          "description": "Repairs, soothes, stimulates collagen production, brings tonicity and suppleness and restores the skin moisture barrier."
+        },
+        {
+          "name": "Panthenol (provitamin B5)",
+          "description": "Protects the hydrolipid film, hydrates and improves elasticity and softness."
+        },
+        {
+          "name": "Mimosa extract",
+          "description": "Regenerates epidermal tissue."
+        }
+      ],
+      "benefits": [
+        "Intense, lasting hydration",
+        "Improves skin comfort, suppleness and elasticity",
+        "Helps restore the skin barrier"
+      ],
+      "results": "",
+      "how_to_use": [
+        "Add 1 ampoule to one 3 ml Pro L-HA Booster vial (or 2 ampoules to the My L-HA Booster serum).",
+        "Shake to mix before use.",
+        "Apply to cleansed skin, alone or before the day cream."
+      ],
+      "procedures": [],
+      "inci": "AQUA (WATER), PANTHENOL, PROPYLENE GLYCOL, CENTELLA ASIATICA EXTRACT, DISODIUM EDTA, MIMOSA TENUIFLORA BARK EXTRACT, SODIUM HYALURONATE, POTASSIUM SORBATE, HYDROLYSED ELASTIN, SODIUM HYDROXIDE, CITRIC ACID, SODIUM BENZOATE, SILANETRIOL.",
+      "inci_note": "",
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "source": "https://static.wixstatic.com/media/1c2d0a_90bb4e56978b4c31849f93313dc8bab4~mv2.png",
+          "width": 500,
+          "height": 500
+        }
+      ],
+      "match_notes": [
+        "CEBELIA PRO concentrate sold as a box of 10 x 1 ml ampoules. The consumer site only lists a 2-ampoule home kit version.",
+        "Pro L-HA Booster / My L-HA Booster serums are not included."
+      ],
+      "requested_size": ""
+    },
+    {
+      "slug": "anti-aging-concentrate-n2",
+      "requested_name": "ANTI-AGING CONCENTRATE N°2",
+      "name": "Cebelia Anti-aging Concentrate No.2",
+      "group": "boosters",
+      "size": "10 × 1 ml (10 ml)",
+      "price_eur": null,
+      "price_display": "",
+      "sku": "",
+      "mpn": "",
+      "url": "https://ohrajin.com/product/anti-aging-concentrate",
+      "source_type": "pro",
+      "source_label": "authorised distributor OHRAJIN (Canada)",
+      "subtitle": "Anti-ageing concentrate for the L-HA Boosters",
+      "tagline": "Anti-ageing concentrate for the L-HA Boosters",
+      "description": [
+        "The Anti-Ageing Concentrate is added to the Pro L-HA Booster Doctor Serum or to the My L-HA Booster Serum for an anti-ageing benefit. It combines argireline, coenzyme Q10, ferulic acid and plant oils to smooth the skin and fight the visible signs of ageing.",
+        "Use 1 concentrated ampoule per benefit with Pro L-HA Booster, or 2 concentrated ampoules per benefit with My L-HA Booster. Each box contains 10 x 1 ml ampoules (10 ml total)."
+      ],
+      "actives": [
+        {
+          "name": "Argireline peptide",
+          "description": "Botox-like smoothing effect on expression lines."
+        },
+        {
+          "name": "Coenzyme Q10",
+          "description": "Increases the skin antioxidant capacity, revitalises and regenerates the skin."
+        },
+        {
+          "name": "Ferulic acid",
+          "description": "Synergistic effect with vitamins C and E for a powerful anti-ageing action."
+        },
+        {
+          "name": "Castor oil & olive oil",
+          "description": "Moisturising properties."
+        }
+      ],
+      "benefits": [
+        "Smooths wrinkles and fine lines",
+        "Protects against oxidative stress",
+        "Improves firmness and skin comfort"
+      ],
+      "results": "",
+      "how_to_use": [
+        "Add 1 ampoule to one 3 ml Pro L-HA Booster vial (or 2 ampoules to the My L-HA Booster serum).",
+        "Shake to mix before use.",
+        "Apply to cleansed skin, alone or before the day cream."
+      ],
+      "procedures": [],
+      "inci": "AQUA (WATER), SODIUM CHLORIDE, SODIUM DNA, TRIETHANOLAMINE, PEG-8, FERULIC ACID, PEG-40 HYDROGENATED CASTOR OIL, PROPANEDIOL, UBIQUINONE, BUTYROSPERMUM PARKII (SHEA) BUTTER, CERAMIDE NP, HYDROLYZED WHEAT PROTEIN, LECITHIN, OLEA EUROPAEA FRUIT OIL, PHYTOSTEROLS, SQUALANE, SODIUM LACTATE, CAPRYLYL GLYCOL, ACETYL HEXAPEPTIDE-8.",
+      "inci_note": "",
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "source": "https://static.wixstatic.com/media/1c2d0a_f0bafa7d4dfc4f78afa4555a5e55ce48~mv2.png",
+          "width": 500,
+          "height": 500
+        }
+      ],
+      "match_notes": [
+        "CEBELIA PRO concentrate sold as a box of 10 x 1 ml ampoules. The consumer site only lists a 2-ampoule home kit version.",
+        "Pro L-HA Booster / My L-HA Booster serums are not included."
+      ],
+      "requested_size": ""
+    },
+    {
+      "slug": "brightening-concentrate-n3",
+      "requested_name": "BRIGHTENING CONCENTRATE N°3",
+      "name": "Cebelia Brightening Concentrate No.3",
+      "group": "boosters",
+      "size": "10 × 1 ml (10 ml)",
+      "price_eur": null,
+      "price_display": "",
+      "sku": "",
+      "mpn": "",
+      "url": "https://ohrajin.com/product/brightening-concentrate",
+      "source_type": "pro",
+      "source_label": "authorised distributor OHRAJIN (Canada)",
+      "subtitle": "Radiance concentrate for the L-HA Boosters",
+      "tagline": "Radiance concentrate for the L-HA Boosters",
+      "description": [
+        "The Brightening Concentrate is added to the Pro L-HA Booster Doctor Serum or to the My L-HA Booster Serum to boost radiance and even out the skin tone. It combines a glutathione peptide, keratoline, vitamin B9 and a brown-algae tyrosinase inhibitor.",
+        "Use 1 concentrated ampoule per benefit with Pro L-HA Booster, or 2 concentrated ampoules per benefit with My L-HA Booster. Each box contains 10 x 1 ml ampoules (10 ml total)."
+      ],
+      "actives": [
+        {
+          "name": "Glutathione peptide",
+          "description": "Synergistic effect with vitamins C and E for a powerful glow effect and a more even skin tone."
+        },
+        {
+          "name": "Keratoline",
+          "description": "Enzymatic scrub that unifies the skin tone and promotes brighter, healthier-looking skin."
+        },
+        {
+          "name": "Vitamin B9",
+          "description": "Antioxidant; promotes cell regeneration."
+        },
+        {
+          "name": "Halidrys siliquosa extract",
+          "description": "Brown-algae tyrosinase inhibitor."
+        }
+      ],
+      "benefits": [
+        "Boosts radiance and luminosity",
+        "Evens out the complexion",
+        "Smooths the skin surface thanks to enzymatic exfoliation"
+      ],
+      "results": "",
+      "how_to_use": [
+        "Add 1 ampoule to one 3 ml Pro L-HA Booster vial (or 2 ampoules to the My L-HA Booster serum).",
+        "Shake to mix before use.",
+        "Apply to cleansed skin, alone or before the day cream."
+      ],
+      "procedures": [],
+      "inci": "AQUA (WATER), GLUTATHION, SODIUM HYDROXIDE, FOLIC ACID, HALIDRYS SILIQUOSA EXTRACT, GLYCERIN, PROPYLENE GLYCOL, BACYLUS FERMENT, POTASSIUM SORBATE, SODIUM BENZOATE.",
+      "inci_note": "",
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "source": "https://static.wixstatic.com/media/1c2d0a_47e1de6874ba460eb1234289866db6fa~mv2.png",
+          "width": 500,
+          "height": 500
+        }
+      ],
+      "match_notes": [
+        "CEBELIA PRO concentrate sold as a box of 10 x 1 ml ampoules. The consumer site only lists a 2-ampoule home kit version.",
+        "Pro L-HA Booster / My L-HA Booster serums are not included."
+      ],
+      "requested_size": ""
+    },
+    {
+      "slug": "depigmenting-concentrate-n4",
+      "requested_name": "DEPIGMENTING CONCENTRATE N°4",
+      "name": "Cebelia Depigmenting Concentrate No.4",
+      "group": "boosters",
+      "size": "10 × 1 ml (10 ml)",
+      "price_eur": null,
+      "price_display": "",
+      "sku": "",
+      "mpn": "",
+      "url": "https://ohrajin.com/product/depigmenting-concentrate",
+      "source_type": "pro",
+      "source_label": "authorised distributor OHRAJIN (Canada)",
+      "subtitle": "Depigmenting concentrate for the L-HA Boosters",
+      "tagline": "Depigmenting concentrate for the L-HA Boosters",
+      "description": [
+        "The Depigmenting Concentrate is added to the Pro L-HA Booster Doctor Serum or to the My L-HA Booster Serum to target dark spots and uneven pigmentation. It combines the patented Pekaline® active with tranexamic acid.",
+        "Use 1 concentrated ampoule per benefit with Pro L-HA Booster, or 2 concentrated ampoules per benefit with My L-HA Booster. Each box contains 10 x 1 ml ampoules (10 ml total)."
+      ],
+      "actives": [
+        {
+          "name": "Pekaline®",
+          "description": "Reduces the size and pigmentation intensity of existing and newly forming dark spots by acting on different stages of melanogenesis."
+        },
+        {
+          "name": "Tranexamic acid",
+          "description": "Stops melanin development by blocking interactions between melanocytes and keratinocytes."
+        }
+      ],
+      "benefits": [
+        "Targets existing and emerging pigmentation spots",
+        "Helps even out the skin tone",
+        "Complements depigmenting procedures"
+      ],
+      "results": "",
+      "how_to_use": [
+        "Add 1 ampoule to one 3 ml Pro L-HA Booster vial (or 2 ampoules to the My L-HA Booster serum).",
+        "Shake to mix before use.",
+        "Apply to cleansed skin, alone or before the day cream.",
+        "Always use high sun protection during and after the treatment."
+      ],
+      "procedures": [],
+      "inci": "AQUA (WATER), TRANEXAMIC ACID, BROMOPHENYL PROPENAMINOETHYL ISOQUINOLINESULFONAMIDE HCL.",
+      "inci_note": "",
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "source": "https://static.wixstatic.com/media/1c2d0a_1284de95ca16444caa07d136a4ecb531~mv2.png",
+          "width": 500,
+          "height": 500
+        }
+      ],
+      "match_notes": [
+        "CEBELIA PRO concentrate sold as a box of 10 x 1 ml ampoules. The consumer site only lists a 2-ampoule home kit version.",
+        "Pro L-HA Booster / My L-HA Booster serums are not included."
+      ],
+      "requested_size": ""
+    },
+    {
+      "slug": "hair-concentrate-n5",
+      "requested_name": "HAIR CONCENTRATE N°5",
+      "name": "Cebelia Hair Concentrate No.5",
+      "group": "boosters",
+      "size": "10 × 5 ml (50 ml)",
+      "price_eur": null,
+      "price_display": "",
+      "sku": "",
+      "mpn": "",
+      "url": "https://ohrajin.com/product/copy-of-depigmenting-concentrate",
+      "source_type": "pro",
+      "source_label": "authorised distributor OHRAJIN (Canada)",
+      "subtitle": "Hair concentrate for scalp microneedling",
+      "tagline": "Hair concentrate for scalp microneedling",
+      "description": [
+        "The Hair Concentrate nourishes and strengthens the hair and helps prevent hair loss. It is added to the Pro L-HA Booster Doctor Serum for scalp microneedling sessions.",
+        "Add 5 ampoules (5 ml each) to the 3 ml Pro L-HA Booster to make a total of 8 ml, enough for the whole scalp. For textured hair it can be combined with 1 ampoule of the Hydrating Concentrate."
+      ],
+      "actives": [
+        {
+          "name": "Panthenol (provitamin B5)",
+          "description": "Helps prevent hair loss; positive results in the treatment of alopecia."
+        },
+        {
+          "name": "Vitamin B6",
+          "description": "Helps prevent hair loss and improves hair condition."
+        },
+        {
+          "name": "Vitamin B1 (thiamine)",
+          "description": "Supports hair texture and shine."
+        },
+        {
+          "name": "Ferrous gluconate (iron)",
+          "description": "Brings nutrition and vitality to the hair and helps prevent deterioration and hair loss."
+        },
+        {
+          "name": "Vitamin B8 (biotin)",
+          "description": "Nourishes the hair fibre."
+        }
+      ],
+      "benefits": [
+        "Nourishes and strengthens the hair",
+        "Helps prevent hair loss",
+        "Designed for scalp microneedling protocols"
+      ],
+      "results": "",
+      "how_to_use": [
+        "During the procedure: add the Hair Concentrate to the Cebelia Pro L-HA Booster and apply topically to the treated area before and after using the device.",
+        "For textured hair, combine with one ampoule of the Hydrating Concentrate.",
+        "After the procedure (home care): spray Cebelia Soothing Lotion over the area and massage gently; then use Cebelia Anti-Hair Loss Lotion once or twice a day on a clean, dry scalp."
+      ],
+      "procedures": [
+        "Scalp microneedling"
+      ],
+      "inci": "",
+      "inci_note": "The full INCI list is not published on the distributor page for this professional item.",
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "source": "https://static.wixstatic.com/media/1c2d0a_16279bd69b6842e7bb4e78c0105f231b~mv2.png",
+          "width": 500,
+          "height": 500
+        }
+      ],
+      "match_notes": [
+        "CEBELIA PRO concentrate specific to scalp microneedling; sold as a box of 10 x 5 ml ampoules.",
+        "Pro L-HA Booster is not included.",
+        "The distributor page states \"10 vials x 5 ml\" in the title but \"1 ml x 10\" in the body text; the title size is used here."
+      ],
+      "requested_size": ""
+    },
+    {
+      "slug": "eye-brightening",
+      "requested_name": "EYE BRIGHTENING",
+      "name": "Eye Brightening",
+      "group": "face-eyes",
+      "size": "10 ml",
+      "price_eur": 35.2,
+      "price_display": "€35,20",
+      "sku": "1130",
+      "mpn": "4604018",
+      "url": "https://www.cebelia.paris/en/eye-brightening-xml-246-1130.html",
+      "source_type": "official",
+      "source_label": "cebelia.paris (official site)",
+      "subtitle": "Anti-pigmentation dark circles",
+      "tagline": "Eye Brightener is a treatment for pigmented dark circles (brown, black). It reduces the intensity of your dark circles and brightens and unifies your eye contour.",
+      "description": [
+        "Hyperpigmentation does not only affect areas of the face or hands, it can also affect the eye contour, and more specifically the under eye. These so-called pigmentary dark circles are particularly complicated to manage, because the cosmetic active ingredients usually used in anti-dark circles products are covering but not treating. Faced with this problem which can affect the expression of the eyes, CEBELIA had to offer an innovative and effective solution, in a formula adapted to the fragile area around the eyes. Eye Brightener is an eye contour treatment dedicated to pigmented dark circles, i.e. black and brown circles (not to be confused with vascular dark circles (blue, purple). It acts at different stages of the melanogenesis process at the origin of the formation of skin hyperpigmentation in order to limit its formation and reduce brown circles. This multimodal response is enabled by the combination of our patented PEKALINE® active ingredient, with active ingredients recognized for their complementary action on spots, in a formula adapted to the sensitive area around the eyes. It unifies and brightens your eye contour for a more radiant look."
+      ],
+      "actives": [
+        {
+          "name": "PEKALINE",
+          "description": "Acts at 2 major and complementary stages of the stain formation process: it prevents the production of the tyrosinase enzyme and it blocks the remaining enzymes (acidification of the melanosome)."
+        },
+        {
+          "name": "Vitamin C",
+          "description": "Inhibits an enzyme essential for the formation of the melanin molecule, tyrosinase. The anti-oxidant activity of vitamin C also lightens already existing melanin."
+        },
+        {
+          "name": "Niacinamide",
+          "description": "Blocks the transfer to the cells on the surface of the epidermis, niacinamide regulates the distribution and distribution of the pigment."
+        }
+      ],
+      "benefits": [],
+      "results": [
+        "- TEST (A) Objective of the study:",
+        "to evaluate the activity of Pekaline® (patented active ingredient contained in Reinforced Depigmentant) on induced pigmentation (spots currently forming) and existing pigmentation :",
+        "Pekaline® :",
+        "- Divides induced pigmentation by 6 (during training) or -83%",
+        "- Divides the existing pigmentation by 2, i.e. -50%",
+        "BEFORE/AFTER Effectiveness test on pigmentary dark circles.",
+        "Method:",
+        "topical application 2 times a day for 2 months.",
+        "Method:",
+        "topical application 2 times a day for 1 month.",
+        "Results:",
+        "Reduces dark circles and brightens the eye contour"
+      ],
+      "how_to_use": [
+        "Usage tips :",
+        "apply twice a day, morning and evening, using circular movements on cleansed skin. In case of sun exposure, it is necessary to use high sun protection. Avoid contact with eyes. Can be applied to the upper eyelid if necessary.",
+        "Cebelia tip:",
+        "Simultaneous use possible with L.C.E Regard with tinted formula to camouflage dark circles."
+      ],
+      "procedures": [
+        "Doctors recommend it in medical-aesthetic practice after total repair of the skin, following an aesthetic procedure leaving visible traces (incisions, small scars, etc.):",
+        "- Post-peeling",
+        "- Post-laser",
+        "Used in dermatological practice by doctors:",
+        "- To treat dark circles"
+      ],
+      "inci": "AQUA (WATER), DICAPRYL CARBONATE, NIACINAMIDE, GLYCERYL STEARATE, PEG-100 STEARATE, AMMONIUM ACRYLOYLDIMETHYLTAURATE/VP COPOLYMER, ASCORBYL GLUCOSIDE, METHYL METHACRYLATE CROSSPOLYMER, PENTYLENE GLYCOL, SCLEROTIUM GUM, PARFUM (FRAGRANCE), SODIUM HYALURONATE, SQUALANE, BROMOPHENYL PROPENAMINOETHYL ISOQUINOLINESULFONAMIDE HCL, CAPRYLYL GLYCOL, POTASSIUM SORBATE, DISODIUM EDTA, STEARALKONIUM HECTORITE, SODIUM HYDROXIDE, PROPYLENE CARBONATE, TOCOPHEROL",
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Eclaircissant-Yeux-4604018-1.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Eclaircissant-Yeux-4604018-3-2.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Eclaircissant-Yeux-4604018-2-2.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Eclaircissant-Yeux-4604018-3-1-1.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Eclaircissant-Yeux-4604018-4.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Eclaircissant-Yeux-4604018-6.png",
+          "width": 1500,
+          "height": 1500
+        }
+      ],
+      "match_notes": [],
+      "requested_size": ""
+    },
+    {
+      "slug": "extreme-care",
+      "requested_name": "EXTREME CARE",
+      "name": "Extreme Care",
+      "group": "face-eyes",
+      "size": "75 ml",
+      "price_eur": 44.6,
+      "price_display": "€44,60",
+      "sku": "1124",
+      "mpn": "2854723",
+      "url": "https://www.cebelia.paris/en/extreme-care-xml-246-1124.html",
+      "source_type": "official",
+      "source_label": "cebelia.paris (official site)",
+      "subtitle": "Soothing and anti-redness",
+      "tagline": "Extreme care is a complete soothing and anti-redness repair treatment for the face and body. Designed to soothe the skin after aesthetic procedures (laser, peeling...) or to calm everyday redness (depilation, sunburn...), it is the SOS treatment that refreshes the epidermis and immediately calms reactive and aggressed skin thanks to the repairing action of the patented active ingredient Cebeline®.",
+      "description": [
+        "Do you suffer from rosacea, eczema, irritation, sunburn or have you had a cosmetic procedure (laser, pulsed light, peel...)? Then this soothing, anti-redness cream is for you! Soin Extrême has been formulated to soothe and combat redness, reduce skin temperature, promote epidermal repair and rehydrate sensitive, reactive and overheated skin. Its gel-cream texture with \"quick break\" technology transforms into water on contact with the skin for an ultra-refreshing effect and optimal penetration."
+      ],
+      "actives": [
+        {
+          "name": "CEBELINE®",
+          "description": "a patented peptide fragment of Laminin-5, it accelerates epidermal regeneration by restoring the mechanical and biological properties of the dermo-epidermal junction for faster, optimal skin repair."
+        },
+        {
+          "name": "NEUROPEPTIDE",
+          "description": "a modulator of skin inflammation, it acts on so-called neurogenic skin sensitivity (linked to over-reactivity of the nerve endings in the skin) and soothes irritated skin to lower its sensitivity threshold."
+        },
+        {
+          "name": "MEXICAN CACTUS EXTRACT",
+          "description": "thanks to the molecules contained in its leaves, this plant retains a large quantity of water, enabling it to maintain an optimal level of hydration even in very dry conditions, which is why this active ingredient gives the skin an immediate feeling of freshness."
+        },
+        {
+          "name": "SALICORN EXTRACT",
+          "description": "stimulates urea synthesis in the skin for intense, deep hydration."
+        }
+      ],
+      "benefits": [],
+      "results": [
+        "*TEST (A) Objective of the study: to evaluate the activity of Pekaline® (patented active *Use test: immediate application after an IPL + laser procedure on 10 patients with sensitive skin prone to irritation, allergies and eczema. Evaluation of the effectiveness of Extreme Care on irritation, redness and skin temperature after a superficial peel and a micro-needling pen. Immediately after the procedure, applied as a mask for 30 minutes.",
+        "Results :",
+        "The skin is immediately refreshed, soothed, rehydrated and repaired. Redness and inflammation are reduced after 30 minutes."
+      ],
+      "how_to_use": [
+        "Directions for use :",
+        "Apply Soin Extrême as often as necessary to the area concerned (face or body).",
+        "Cebelissime Tip N°1:",
+        "For an intense cooling effect, keep the tube in the fridge before applying.",
+        "Cebelissime Tip N°2:",
+        "to deeply soothe and moisturise the skin, use as a mask: apply a thick layer to the face, leave on for 15 minutes then rinse off the excess with water. Ideal for very sensitive and intolerant skin."
+      ],
+      "procedures": [
+        "Doctors use it in medical-aesthetic practice following an attack on the skin, significant heating:",
+        "- Post-laser face and body (particularly fractional)",
+        "- Post-laser hair removal (sensitive areas: armpits, bikini line, etc.)",
+        "- Post-radiofrequency",
+        "- Post-IPL (flash lamp)",
+        "- Medium and deep post peel",
+        "- Post-multi-injections, roller, mesotherapy",
+        "Used in dermatological practice by doctors:",
+        "- In conjunction with flush, rosacea, rosacea treatments",
+        "- Reactive and intolerant skin",
+        "- Inflammatory pathologies (psoriasis, eczema, seborrheic dermatitis)",
+        "- Erythema (including sunburn)",
+        "- Warming up the skin (shaving, sport)",
+        "- Pre and post-radiotherapy, dynamic phototherapy",
+        "- In addition to anti-acne treatments"
+      ],
+      "inci": "AQUA (WATER), GOSSYPIUM HERBACEUM (COTTON) SEED OIL, GLYCERIN, HELIANTHUS ANNUUS SEED OIL, OCTYLDODECANOL, PROPANEDIOL, HYDROGENATED COCONUT ACID, SODIUM ACRYLATE COPOLYMER, CAPRYLIC/CAPRIC TRIGLYCERIDE, ADANSONIA DIGITATA SEED OIL, PENTYLENE GLYCOL, ALUMINIUM STARCH OCTENYLSUCCINATE, PALMITOYL TRIPEPTIDE-8, OPUNTIA FICUS INDICA STEM EXTRACT, SALICORNIA HERBACEA EXTRACT, OLIGOPEPTIDE-69, INULIN LAURYL CARBAMATE, BUTYLENE GLYCOL, BENZYL ALCOHOL, LECITHIN, CHLORPHENESIN, COCO-CAPRYLATE/CAPRATE, TOCOPHEROL, DISODIUM EDTA, DEHYDROACETIC ACID, SODIUM HYDROXIDE, DEXTRAN",
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Soin-Extreme-2854723-1.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Soin-Extreme-2854723-3-1.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Soin-Extreme-2854723-6-1.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Soin-Extreme-2854723-3-2.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Soin-Extreme-2854723-1-1.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Soin-Extreme-2854723-4-1-1.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "07-visual.jpg",
+          "thumb": "thumbs/07-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Soin-Extreme-2854723-5-1.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "08-visual.jpg",
+          "thumb": "thumbs/08-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Soin-Extreme-2854723-4.jpg",
+          "width": 1500,
+          "height": 1125
+        }
+      ],
+      "match_notes": [],
+      "requested_size": ""
+    },
+    {
+      "slug": "reinforced-depigmenting",
+      "requested_name": "REINFORCED DEPIGMENTING",
+      "name": "Reinforced Depigmenting",
+      "group": "face-eyes",
+      "size": "30 ml",
+      "price_eur": 57.2,
+      "price_display": "€57,20",
+      "sku": "1120",
+      "mpn": "9647855",
+      "url": "https://www.cebelia.paris/en/reinforced-depigmenting-xml-246-1120.html",
+      "source_type": "official",
+      "source_label": "cebelia.paris (official site)",
+      "subtitle": "Anti-pigmentation spot treatment",
+      "tagline": "The Reinforced Depigmenting Agent, composed of our patented PEKALINE active ingredient, acts on the melanogenesis process. It reduces the intensity and size of your pigmentation spots and slows down the formation of new spots.",
+      "description": [
+        "Depigmenting Reinforced has been developed to treat hyperpigmentation of the skin. It is an effective treatment for reducing the intensity and size of your brown spots and combating the formation of new ones, thanks to its formula combining our patented Pekaline® active ingredient, which acts at different stages of the melanogenesis process, with active ingredients recognised for their complementary action on spots and the radiance of the complexion. Are your brown spots bothering you? Try Depigmenting Reinforced!"
+      ],
+      "actives": [
+        {
+          "name": "PEKALINE",
+          "description": "Acts at 2 major and complementary stages in the spot formation process: it prevents the production of the tyrosinase enzyme and blocks the remaining enzymes (acidification of the melanosome)."
+        },
+        {
+          "name": "Vitamin C",
+          "description": "Inhibits an enzyme essential to the formation of the melanin molecule, tyrosinase. Vitamin C's antioxidant activity also lightens existing melanin."
+        },
+        {
+          "name": "Niacinamide",
+          "description": "Blocks transfer to cells on the surface of the epidermis, niacinamide regulates pigment distribution."
+        },
+        {
+          "name": "Glycolic acid",
+          "description": "Exfoliates the surface of the epidermis, facilitating the penetration of other active ingredients. It also helps to reduce existing spots by encouraging the elimination of pigmented keratinocytes on the surface, and evens out skin tone. Due to its activity, tingling may be felt on application during the first few uses."
+        }
+      ],
+      "benefits": [],
+      "results": [
+        "- TEST (A) Objective of the study:",
+        "to evaluate the activity of Pekaline® (patented active ingredient contained in Reinforced Depigmenting) on induced pigmentation (spots in the process of forming) and existing pigmentation :",
+        "Pekaline® :",
+        "- Divides induced pigmentation (in the process of forming) by 6, i.e. -83%.",
+        "- Divides existing pigmentation by 2, i.e. -50%.",
+        "BEFORE/ AFTER Evaluation of the effectiveness of Depigmenting Reinforced on melasma and uniformity of complexion.",
+        "Method:",
+        "Topical application twice a day for 2 months + SPF 50+ sun cream.",
+        "Results:",
+        "Brown spots are clearly reduced and skin tone is more even."
+      ],
+      "how_to_use": [
+        "Directions for use :",
+        "Always apply SP50 sun protection in conjunction with Depigmenting Booster. Normal skin: apply 2 times a day (avoid contact with the eye contour area). Tingling may occur at the start of treatment, so it is advisable to space out application to every other day and then gradually increase the frequency. Sensitive and very sensitive skin: gradual use is recommended. Every other day or once a day for the first week (preferably in the evening), then gradually increase the frequency of use to 2 applications a day. Suitable for all skin types and phototypes."
+      ],
+      "procedures": [
+        "Doctors use it in medico-aesthetic practice following an attack on the skin or severe overheating:",
+        "- Peeling",
+        "- Laser treatment",
+        "- Kligman Trio depigmenting preparation",
+        "- Nitrogen treatment",
+        "- Correction of inflammatory hyperpigmentation following surgery or aesthetic medicine procedures.",
+        "Used in dermatological practice by doctors:",
+        "- Melasma or pregnancy mask",
+        "- Age spots (lentigos)"
+      ],
+      "inci": "AQUA (WATER), DICAPRYLYL CARBONATE, GLYCOLIC ACID, NIACINAMIDE, GLYCERYL STEARATE, PEG-100 STEARATE, TRIETHANOLAMINE, ASCORBYL GLUCOSIDE, METHYL METHACRYLATE CROSSPOLYMER, PENTYLENE GLYCOL, AMMONIUM ACRYLOYLDIMETHYLTAURATE/VP COPOLYMER, SCLEROTIUM GUM, CAPRYLYL GLYCOL, STEARALKONIUM HECTORITE, PROPYLENE CARBONATE, SODIUM HYDROXIDE, SODIUM HYALURONATE, SQUALANE, PARFUM (FRAGRANCE), BROMOPHENYL PROPENAMINOETHYL ISOQUINOLINESULFONAMIDE HCL, TOCOPHEROL, DISODIUM EDTA, POTASSIUM SORBATE",
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Depigmentant-Renforce-9647855-1.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Depigmentant-Renforce-9647855-3-1.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Depigmentant-Renforce-9647855-1-1.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Depigmentant-Renforce-9647855-1-2.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Depigmentant-Renforce-9647855-2-1.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Depigmentant-Renforce-9647855-3.jpg",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "07-visual.jpg",
+          "thumb": "thumbs/07-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Depigmentant-Renforce-9647855-4-1.png",
+          "width": 1500,
+          "height": 1500
+        }
+      ],
+      "match_notes": [],
+      "requested_size": ""
+    },
+    {
+      "slug": "uv-protect-l50-repair",
+      "requested_name": "UV PROTECT L-50 REPAIR — 40 ML",
+      "name": "UV Repair L-50",
+      "group": "face-eyes",
+      "size": "40 ml",
+      "price_eur": 40.0,
+      "price_display": "€40,00",
+      "sku": "1183",
+      "mpn": "602007",
+      "url": "https://www.cebelia.paris/en/uv-repair-l50-xml-246-1183.html",
+      "source_type": "official",
+      "source_label": "cebelia.paris (official site)",
+      "subtitle": "Repairing suncare",
+      "tagline": "UV Repair L-50 is a multifunctional 2-in-1 skincare product that combines very high sun protection with a repairing action. It has been formulated with our patented Cebeline® peptide which accelerates and enhances skin repair, and a trio of skin-friendly, broad-spectrum filters for effective protection against UVA and UVB rays.",
+      "description": [
+        "UV Repair L-50 is a multifunctional 2-in-1 skincare product that combines very high sun protection with a repair action. It has been formulated with our patented Cebeline® peptide, which accelerates and enhances skin repair, and a trio of skin-friendly, broad-spectrum filters to provide effective protection against UVA and UVB rays. This dual-action treatment has been specially developed to repair skin that has been weakened by aesthetic, dermatological or surgical procedures, or in any other case that has left behind skin alterations such as redness or scars. It also protects against damage accentuated by exposure to the sun. Skin marks and alterations are reduced. Photoaging is slowed. Its texture gives the skin a light, mattifying effect, leaves no white marks and is water-resistant."
+      ],
+      "actives": [
+        {
+          "name": "CEBELINE®",
+          "description": "our patented peptide derived from Laminin-5, it accelerates epidermal regeneration by restoring the mechanical and biological properties of the dermal-epidermal junction for optimal, faster skin repair."
+        },
+        {
+          "name": "TRIO OF ORGANIC FILTERS",
+          "description": "broad-spectrum organic filters to protect skin effectively against UVA and UVB rays. Controversy-free, clean filters that respect the skin and the environment. Our filters comply with the HEL list. This lists chemicals that are known pollutants in many different environments (freshwater streams, rivers, beaches and ocean systems) or in wildlife (corals, fish, birds, marine mammals, sea turtles), posing a threat to ecosystem health. SILICE AND CORN STARCH POWDERS : Light, even finish. Matifying effect."
+        }
+      ],
+      "benefits": [],
+      "results": [],
+      "how_to_use": [
+        "Directions for use:",
+        "before exposure to the sun, generously apply one finger of product onto face and neck. Reapply every two hours in the event of direct exposure to the sun, after swimming, drying off or sweating. Avoid exposure as far as possible after any skin alteration. Excessive sun exposure can be harmful for your health."
+      ],
+      "procedures": [
+        "Doctors recommend it for total skin repair following aesthetic or surgical procedures",
+        "that leave visible traces (incisions, small scars, bruises, oedema, redness, etc.):",
+        "Use after the procedure and during the recovery period to protect the skin from UV damage and prolong the beneficial effects of procedures."
+      ],
+      "inci": "AQUA (WATER), DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE, DIISOPROPYL ADIPATE, DIISOPROPYL SEBACATE, BUTYLOCTYL SALICYLATE, ETHYLHEXYL TRIAZONE, BIS-ETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE, 1,2-HEXANEDIOL, MAGNESIUM ALUMINUM SILICATE, GLYCERIN, SORBITAN STEARATE, ZEA MAYS (CORN) STARCH, SODIUM STEAROYL GLUTAMATE, OLIGOPEPTIDE-69, LAURYL GLUCOSIDE, POLYGLYCERYL-2 DIPOLYHYDROXYSTEARATE, GLYCERYL CAPRYLATE, CITRIC ACID, O-CYMEN-5-OL",
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "source": "https://www.cebelia.paris/images/Image/UV-protect-L50-repair-1-1-1.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/UV-protect-L-50-repair-1-1.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/UV-Protect-L-50-Repair-2.png",
+          "width": 1500,
+          "height": 1500
+        }
+      ],
+      "match_notes": [
+        "Official name: UV Repair L-50 (client list says \"UV PROTECT L-50 REPAIR\")."
+      ],
+      "requested_size": "40 ml"
+    },
+    {
+      "slug": "intimate-depigmenting-cream",
+      "requested_name": "INTIMATE DEPIGMENTING CREAM",
+      "name": "Intimate Depigmenting Cream",
+      "group": "intimate",
+      "size": "30 ml",
+      "price_eur": 57.2,
+      "price_display": "€57,20",
+      "sku": "1119",
+      "mpn": "600096",
+      "url": "https://www.cebelia.paris/en/intimate-depigmenting-cream-xml-246-1119.html",
+      "source_type": "official",
+      "source_label": "cebelia.paris (official site)",
+      "subtitle": "Intimate and friction areas",
+      "tagline": "Intimate Depigmenting Cream is the solution for hyperpigmentation of the body. Used on its own or to prolong the effects of an aesthetic procedure, this cream is ideal for combating existing and new pigmentation spots.",
+      "description": [
+        "Whether aesthetic or biological in origin, more and more people are seeking solutions to their intimate problems. Many doctors have told us that their patients feel really unwell, which can have an impact on their social, romantic and/or private lives due to the hyperpigmentation of intimate areas and friction. That's why, with our knowledge and our PEKALINE® patent to combat hyperpigmentation, we decided to launch Intimate Depigmenting Cream. It combines a cocktail of highly effective depigmenting ingredients with a gentle, moisturising cream for the most sensitive skin and areas. It is ideal on its own or as a complement to aesthetic procedures (carried out on intimate or rubbing areas: armpits, thighs, groin, chest) to even out and brighten skin after two months of daily application. The applicator cap makes application even, quick and easy."
+      ],
+      "actives": [
+        {
+          "name": "PEKALINE®",
+          "description": "Acts at 2 major and complementary stages in the spot formation process: it prevents the production of the tyrosinase enzyme and blocks the remaining enzymes (acidification of the melanosome)."
+        },
+        {
+          "name": "Tranexamic acid",
+          "description": "Stops the development of melanin, the dark pigment responsible for skin colouring, by blocking interactions between melanocytes (cells that produce melanin) and keratinocytes (cells that make up the epidermis), thereby lightening the affected areas."
+        },
+        {
+          "name": "Mandelic acid",
+          "description": "This is the largest molecule of AHA, which is a fruit acid that gently exfoliates the skin. It is therefore suitable for sensitive areas such as the intimate zone and beautifies skin texture."
+        },
+        {
+          "name": "Bellis perennis extract",
+          "description": "Reduces tyrosinase synthesis and disrupts the transfer of melanin between melanosomes and keratinocytes to inhibit skin pigmentation and limit skin hyperpigmentation."
+        },
+        {
+          "name": "Glycerin",
+          "description": "Emollient and humectant, Glycerin plays an important role in our formula as it moisturises the epidermis and reduces water loss to keep the application areas hydrated."
+        }
+      ],
+      "benefits": [],
+      "results": [
+        "Clinical test:",
+        "Topical application 2 times a day for 56 days on the external intimate area and on the groin fold hyperpigmented area. 19 women aged 19 to 49, phototypes IV and V. SATISFACTION RESULTS SCIENTIFIC RESULTS",
+        "Colorimetric measurements with a Colorimeter ® CL400:",
+        "ITA measurement (Intensity of pigmentation) = p-value (ITA°) = 0.008 = very significant reduction in the intensity of pigmentation in 2 months."
+      ],
+      "how_to_use": [
+        "Directions for use",
+        "At home:",
+        "apply 1 to 2 times a day to the areas concerned (intimate and friction areas) using the applicator specially adapted for intimate and sensitive areas. Can be used alone or in combination with other dermo-aesthetic treatments. Results are visible after 2 months' use. Combining treatments In addition to the Intimate Depigmenting Cream, you can use the Gentle Intimate Cleanser to cleanse your intimate area while respecting its natural balance."
+      ],
+      "procedures": [
+        "Doctors and dermatologists prescribe Intimate Depigmenting Cream to correct hyperpigmentation. It can be used on its own or as a complement to procedures such as Depigmenting Peels. Used a few days after the procedure, daily application of this depigmenting cream will prolong and improve the radiance, luminosity and uniformity of the treated area."
+      ],
+      "inci": "Aqua (Water), Caprylic/Capric Triglyceride, Glycerin, C14-22 Alcohols, Cetyl Alcohol, Mandelic Acid, Tranexamic Acid, Propylheptyl Caprylate, Bellis Perennis (Daisy) Flower Extract, Pentylene Glycol, Potassium Cetyl Phosphate, 1,2-Hexanediol, Bromophenyl Propenaminoethyl Isoquinolinesulfonamide HCL, Glycine Soja (Soybean) Oil, Caprylyl Glycol, C12-20 Alkyl Glucoside, Sodium Polyacrylate, Tocopherol, Sodium Hydroxide, Carbomer, Phenethyl Alcohol, Disodium Phosphate, Potassium Chloride, Potassium Phosphate, Sodium Chloride",
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Creme-Depigmentante-Intime-600096-1-1.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Creme-Depigmentante-Intime-600096-3.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Creme-Depigmentante-Intime-600096.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Creme-Depigmentante-Intime-600096-1.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Creme-Depigmentante-Intime-600096.jpg",
+          "width": 1500,
+          "height": 1124
+        }
+      ],
+      "match_notes": [],
+      "requested_size": ""
+    },
+    {
+      "slug": "gentle-intimate-cleanser",
+      "requested_name": "GENTLE INTIMATE CLEANSER",
+      "name": "Gentle Intimate Cleanser",
+      "group": "intimate",
+      "size": "150 ml",
+      "price_eur": 22.7,
+      "price_display": "€22,70",
+      "sku": "1138",
+      "mpn": "600089",
+      "url": "https://www.cebelia.paris/en/gentle-intimate-cleanser-xml-246-1138.html",
+      "source_type": "official",
+      "source_label": "cebelia.paris (official site)",
+      "subtitle": "Comfort and balance for the intimate area",
+      "tagline": "This intimate cleanser gently cleanses the intimate area every day. It relieves discomfort, soothes irritation and itching and respects the vaginal flora. Anti-odour",
+      "description": [
+        "Gentle Intimate Cleanser has been specially formulated to soothe discomfort and irritation in the intimate area. Thanks to its physiological pH, it cleanses and helps prevent inflammation and itching, while combating the bacteria responsible for unpleasant odours. Gentle and soothing, this cleanser will become a real ally in your daily routine, restoring the natural balance of your vaginal flora."
+      ],
+      "actives": [
+        {
+          "name": "Chaste tree",
+          "description": "Reduces prolactin secretion, which normalises progesterone levels and increases levels of β-Endorphin. This increase makes it possible to: - Improve the skin's moisture balance and texture - Reduce irritation and itching - Help prevent inflammation and infection of the intimate area - Maintain a normal hormonal balance"
+        },
+        {
+          "name": "Surfactants",
+          "description": "Cleanses the intimate area. Very gentle and non-irritating, suitable for sensitive skin and intimate areas, they provide the creaminess of the foam and the texture of the cleanser."
+        },
+        {
+          "name": "Ethylhexyglycerine",
+          "description": "Fights the bacteria responsible for unpleasant odours."
+        },
+        {
+          "name": "Glycerine",
+          "description": "Hydrates the epidermis and reduces water loss for intense hydration."
+        }
+      ],
+      "benefits": [],
+      "results": [
+        "Method:",
+        "Topical application to the outer part of the intimate area once a day.",
+        "Population:",
+        "22 women aged between 29 and 70 years",
+        "Period:",
+        "21 days Very good tolerance",
+        "Gynaecologist's note:",
+        "attenuation of atrophy* * thinning, drying and inflammation of the vaginal walls which can lead to atrophy*.",
+        "- thinning, drying and inflammation of the vaginal walls that can occur when the body has less oestrogen.",
+        "Following the perceived effectiveness test, the product ..."
+      ],
+      "how_to_use": [
+        "Home use:",
+        "Gently wash and rinse the intimate area with clean water once a day, preferably in the evening. Can be used before a cosmetic procedure.",
+        "In the clinic:",
+        "Clean the intimate area, rinse with water and wipe dry before undergoing an aesthetic procedure such as Cebelia Pro Intimate Depigmenting Peel."
+      ],
+      "procedures": [
+        "Dermatologists recommend using Gentle Intimate Cleanser to combat the following symptoms:",
+        "- Bad odours",
+        "- Genital itching",
+        "- Intimate dryness",
+        "- Discomfort caused by hormonal changes",
+        "- Inflammation",
+        "When used in conjunction with cosmetic procedures, this product can be used both beforehand to gently cleanse the area and afterwards to combat any irritation or itching."
+      ],
+      "inci": "AQUA (WATER), COCAMIDOPROPYL BETAINE, SODIUM COCOAMPHOACETATE, GLYCERIN, POLYSORBATE 20, PHENETHYL ALCOHOL, CITRIC ACID, PENTYLENE GLYCOL, XANTHAN GUM, SODIUM COCOYL APPLE AMINO ACIDS, CARRAGEENAN, GLUCOSE, ETHYLHEXYLGLYCERIN, ALCOHOL, VITEX AGNUS CASTUS EXTRACT, HEXYLENE GLYCOL, TETRASODIUM GLUAMATE DIACETATE",
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Nettoyant-Doux-Intime-600089-1-1.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Nettoyant-Doux-Intime-600089-2-1.webp",
+          "width": 1600,
+          "height": 1600
+        }
+      ],
+      "match_notes": [],
+      "requested_size": ""
+    },
+    {
+      "slug": "peeling-depigmentant-intime",
+      "requested_name": "PEELING DEPIGMENTANT INTIME",
+      "name": "Cebelia Intimate Depigmenting Peel",
+      "group": "intimate",
+      "size": "10 × 3 ml",
+      "price_eur": null,
+      "price_display": "",
+      "sku": "",
+      "mpn": "",
+      "url": "https://4tmedical.com/product/skincare/cebelia/cebelia-intimate-depigmenting-peel",
+      "source_type": "pro",
+      "source_label": "authorised distributor 4T Medical (UK)",
+      "subtitle": "In-clinic depigmenting peel for intimate and friction areas",
+      "tagline": "In-clinic depigmenting peel for intimate and friction areas",
+      "description": [
+        "Cebelia Intimate Depigmenting Peel corrects and helps prevent future discolouration, dark spots and uneven skin tone in the external sensitive regions of the body and in friction areas such as the underarms.",
+        "The genital area has the highest concentration of melanocytes in the body and a weaker barrier function, making it prone to hyperpigmentation triggered by hormonal changes, hair removal, friction and medication. This superficial peel contains a high concentration of active ingredients — patented Pekaline, lactic and mandelic acids, tranexamic acid and azelaic acid — that gently exfoliate and regulate melanin production.",
+        "Strictly reserved for professional in-clinic use."
+      ],
+      "actives": [
+        {
+          "name": "Pekaline (6.7%)",
+          "description": "Exclusive patented active that inhibits protein kinase A (PKA) and therefore melanin production; it also acidifies the pH in melanosomes and disturbs melanin maturation."
+        },
+        {
+          "name": "Tranexamic acid (5%)",
+          "description": "Disrupts melanin development by blocking interactions between melanocytes and keratinocytes."
+        },
+        {
+          "name": "Glutathione (0.5%)",
+          "description": "Antioxidant effect; inhibits tyrosinase for a brightening effect."
+        },
+        {
+          "name": "Azelaic acid (10%)",
+          "description": "Regulates keratinisation and inhibits tyrosinase, brightening the skin and preventing dead-cell accumulation."
+        },
+        {
+          "name": "Lactic acid (9%)",
+          "description": "Gentle exfoliator with a keratolytic action adapted to sensitive skin; improves smoothness and softness."
+        },
+        {
+          "name": "Mandelic acid (4%)",
+          "description": "Largest AHA molecule, derived from bitter almonds; suitable for sensitive areas, provides soft exfoliation."
+        }
+      ],
+      "benefits": [
+        "Adapted to the external intimate area, inner thighs, underarms, knees, elbows and breasts",
+        "Soft exfoliation and rejuvenation of the skin surface",
+        "Visibly reduces existing and forming pigmentary spots",
+        "Sterile, single-use product; physiological pH 4.5",
+        "Fragrance free and well tolerated"
+      ],
+      "results": "",
+      "how_to_use": [
+        "For professional use only; follow the in-clinic protocol.",
+        "Topical application on the external intimate area and friction areas (outer labia, groin, inner thighs, underarms).",
+        "Recommended: 3 to 5 consecutive sessions spaced 7 days apart.",
+        "Maintenance: 1 session per year on average."
+      ],
+      "procedures": [
+        "In-clinic intimate depigmenting peel"
+      ],
+      "inci": "Alcohol Denat, Propylene Glycol, Azelaic Acid, Lactic Acid, PEG-8, Tranexamic Acid, Isopropyl Alcohol, Mandelic Acid, PEG-35 Castor Oil, Aqua/Water, Glutathione, 4-Butylresorcinol, Bromophenyl Propenaminoethyl Isoquinolinesulfonamide HCl.",
+      "inci_note": "",
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "source": "https://www.4tmedical.com/wp-content/uploads/2025/04/Intimate-Peel.jpg",
+          "width": 800,
+          "height": 800
+        }
+      ],
+      "match_notes": [
+        "CEBELIA PRO in-clinic peel, box of 10 x 3 ml vials. Not listed on the consumer site."
+      ],
+      "requested_size": ""
+    },
+    {
+      "slug": "anti-hair-loss-lotion",
+      "requested_name": "ANTI-HAIR LOSS LOTION",
+      "name": "Anti-Hair Loss Lotion",
+      "group": "hair-scalp",
+      "size": "60 ml",
+      "price_eur": 52.5,
+      "price_display": "€52,50",
+      "sku": "1136",
+      "mpn": "600058",
+      "url": "https://www.cebelia.paris/en/antihair-loss-lotion-xml-246-1136.html",
+      "source_type": "official",
+      "source_label": "cebelia.paris (official site)",
+      "subtitle": "Scalp",
+      "tagline": "Formulated with our patented CEBELINE® active ingredient, which strengthens hair bulb anchoring while promoting scalp repair, and enriched with Pichia Minuta yeast extract to stimulate hair growth, the Anti-Hair Loss Lotion is designed to treat alopecia (hair loss) in both men and women.",
+      "description": [
+        "Formulated with our patented CEBELINE® active ingredient, which strengthens the anchoring of the hair bulb and promotes scalp repair, and Pichia Minuta yeast extract, which stimulates hair growth, Anti-Hair Loss Lotion is designed to treat alopecia (hair loss) on men and women. Its light, fluid texture makes it easy to apply, without leaving an oily film or white flakes on scalp and hair. First results are visible after 2 months with twice-daily application. It is an ideal complementary treatment to a hair aesthetic procedure (microneedling, PRP, grafting...) or a drug treatment taken as part of a medical follow-up."
+      ],
+      "actives": [
+        {
+          "name": "CEBELINE®",
+          "description": "a patented peptide fragment of Laminin-5, it acts on the dermal-epidermal junction, strengthening the anchoring of the hair bulb and thus preventing hair loss."
+        },
+        {
+          "name": "Pichia Minuta yeast",
+          "description": "a biotechnological peptide derived from Pichia Minuta yeast, it stimulates hair follicle growth and rebalances hair development for anti-hair loss action. In other words, Pichia Minuta Yeast stimulates hair growth."
+        },
+        {
+          "name": "Niacinamide",
+          "description": "a form of vitamin B, it promotes hair growth and youthfulness by preventing cell senescence induced by oxidative stress and the premature entry of hair follicles into the catagen phase. Niacinamide improves hair quality."
+        }
+      ],
+      "benefits": [],
+      "results": [
+        "USAGE TEST EVALUATION OF ANTI-HAIR LOSS EFFICIENCY ON HAIR LOSS AND REGROWTH 10 volunteers (male and female) with an average age of 49. Twice-daily application for 2 months. *Visual evaluation with a scoring from 0 (non-existent) to 10 (severe) **Visual evaluation with a scoring from 0 (very poor) to 10 (excellent)",
+        "Results :",
+        "-16% diminution in hair loss between 1 and 2 months*. +34% increase in hair growth between 1 and 2 months**.",
+        "Before/After (2 month) :"
+      ],
+      "how_to_use": [
+        "Directions for use :",
+        "At home:",
+        "stripe by stripe, apply a single stroke with the applicator to the scalp, then spread the product along the entire length of the scalp. Then massage the entire scalp with fingertips. Apply twice a day, depending on the extent of hair loss. First results are visible since 3 months of use, with optimal results after 6 to 8 months. Use preferably in the evening, on cleansed, dry hair. No-rinse product. Do not wash hair or scalp after application.",
+        "Post-transplant:",
+        "start using Anti-Hair Loss Lotion after a hair transplant when the scalp is repaired and soothed. Use 2 times a day to optimize and prolong results.",
+        "Combination:",
+        "Anti-Hair Loss Lotion and Soothing Lotion can be used simultaneously to calm scalp inflammation."
+      ],
+      "procedures": [
+        "Doctors and dermatologists prescribe the Anti-Hair Loss Lotion in addition to the following aesthetic procedures to optimize effectiveness on hair loss and prolong the results. A few days after the procedure, twice-daily application of this product will reduce hair loss and stimulate their growth.",
+        "- Non-scarring alopecia",
+        "- Pre & post FUT or FUE",
+        "- Post-laser therapy",
+        "- In addition to microneedling and PRP"
+      ],
+      "inci": "AQUA (WATER), NIACINAMIDE, PENTYLENE GLYCOL, GLYCERIN, OLIGOPEPTIDE-69, YEAST EXTRACT, XANTHAN GUM, SODIUM BENZOATE, MALTODEXTRIN, POTASSIUM SORBATE, CITRIC ACID, SODIUM HYDROXIDE",
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Lotion-Anti-chute-600058-2.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Lotion-Anti-chute-600058-1-1-1.jpg",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Lotion-Anti-chute-600058-3.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Lotion-Anti-chute-600058.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Lotion-Anti-chute-600058-1.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Lotion-Anti-chute-600058-2.png",
+          "width": 1500,
+          "height": 1500
+        }
+      ],
+      "match_notes": [],
+      "requested_size": ""
+    },
+    {
+      "slug": "soothing-lotion",
+      "requested_name": "SOOTHING LOTION",
+      "name": "Soothing Lotion",
+      "group": "repair",
+      "size": "60 ml",
+      "price_eur": 40.5,
+      "price_display": "€40,50",
+      "sku": "1135",
+      "mpn": "600041",
+      "url": "https://www.cebelia.paris/en/soothing-lotion-xml-246-1135.html",
+      "source_type": "official",
+      "source_label": "cebelia.paris (official site)",
+      "subtitle": "Scalp",
+      "tagline": "The Soothing Lotion calms and repairs damaged and irritated scalp. Its fragrance-free formula combines our patented active ingredient Cebeline® for its reparative action with soothing and anti-inflammatory agents.",
+      "description": [
+        "When you experience itching, redness, tightness or irritation on your scalp, it's essential to soothe and regenerate it. Our Soothing Scalp Lotion Spray combines a unique complex of soothing and skin-repairing active ingredients. It is also recommended after any aesthetic procedure (grafting, microneedling, PRP...) that combats hair loss and has side effects on the patient (irritation, burning sensation, swelling...) to accelerate healing and enable the patient to return to normal life more quickly. It is also recommended for treating dermatological problems. Its liquid texture has been designed for easy application to irritated and inflamed scalps. Tested and approved by the medical profession, soothing lotion is a real ally in bringing softness to your scalp."
+      ],
+      "actives": [
+        {
+          "name": "Cebeline®",
+          "description": "our patented active improves hair folicle anchorage acting one the dermo-epidermal junction and prevents hair loss."
+        },
+        {
+          "name": "Mexican cactus extract",
+          "description": "provides an immediate sensation of freshness, reduces redness and irritation, and moisturizes the scalp."
+        },
+        {
+          "name": "Neuropeptide",
+          "description": "has an anti-irritant and anti-inflammatory action thanks to their actions on substance P and pro-inflammatory cytokines. They also offer soothing properties and reduce redness and heat sensations."
+        }
+      ],
+      "benefits": [],
+      "results": [
+        "*TEST (A) Clinical test on 24 post-transplant patients over 15 days of use according to recommended instructions.",
+        "Reported by the surgeon:",
+        "-85% post-transplant redness -100% post-transplant swelling **TEST (B) Clinical test on 24 post-transplant patients over 15 days of use according to recommended directions.",
+        "Reported by patients:",
+        "-82% post-transplant itching -87% post-transplant skin sensitivity"
+      ],
+      "how_to_use": [
+        "DIRECTIONS FOR USE :",
+        "Daily use to treat dermatological problems:",
+        "spray once evenly over the area concerned. Massage gently into the scalp. For overly irritated or inflamed scalps, leave the product on. Use once a day, or as often as necessary, until the area is completely healed or soothed.",
+        "Post-hair transplant:",
+        "use immediately after the hair transplant on both the donor and recipient areas, then every hour for 48 hours. Thereafter, use 3-4 times a day for 15 days or until fully healed. Spray once evenly over the area concerned, then massage in gently in circular movements, or leave on.",
+        "ROUTINE TIPS:",
+        "CEBELIA Soothing Lotion and CEBELIA Anti-Hair Loss Lotion can be used simultaneously."
+      ],
+      "procedures": [
+        "Dermatological practices:",
+        "- Scalp irritations (dandruff, psoriasis, eczema, seborrheic dermatitis)",
+        "- Itchy scalp",
+        "Aesthetic procedures:",
+        "Doctors use it in medical-aesthetic practice following aesthetic procedures targeted on the scalp:",
+        "- Post-hair transplant (FUT or FUE)",
+        "- Hair post-microneedling",
+        "- Post-PRP"
+      ],
+      "inci": "AQUA (WATER), PENTYLENE GLYCOL, POLYGLYCERYL-10 OLEATE, BUTYLENE GLYCOL, GLYCERIN, SCLEROTIUM GUM, POLYLYSIN, O-CYMEN-5-OL, CITRIC ACID, OPUNTIA FICUS-INDICA STEM EXTRACT, SODIUM HYDROXIDE, DEXTRAN, PALMITOYL TRIPEPTIDE -8, OLIGOPEPTIDE-69",
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Lotion-Apaisante-600041.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Lotion-Apaisante-600041-1-1.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Lotion-Apaisante-600041-2-1.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Lotion-Apaisante-600041-1-1.jpg",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Lotion-Apaisante-600041-3-1.png",
+          "width": 1500,
+          "height": 1500
+        }
+      ],
+      "match_notes": [],
+      "requested_size": ""
+    },
+    {
+      "slug": "lce-balm",
+      "requested_name": "L.C.E. BALM",
+      "name": "L.C.E Balm",
+      "group": "repair",
+      "size": "15 ml",
+      "price_eur": 26.0,
+      "price_display": "€26,00",
+      "sku": "1126",
+      "mpn": "4540437",
+      "url": "https://www.cebelia.paris/en/lce-balm-xml-246-1126.html",
+      "source_type": "official",
+      "source_label": "cebelia.paris (official site)",
+      "subtitle": "Repairing, protective and decongestant",
+      "tagline": "L.C.E Balm is a soothing, protective and nourishing skincare product designed to improve skin comfort and support the appearance of weakened skin. Its 3-in-1 formula helps hydrate, soothe and support the skin, particularly in cases of visible marks or skin discomfort caused by everyday external aggressors or aesthetic procedures.",
+      "description": [
+        "Developed for weakened skin, L.C.E Balm combines an innovative biomimetic approach with well-known botanical extracts to improve skin comfort and help restore the skin’s appearance. Its formula combines Cebeline®, a biomimetic peptide, with blackcurrant and horse chestnut extracts to help soothe the skin, improve the appearance of visible marks and support the skin’s natural functions. Recommended by healthcare professionals for its tolerance, L.C.E Balm is formulated to be suitable for sensitized skin, providing comfort, protection and nourishment. Its enveloping, breathable texture, enriched with selected silicones, forms a protective film on the skin’s surface. This film helps maintain hydration, protect against external aggressors and create an environment that promotes skin comfort. Silicones, widely used in dermatology for their safety, allow good diffusion of active ingredients while letting the skin breathe. In addition, L.C.E Balm helps improve the appearance of marked areas, such as bruising and visible swelling, and supports weakened skin."
+      ],
+      "actives": [
+        {
+          "name": "CEBELINE®",
+          "description": "A biomimetic peptide inspired by Laminin-5, it helps improve the skin’s appearance and support its natural functions, leaving skin visibly more comfortable and even-looking."
+        },
+        {
+          "name": "Blackcurrant extract",
+          "description": "Known for its properties related to microcirculation, it helps reduce the appearance of visible marks such as bruises."
+        },
+        {
+          "name": "Escin — Horse chestnut",
+          "description": "Helps improve the appearance of areas prone to swelling and promotes visibly more even-looking skin."
+        }
+      ],
+      "benefits": [],
+      "results": [
+        "POST-FACELIFT RESULTS Topical application of L.C.E. Balm to a post-operative wound after a facelift for 180 days. D0 D5 D45 D180",
+        "- TEST (A)",
+        "Effectiveness of L.C.E. Balm compared with an excipient on non-mycosis inter-toe cracks. 2 applications per day. Result: +250% healing after 28 days versus healing with an excipient. ** TEST (B) Effectiveness of L.C.E. Balm compared with a product based on 4% arnica extract on a bruise induced ex vivo. Result: as effective as treatment with a 4% arnica-based product. *** TEST (C) Use test on 20 people: skin irritation induced by the application of a 1.5% sodium lauryl sulphate (SLS) patch for 24 hours. 2 times a day for 2 weeks."
+      ],
+      "how_to_use": [
+        "Directions for use",
+        "Apply a thin layer at least twice daily to clean, dry skin. For external use only. Suitable for adults and children. Avoid applying to damaged or unhealed skin."
+      ],
+      "procedures": [
+        "Doctors recommend it for",
+        "total skin repair following cosmetic procedures that leave visible traces (incisions, small scars, bruises, oedema, etc.):",
+        "- Post cosmetic surgery (facelift, blepharoplasty, rhinoplasty, mammoplasty, etc.)",
+        "- Pre & post injections, tensor threads",
+        "- Post-laser",
+        "Used in dermatological practice by doctors:",
+        "- Wound (even open)",
+        "- Mucous membrane (episiotomy)",
+        "- Cracks (pulpitis, dry eczema, chapped nipples)",
+        "- All bruises and contusions"
+      ],
+      "inci": "AQUA (WATER), CYCLOPENT ASILOXANE, GLYCERIN, DIPROPYLENE GLYCOL, NYLON-12, BUTYLENE GLYCOL, CETYL PEG/PPG-10/1 DIMETHICONE, DIMETHICONE CROSSPOLYMER, PEG/PPG-18/18 DIMETHICONE, OLIGOPEPTIDE-69, ESCIN, RIBES NIGRUM (BLACKCURRANT) FRUIT EXTRACT, MAGNESIUM SULFATE, TOCOPHERYL ACETATE, SALICYLIC ACID, MALTODEXTRIN, SODIUM HYDROXIDE, SODIUM CARBOXYMETHYL BETA-GLUCAN",
+      "images": [
+        {
+          "file": "01-packshot.jpg",
+          "thumb": "thumbs/01-packshot.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Baume-L-C-E-4540437-1.webp",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "file": "02-visual.jpg",
+          "thumb": "thumbs/02-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Baume-L-C-E-4540437-5.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "03-visual.jpg",
+          "thumb": "thumbs/03-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Baume-L-C-E-4540437-3-1-1.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "04-visual.jpg",
+          "thumb": "thumbs/04-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Baume-L-C-E-4540437-2-1-1-1.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "05-visual.jpg",
+          "thumb": "thumbs/05-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Baume-L-C-E-4540437-6-1.png",
+          "width": 1500,
+          "height": 1500
+        },
+        {
+          "file": "06-visual.jpg",
+          "thumb": "thumbs/06-visual.jpg",
+          "source": "https://www.cebelia.paris/images/Image/Baume-L-C-E-4540437-7-1.png",
+          "width": 1500,
+          "height": 1500
+        }
+      ],
+      "match_notes": [
+        "Official name: L.C.E Balm (client list says L.C.E. BALM)."
+      ],
+      "requested_size": ""
+    }
+  ]
+}

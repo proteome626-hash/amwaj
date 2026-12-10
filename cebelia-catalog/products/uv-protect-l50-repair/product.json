@@ -1,0 +1,68 @@
+{
+  "slug": "uv-protect-l50-repair",
+  "requested_name": "UV PROTECT L-50 REPAIR — 40 ML",
+  "name": "UV Repair L-50",
+  "group": "face-eyes",
+  "size": "40 ml",
+  "price_eur": 40.0,
+  "price_display": "€40,00",
+  "sku": "1183",
+  "mpn": "602007",
+  "url": "https://www.cebelia.paris/en/uv-repair-l50-xml-246-1183.html",
+  "source_type": "official",
+  "source_label": "cebelia.paris (official site)",
+  "subtitle": "Repairing suncare",
+  "tagline": "UV Repair L-50 is a multifunctional 2-in-1 skincare product that combines very high sun protection with a repairing action. It has been formulated with our patented Cebeline® peptide which accelerates and enhances skin repair, and a trio of skin-friendly, broad-spectrum filters for effective protection against UVA and UVB rays.",
+  "description": [
+    "UV Repair L-50 is a multifunctional 2-in-1 skincare product that combines very high sun protection with a repair action. It has been formulated with our patented Cebeline® peptide, which accelerates and enhances skin repair, and a trio of skin-friendly, broad-spectrum filters to provide effective protection against UVA and UVB rays. This dual-action treatment has been specially developed to repair skin that has been weakened by aesthetic, dermatological or surgical procedures, or in any other case that has left behind skin alterations such as redness or scars. It also protects against damage accentuated by exposure to the sun. Skin marks and alterations are reduced. Photoaging is slowed. Its texture gives the skin a light, mattifying effect, leaves no white marks and is water-resistant."
+  ],
+  "actives": [
+    {
+      "name": "CEBELINE®",
+      "description": "our patented peptide derived from Laminin-5, it accelerates epidermal regeneration by restoring the mechanical and biological properties of the dermal-epidermal junction for optimal, faster skin repair."
+    },
+    {
+      "name": "TRIO OF ORGANIC FILTERS",
+      "description": "broad-spectrum organic filters to protect skin effectively against UVA and UVB rays. Controversy-free, clean filters that respect the skin and the environment. Our filters comply with the HEL list. This lists chemicals that are known pollutants in many different environments (freshwater streams, rivers, beaches and ocean systems) or in wildlife (corals, fish, birds, marine mammals, sea turtles), posing a threat to ecosystem health. SILICE AND CORN STARCH POWDERS : Light, even finish. Matifying effect."
+    }
+  ],
+  "benefits": [],
+  "results": [],
+  "how_to_use": [
+    "Directions for use:",
+    "before exposure to the sun, generously apply one finger of product onto face and neck. Reapply every two hours in the event of direct exposure to the sun, after swimming, drying off or sweating. Avoid exposure as far as possible after any skin alteration. Excessive sun exposure can be harmful for your health."
+  ],
+  "procedures": [
+    "Doctors recommend it for total skin repair following aesthetic or surgical procedures",
+    "that leave visible traces (incisions, small scars, bruises, oedema, redness, etc.):",
+    "Use after the procedure and during the recovery period to protect the skin from UV damage and prolong the beneficial effects of procedures."
+  ],
+  "inci": "AQUA (WATER), DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE, DIISOPROPYL ADIPATE, DIISOPROPYL SEBACATE, BUTYLOCTYL SALICYLATE, ETHYLHEXYL TRIAZONE, BIS-ETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE, 1,2-HEXANEDIOL, MAGNESIUM ALUMINUM SILICATE, GLYCERIN, SORBITAN STEARATE, ZEA MAYS (CORN) STARCH, SODIUM STEAROYL GLUTAMATE, OLIGOPEPTIDE-69, LAURYL GLUCOSIDE, POLYGLYCERYL-2 DIPOLYHYDROXYSTEARATE, GLYCERYL CAPRYLATE, CITRIC ACID, O-CYMEN-5-OL",
+  "images": [
+    {
+      "file": "01-packshot.jpg",
+      "thumb": "thumbs/01-packshot.jpg",
+      "source": "https://www.cebelia.paris/images/Image/UV-protect-L50-repair-1-1-1.png",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "02-visual.jpg",
+      "thumb": "thumbs/02-visual.jpg",
+      "source": "https://www.cebelia.paris/images/Image/UV-protect-L-50-repair-1-1.png",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "03-visual.jpg",
+      "thumb": "thumbs/03-visual.jpg",
+      "source": "https://www.cebelia.paris/images/Image/UV-Protect-L-50-Repair-2.png",
+      "width": 1500,
+      "height": 1500
+    }
+  ],
+  "match_notes": [
+    "Official name: UV Repair L-50 (client list says \"UV PROTECT L-50 REPAIR\")."
+  ],
+  "requested_size": "40 ml"
+}

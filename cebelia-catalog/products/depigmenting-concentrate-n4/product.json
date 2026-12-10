@@ -1,0 +1,59 @@
+{
+  "slug": "depigmenting-concentrate-n4",
+  "requested_name": "DEPIGMENTING CONCENTRATE N°4",
+  "name": "Cebelia Depigmenting Concentrate No.4",
+  "group": "boosters",
+  "size": "10 × 1 ml (10 ml)",
+  "price_eur": null,
+  "price_display": "",
+  "sku": "",
+  "mpn": "",
+  "url": "https://ohrajin.com/product/depigmenting-concentrate",
+  "source_type": "pro",
+  "source_label": "authorised distributor OHRAJIN (Canada)",
+  "subtitle": "Depigmenting concentrate for the L-HA Boosters",
+  "tagline": "Depigmenting concentrate for the L-HA Boosters",
+  "description": [
+    "The Depigmenting Concentrate is added to the Pro L-HA Booster Doctor Serum or to the My L-HA Booster Serum to target dark spots and uneven pigmentation. It combines the patented Pekaline® active with tranexamic acid.",
+    "Use 1 concentrated ampoule per benefit with Pro L-HA Booster, or 2 concentrated ampoules per benefit with My L-HA Booster. Each box contains 10 x 1 ml ampoules (10 ml total)."
+  ],
+  "actives": [
+    {
+      "name": "Pekaline®",
+      "description": "Reduces the size and pigmentation intensity of existing and newly forming dark spots by acting on different stages of melanogenesis."
+    },
+    {
+      "name": "Tranexamic acid",
+      "description": "Stops melanin development by blocking interactions between melanocytes and keratinocytes."
+    }
+  ],
+  "benefits": [
+    "Targets existing and emerging pigmentation spots",
+    "Helps even out the skin tone",
+    "Complements depigmenting procedures"
+  ],
+  "results": "",
+  "how_to_use": [
+    "Add 1 ampoule to one 3 ml Pro L-HA Booster vial (or 2 ampoules to the My L-HA Booster serum).",
+    "Shake to mix before use.",
+    "Apply to cleansed skin, alone or before the day cream.",
+    "Always use high sun protection during and after the treatment."
+  ],
+  "procedures": [],
+  "inci": "AQUA (WATER), TRANEXAMIC ACID, BROMOPHENYL PROPENAMINOETHYL ISOQUINOLINESULFONAMIDE HCL.",
+  "inci_note": "",
+  "images": [
+    {
+      "file": "01-packshot.jpg",
+      "thumb": "thumbs/01-packshot.jpg",
+      "source": "https://static.wixstatic.com/media/1c2d0a_1284de95ca16444caa07d136a4ecb531~mv2.png",
+      "width": 500,
+      "height": 500
+    }
+  ],
+  "match_notes": [
+    "CEBELIA PRO concentrate sold as a box of 10 x 1 ml ampoules. The consumer site only lists a 2-ampoule home kit version.",
+    "Pro L-HA Booster / My L-HA Booster serums are not included."
+  ],
+  "requested_size": ""
+}
