@@ -5,6 +5,7 @@ import urllib.parse
 import requests
 
 BASE_URL = "http://amwaj.local"
+SITE_BASE = "https://proteome626-hash.github.io/amwaj"
 OUT_DIR = os.path.dirname(os.path.abspath(__file__))
 
 session = requests.Session()
@@ -118,6 +119,14 @@ for route, out_rel in PAGES:
     html_txt = href_root_pattern.sub(rewrite_href, html_txt)
     html_txt = html_txt.replace("http://amwaj.local", "")
 
+    # Canonical must stay absolute on GitHub Pages, not "./index.html".
+    canonical_url = SITE_BASE + (route if route != "/" else "/")
+    html_txt = re.sub(
+        r'<link rel="canonical" href="[^"]*"\s*/?>',
+        f'<link rel="canonical" href="{canonical_url}" />',
+        html_txt,
+    )
+
     out_path = os.path.join(OUT_DIR, out_rel.replace("/", os.sep))
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     with open(out_path, "w", encoding="utf-8") as f:
@@ -125,5 +134,8 @@ for route, out_rel in PAGES:
 
 with open(os.path.join(OUT_DIR, ".nojekyll"), "w", encoding="utf-8") as f:
     f.write("")
+
+with open(os.path.join(OUT_DIR, "robots.txt"), "w", encoding="utf-8") as f:
+    f.write("User-agent: *\nAllow: /\n")
 
 print(f"Done! Exported {len(PAGES)} pages and {len(downloaded_assets)} assets to {OUT_DIR}")
